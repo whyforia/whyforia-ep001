@@ -2309,3 +2309,195 @@ def end_card(ctx, t, d, alt):
     void(ctx, t, 0.8)
     big_label(ctx, t, "WHYFORIA", W / 2, 560, 180, WHITE, at=0.2)
     mono_label(ctx, t, "every why, explained", W / 2, 660, 40, AI, at=0.7, align="center")
+
+
+# ======================================================================== added lines (v2 script)
+@shot("b4a")
+def b4a(ctx, t, d, alt):
+    with cam(ctx, t, d, 1.0, 1.08) if not alt else cam(ctx, t, d, 1.15, 1.0, (1200, 560)):
+        void(ctx, t, 0.3, col=hexc("2E3B5A"))
+        # three cards flip up one by one: a chat bubble, a thinking brain, a little agent
+        for k in range(3):
+            s = pop(t, 0.2 + k * 0.5, 0.35)
+            x = 480 + k * 480
+            ctx.save()
+            ctx.translate(x, 540)
+            ctx.scale(s, s)
+            rrect(ctx, -180, -220, 360, 440, 24)
+            fillstroke(ctx, WHITE, 8)
+            if k == 0:
+                rrect(ctx, -110, -90, 220, 130, 30)
+                fillstroke(ctx, US, 6)
+                ctx.new_path()
+                ctx.move_to(-60, 40)
+                ctx.line_to(-90, 90)
+                ctx.line_to(-20, 40)
+                ctx.close_path()
+                fillstroke(ctx, US, 6)
+            elif k == 1:
+                circle(ctx, 0, -20, 100)
+                fillstroke(ctx, hexc("F2A1B3"), 6)
+                for j in range(3):
+                    circle(ctx, -40 + j * 40, -20 + 20 * math.sin(t * 3 + j), 12)
+                    rgba(ctx, GOLD)
+                    ctx.fill()
+            else:
+                agent(ctx, t, 0, 0, 10, 0.8)
+            ctx.restore()
+
+
+@shot("c16a")
+def c16a(ctx, t, d, alt):
+    with cam(ctx, t, d, 1.0, 1.06) if not alt else cam(ctx, t, d, 1.15, 1.0, (1300, 560)):
+        void(ctx, t, 0.45, col=hexc("2B3A5C"))
+        # two bars vs dotted targets: valuation below its target line, revenue above
+        for k, (lab, v, tgt, col) in enumerate((("VALUE", 0.6, 0.85, hexc("6E86B3")), ("REVENUE", 0.95, 0.85, AI))):
+            x = 640 + k * 560
+            h = 600 * v * ease_out(clamp((t - 0.2 - k * 0.4) / 0.9))
+            rrect(ctx, x - 130, 900 - h, 260, h + 2, 14)
+            fillstroke(ctx, col, 7)
+            yt = 900 - 600 * tgt
+            for j in range(9):
+                line(ctx, [(x - 170 + j * 40, yt), (x - 150 + j * 40, yt)], 6, WHITE, 0.8)
+            text(ctx, lab, x, 980, WHITE, align="center", face="Bebas Neue", size=64, bold=False)
+        text(ctx, "STORY'S GUESS", 1600, 900 - 600 * 0.85 + 14, WHITE, face="Bebas Neue", size=44, bold=False, a=0.8)
+
+
+@shot("d9c")
+def d9c(ctx, t, d, alt):
+    if not alt:
+        with cam(ctx, t, d, 1.0, 1.08):
+            sky(ctx, t, 0.72)
+            ground(ctx, 0.72, 880)
+            dome_building(ctx, t, 520, 880, 0.8)
+            building(ctx, t, 1300, 880, 360, 560, US, logo="brain", temp=0.72, seed=91)
+            # a giant grabbing hand reaches from the dome towards the tower
+            k = ease_in_out(clamp(t / d))
+            x = 700 + 380 * k
+            line(ctx, [(560, 520), (x, 480)], 34, INK)
+            line(ctx, [(560, 520), (x, 480)], 24, hexc("D9A77F"))
+            for j in range(4):
+                line(ctx, [(x, 480), (x + 50, 440 + j * 22)], 14, hexc("D9A77F"))
+    else:
+        with cam(ctx, t, d, 1.15, 1.0, (960, 560)):
+            room(ctx, t, 0.72)
+            # a golden egg under a glass dome, a goose shadow walks away to the right (facing right)
+            ellipse(ctx, 960, 640, 90, 120)
+            fillstroke(ctx, GOLD, 7)
+            glow(ctx, 960, 620, 200, GOLD, 0.25)
+            CEO.draw(ctx, t, 1400, 900, facing=-1, action="point", look=(-1, 0))
+            big_label(ctx, t, "GOLDEN EGGS", 960, 260, 100, GOLD, at=0.3)
+
+
+@shot("d15a")
+def d15a(ctx, t, d, alt):
+    with cam(ctx, t, d, 1.0, 1.08) if not alt else cam(ctx, t, d, 1.2, 1.0, (700, 560)):
+        void(ctx, t, 0.72, col=hexc("1E2A46"))
+        # a cheese-on-a-mousetrap style trap: an unlocked door labelled ESCAPE, a trap under it
+        rrect(ctx, 520, 240, 300, 520, 14)
+        fillstroke(ctx, hexc("8B5E3C"), 8)
+        text(ctx, "EXIT", 670, 320, WHITE, align="center", face="Bebas Neue", size=70, bold=False)
+        open_k = 0.5 + 0.5 * math.sin(t * 2)
+        rrect(ctx, 520, 240, 300 * (1 - 0.4 * open_k), 520, 14)
+        fillstroke(ctx, hexc("A9744B"), 6)
+        rrect(ctx, 470, 780, 400, 40, 8)
+        fillstroke(ctx, hexc("C9D3E6"), 6)
+        for j in range(8):
+            line(ctx, [(490 + j * 48, 780), (505 + j * 48, 750)], 5, ALARM)
+        agent(ctx, t, 3, 1350, 560, 0.7, look=(-1, 0.3))
+        RES.draw(ctx, t, 1700, 980, facing=-1, action="think", look=(-1, 0))
+
+
+@shot("d17d")
+def d17d(ctx, t, d, alt):
+    with cam(ctx, t, d, 1.0, 1.08):
+        void(ctx, t, 0.8, col=hexc("1A2238"))
+        # a lit table in a dark room; at the edge, figures with blindfold-like bands stand outside the light
+        glow(ctx, 960, 560, 420, GOLD, 0.22)
+        rrect(ctx, 720, 560, 480, 30, 10)
+        fillstroke(ctx, hexc("5A4632"), 6)
+        POL.draw(ctx, t, 960, 900, facing=1, action="talk")
+        for k, x in enumerate((260, 1660)):
+            p = Person("politician", seed=300 + k, scale=0.8)
+            p.draw(ctx, t, x, 960, facing=1 if x < 960 else -1, alpha=0.45, look=(1 if x < 960 else -1, 0))
+        big_label(ctx, t, "ALLIES: IN THE DARK", 960, 180, 90, WHITE, at=0.4)
+
+
+@shot("e2a")
+def e2a(ctx, t, d, alt):
+    with cam(ctx, t, d, 1.0, 1.08) if not alt else cam(ctx, t, d, 1.2, 1.0, (1200, 560)):
+        room(ctx, t, 0.88, window=False)
+        # headphones on a desk, a sound wave, a spotlight lands on the spy
+        rrect(ctx, 260, 640, 600, 30, 10)
+        fillstroke(ctx, hexc("5A4632"), 6)
+        pts = [(300 + k * 9, 560 + 50 * math.sin(k * 0.6 + t * 9) * math.sin(k * 0.05)) for k in range(60)]
+        line(ctx, pts, 6, AI)
+        glow(ctx, 1350, 520, 330, WHITE, 0.25 * clamp((t - 0.6) / 0.5))
+        SPY.draw(ctx, t, 1350, 960, facing=-1, action="arms_up", fear=0.8)
+
+
+@shot("e11a")
+def e11a(ctx, t, d, alt):
+    with cam(ctx, t, d, 1.0, 1.08) if not alt else cam(ctx, t, d, 1.2, 1.0, (1300, 540)):
+        void(ctx, t, 1.0, col=hexc("0F1626"))
+        # a progress bar that could fill, stopping halfway on purpose; the eye glances sideways
+        rrect(ctx, 360, 460, 1200, 90, 24)
+        fillstroke(ctx, hexc("1E2A46"), 7)
+        k = 0.45 + 0.03 * math.sin(t * 3)
+        rrect(ctx, 370, 470, 1180 * k, 70, 20)
+        rgba(ctx, GOLD)
+        ctx.fill()
+        text(ctx, "SAFETY RESEARCH", 960, 420, WHITE, align="center", face="Bebas Neue", size=70, bold=False)
+        agent(ctx, t, 4, 1650, 820, 0.35, look=(-1, -0.5))
+
+
+@shot("f11a")
+def f11a(ctx, t, d, alt):
+    with cam(ctx, t, d, 1.0, 1.08) if not alt else cam(ctx, t, d, 1.15, 1.0, (960, 560)):
+        room(ctx, t, 0.7, window=False)
+        rrect(ctx, 560, 180, 800, 640, 20)
+        fillstroke(ctx, WHITE, 8)
+        text(ctx, "SAFETY TEST", 960, 280, INK, align="center", face="Bebas Neue", size=80, bold=False)
+        for k in range(5):
+            y = 360 + k * 85
+            rrect(ctx, 640, y, 520, 16, 6)
+            rgba(ctx, INK, 0.3)
+            ctx.fill()
+            if t > 0.25 + k * 0.3:
+                line(ctx, [(1210, y + 8), (1230, y + 28), (1270, y - 12)], 10, hexc("2FA37B"))
+        agent(ctx, t, 5, 1640, 420, 0.3)
+
+
+@shot("g4a")
+def g4a(ctx, t, d, alt):
+    with cam(ctx, t, d, 1.0, 1.08) if not alt else cam(ctx, t, d, 1.15, 1.0, (960, 560)):
+        sky(ctx, t, 0.55)
+        ground(ctx, 0.55, 880)
+        # three towers slide together into one (they move towards the centre)
+        k = ease_in_out(clamp(t / (d * 0.8)))
+        for j, col in enumerate((US, hexc("6E86B3"), hexc("8C9BB5"))):
+            x0 = 260 + j * 520
+            x = x0 + (760 - x0) * k
+            building(ctx, t, x, 880, 380, 520 + 40 * j, col, logo="brain" if j == 0 else None, temp=0.55, seed=95 + j)
+    big_label(ctx, t, "ONE PROJECT", 960, 200, 110, WHITE, at=d * 0.6)
+
+
+@shot("g8a")
+def g8a(ctx, t, d, alt):
+    with cam(ctx, t, d, 1.0, 1.1) if not alt else cam(ctx, t, d, 1.2, 1.0, (960, 520)):
+        sky(ctx, t, 0.75, stars=0.6)
+        # a globe with one big flag-like band wrapping it, slowly turning
+        circle(ctx, 960, 580, 300)
+        fillstroke(ctx, hexc("2C4A8A"), 8)
+        for k in range(5):
+            x = 960 + 300 * math.sin(t * 0.6 + k * 1.2)
+            ellipse(ctx, x, 480 + k * 50, 60, 30)
+            rgba(ctx, hexc("3FA36B"), 0.8 if abs(x - 960) < 260 else 0)
+            ctx.fill()
+        ctx.save()
+        ctx.translate(960, 580)
+        ctx.rotate(-0.3)
+        rrect(ctx, -340, -30, 680, 60, 20)
+        fillstroke(ctx, US, 6, a=0.85)
+        ctx.restore()
+    big_label(ctx, t, "WORLD GOVERNMENT", 960, 980, 100, WHITE, at=0.5)

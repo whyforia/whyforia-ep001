@@ -229,7 +229,7 @@ try:
 except ImportError:
     rms = np.sqrt(np.mean(st_mix ** 2))
     st_mix = st_mix * (10 ** (-17 / 20) / max(rms, 1e-9))
-peak_lim = 10 ** (-1.6 / 20)
+peak_lim = 10 ** (-2.6 / 20)   # leaves room for inter-sample peaks + AAC (target <= -1.5 dBTP)
 # soft limiter (tanh above the knee)
 over = np.abs(st_mix) > peak_lim * 0.8
 st_mix = np.where(over, np.sign(st_mix) * (peak_lim * 0.8 + (peak_lim * 0.2) * np.tanh((np.abs(st_mix) - peak_lim * 0.8) / (peak_lim * 0.2))), st_mix)

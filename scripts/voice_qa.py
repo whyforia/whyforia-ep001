@@ -95,13 +95,13 @@ for l in L:
     both = sorted(misses[0] & misses[1])
     r["both_missed"] = [ref[i] for i in both]
     r["extra_both"] = sorted(set(extras[0]) & set(extras[1]))
-    r["closed"] = all(closed)
-    r["pause_max"] = max(pauses)
+    r["closed"] = bool(all(closed))
+    r["pause_max"] = float(max(pauses))
     tail = a[-int(0.04 * sr):]
     r["tail_cut"] = bool(np.sqrt(np.mean(tail ** 2)) > 0.05)
     r["wps"] = round(len(ref) / max(0.5, r["dur"]), 2)
     r["heard"] = heard
-    r["ok"] = (not r["both_missed"]) and (not r["extra_both"]) and r["closed"] and r["pause_max"] < 1.0 and not r["tail_cut"]
+    r["ok"] = bool((not r["both_missed"]) and (not r["extra_both"]) and r["closed"] and r["pause_max"] < 1.0 and not r["tail_cut"])
     res.append(r)
     print(l["id"], "OK" if r["ok"] else "CHECK", r["both_missed"], r["extra_both"], r["closed"], r["pause_max"], r["wps"], flush=True)
 json.dump(res, open(out, "w"), indent=1)

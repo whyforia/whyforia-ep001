@@ -52,7 +52,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898+github-actions[bot]@users.noreply.github.com"
           mkdir -p /tmp/pub && cp stills/*.png /tmp/pub/ && rm -rf stills
-          git fetch --depth 1 origin renders && git switch -c renders FETCH_HEAD
+          if git fetch -q --depth 1 origin renders; then git switch -q -c renders FETCH_HEAD; else git switch -q --orphan renders; git rm -rq . 2>/dev/null || true; fi
           mkdir -p "stills/${EP}-run-${GITHUB_RUN_NUMBER}" && cp /tmp/pub/* "stills/${EP}-run-${GITHUB_RUN_NUMBER}/"
           git add stills && git commit -qm "${EP} stills run ${GITHUB_RUN_NUMBER}" && git push -q origin renders
 

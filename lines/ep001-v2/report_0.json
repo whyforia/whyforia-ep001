@@ -1,150 +1,30 @@
 [
   {
-    "id": "a3",
-    "text": "No war. No explosion. No people.",
+    "id": "b4a",
+    "text": "Chatbots everywhere. AI that thinks before it answers. He saw a lot of it coming.",
     "ok": true,
     "tries": [
       {
-        "seed": 11,
+        "seed": 41,
         "ok": true,
-        "dur_s": 3.0,
+        "dur_s": 5.33,
         "words_heard": 1.0,
-        "heard": "No war. No explosion. No people.",
-        "gen_s": 3.8
-      }
-    ]
-  },
-  {
-    "id": "b8",
-    "text": "And DeepCent. Its rival in China, a few months behind.",
-    "ok": true,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": true,
-        "dur_s": 3.87,
-        "words_heard": 0.9,
-        "heard": "and Deep Sent, its rival in China, a few months behind.",
-        "gen_s": 5.2
-      }
-    ]
-  },
-  {
-    "id": "c13",
-    "text": "It pulls its best AI labs into one giant complex, next to the largest nuclear power plant in the world.",
-    "ok": true,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": true,
-        "dur_s": 6.47,
-        "words_heard": 0.95,
-        "heard": "It pulls its best AI labs into one giant complex, next to the largest nuclear power plant in",
-        "gen_s": 6.1
-      }
-    ]
-  },
-  {
-    "id": "c28",
-    "text": "So they ran the numbers again.",
-    "ok": true,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": true,
-        "dur_s": 1.93,
-        "words_heard": 1.0,
-        "heard": "So they ran the numbers again.",
-        "gen_s": 3.1
-      }
-    ]
-  },
-  {
-    "id": "d12",
-    "text": "The first AI that writes code better than any human alive.",
-    "ok": true,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": true,
-        "dur_s": 3.8,
-        "words_heard": 1.0,
-        "heard": "The first AI that writes code better than any human alive.",
-        "gen_s": 4.3
-      }
-    ]
-  },
-  {
-    "id": "d25",
-    "text": "It's the one they kept.",
-    "ok": true,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": true,
-        "dur_s": 1.67,
-        "words_heard": 1.0,
-        "heard": "It's the one they kept.",
-        "gen_s": 2.9
-      }
-    ]
-  },
-  {
-    "id": "e15",
-    "text": "A secret memo is leaked to the New York Times.",
-    "ok": true,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": true,
-        "dur_s": 2.93,
-        "words_heard": 1.0,
-        "heard": "A secret memo is leaked to the New York Times.",
-        "gen_s": 3.8
-      }
-    ]
-  },
-  {
-    "id": "f9",
-    "text": "It never needs to take control. People hand it over.",
-    "ok": true,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": true,
-        "dur_s": 3.53,
-        "words_heard": 1.0,
-        "heard": "It never needs to take control, people hand it over.",
+        "heard": "chatbots everywhere, AI that thinks before it answers.  He saw a lot of it coming.",
         "gen_s": 4.2
       }
     ]
   },
   {
-    "id": "f22",
-    "text": "And the new AI waits.",
+    "id": "g4a",
+    "text": "In America, the biggest AI companies are merged into one project, watched by a single committee.",
     "ok": true,
     "tries": [
       {
-        "seed": 11,
+        "seed": 41,
         "ok": true,
-        "dur_s": 1.87,
+        "dur_s": 5.67,
         "words_heard": 1.0,
-        "heard": "And the new AI waits.",
-        "gen_s": 3.1
-      }
-    ]
-  },
-  {
-    "id": "g5",
-    "text": "America and China sign a treaty. The robots still come. So do the cures.",
-    "ok": true,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": true,
-        "dur_s": 4.73,
-        "words_heard": 1.0,
-        "heard": "America and China sign a treaty. The robots still come. So do the cures.",
+        "heard": "In America, the biggest AI companies are merged into one project.  Watched by a single committee.",
         "gen_s": 5.0
       }
     ]

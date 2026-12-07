@@ -1,17 +1,1 @@
-[
-  {
-    "id": "d9c",
-    "text": "Some in Washington want to take over the AI companies. Tech leaders warn it would kill the goose that lays the golden eggs.",
-    "ok": true,
-    "tries": [
-      {
-        "seed": 41,
-        "ok": true,
-        "dur_s": 6.07,
-        "words_heard": 1.0,
-        "heard": "Some in Washington want to take over the AI companies.  Tech leaders warn it would kill the goose that lays the golden eggs.",
-        "gen_s": 4.8
-      }
-    ]
-  }
-]
+[]

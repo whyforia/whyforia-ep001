@@ -1,31 +1,16 @@
 [
   {
-    "id": "b4a",
-    "text": "Chatbots everywhere. AI that thinks before it answers. He saw a lot of it coming.",
+    "id": "c7",
+    "text": "Its new model, Agent One, is very good at one particular job.",
     "ok": true,
     "tries": [
       {
-        "seed": 41,
+        "seed": 61,
         "ok": true,
-        "dur_s": 5.33,
+        "dur_s": 4.2,
         "words_heard": 1.0,
-        "heard": "chatbots everywhere, AI that thinks before it answers.  He saw a lot of it coming.",
-        "gen_s": 4.2
-      }
-    ]
-  },
-  {
-    "id": "g4a",
-    "text": "In America, the biggest AI companies are merged into one project, watched by a single committee.",
-    "ok": true,
-    "tries": [
-      {
-        "seed": 41,
-        "ok": true,
-        "dur_s": 5.67,
-        "words_heard": 1.0,
-        "heard": "In America, the biggest AI companies are merged into one project.  Watched by a single committee.",
-        "gen_s": 5.0
+        "heard": "Its new model, Agent 1, is very good at one particular job.",
+        "gen_s": 3.5
       }
     ]
   }

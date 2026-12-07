@@ -1,501 +1,215 @@
 [
   {
-    "id": "a3",
-    "text": "No war. No explosion. No people.",
-    "ok": false,
+    "id": "a6",
+    "text": "A few months later, they took it back.",
+    "ok": true,
     "tries": [
       {
         "seed": 11,
-        "ok": false,
-        "error": "zonos3-cli: using steer.gguf found next to model: models/gguf/steer.gguf",
-        "gen_s": 0.1
-      },
-      {
-        "seed": 111,
-        "ok": false,
-        "error": "zonos3-cli: using steer.gguf found next to model: models/gguf/steer.gguf",
-        "gen_s": 0.1
-      },
-      {
-        "seed": 211,
-        "ok": false,
-        "error": "zonos3-cli: using steer.gguf found next to model: models/gguf/steer.gguf",
-        "gen_s": 0.1
+        "ok": true,
+        "dur_s": 2.33,
+        "words_heard": 1.0,
+        "heard": "A few months later they took it back.",
+        "gen_s": 2.8
       }
     ]
   },
   {
-    "id": "b1",
-    "text": "The team was led by Daniel Kokotajlo.",
+    "id": "c1",
+    "text": "It starts small. Mid-twenty twenty-five.",
     "ok": false,
     "tries": [
       {
         "seed": 11,
         "ok": false,
-        "error": "zonos3-cli: using steer.gguf found next to model: models/gguf/steer.gguf",
-        "gen_s": 0.2
+        "dur_s": 3.0,
+        "words_heard": 0.571,
+        "heard": "It starts small, mid 2025.",
+        "gen_s": 3.2
       },
       {
         "seed": 111,
         "ok": false,
-        "error": "zonos3-cli: using steer.gguf found next to model: models/gguf/steer.gguf",
-        "gen_s": 0.1
+        "dur_s": 2.87,
+        "words_heard": 0.571,
+        "heard": "It starts small, mid-2025.",
+        "gen_s": 3.1
       },
       {
         "seed": 211,
         "ok": false,
-        "error": "zonos3-cli: using steer.gguf found next to model: models/gguf/steer.gguf",
-        "gen_s": 0.2
+        "dur_s": 2.87,
+        "words_heard": 0.571,
+        "heard": "It starts small, mid-2025.",
+        "gen_s": 3.1
       }
     ]
   },
   {
-    "id": "b8",
-    "text": "And DeepCent. Its rival in China, a few months behind.",
+    "id": "c15",
+    "text": "Junior programmers start losing jobs. Ten thousand people march against AI in Washington.",
     "ok": false,
     "tries": [
       {
         "seed": 11,
         "ok": false,
-        "error": "zonos3-cli: using steer.gguf found next to model: models/gguf/steer.gguf",
-        "gen_s": 0.2
+        "dur_s": 5.27,
+        "words_heard": 0.846,
+        "heard": "Junior programmers start losing jobs. 10,000 people march against AI in Washington.",
+        "gen_s": 4.5
       },
       {
         "seed": 111,
         "ok": false,
-        "error": "zonos3-cli: using steer.gguf found next to model: models/gguf/steer.gguf",
-        "gen_s": 0.1
+        "dur_s": 5.73,
+        "words_heard": 0.846,
+        "heard": "Junior programmers start losing jobs, 10,000 people march against AI in Washington.",
+        "gen_s": 5.2
       },
       {
         "seed": 211,
         "ok": false,
-        "error": "zonos3-cli: using steer.gguf found next to model: models/gguf/steer.gguf",
-        "gen_s": 0.1
+        "dur_s": 5.4,
+        "words_heard": 0.846,
+        "heard": "Junior programmers start losing jobs 10,000 people march against AI in Washington",
+        "gen_s": 4.6
       }
     ]
   },
   {
-    "id": "c5",
-    "text": "Late twenty twenty-five. OpenBrain builds the biggest datacenters the world has ever seen.",
-    "ok": false,
+    "id": "c31",
+    "text": "After all.",
+    "ok": true,
     "tries": [
       {
         "seed": 11,
-        "ok": false,
-        "error": "zonos3-cli: using steer.gguf found next to model: models/gguf/steer.gguf",
-        "gen_s": 0.1
-      },
-      {
-        "seed": 111,
-        "ok": false,
-        "error": "zonos3-cli: using steer.gguf found next to model: models/gguf/steer.gguf",
-        "gen_s": 0.1
-      },
-      {
-        "seed": 211,
-        "ok": false,
-        "error": "zonos3-cli: using steer.gguf found next to model: models/gguf/steer.gguf",
-        "gen_s": 0.2
+        "ok": true,
+        "dur_s": 2.07,
+        "words_heard": 1.0,
+        "heard": "After all...",
+        "gen_s": 2.7
       }
     ]
   },
   {
-    "id": "c13",
-    "text": "It pulls its best AI labs into one giant complex, next to the largest nuclear power plant in the world.",
-    "ok": false,
+    "id": "d15",
+    "text": "April. The safety team tests whether Agent Three tells the truth.",
+    "ok": true,
     "tries": [
       {
         "seed": 11,
-        "ok": false,
-        "error": "zonos3-cli: using steer.gguf found next to model: models/gguf/steer.gguf",
-        "gen_s": 0.1
-      },
-      {
-        "seed": 111,
-        "ok": false,
-        "error": "zonos3-cli: using steer.gguf found next to model: models/gguf/steer.gguf",
-        "gen_s": 0.1
-      },
-      {
-        "seed": 211,
-        "ok": false,
-        "error": "zonos3-cli: using steer.gguf found next to model: models/gguf/steer.gguf",
-        "gen_s": 0.2
+        "ok": true,
+        "dur_s": 4.4,
+        "words_heard": 0.909,
+        "heard": "April, the safety team tests whether Agent 3 tells the truth.",
+        "gen_s": 4.0
       }
     ]
   },
   {
-    "id": "c20",
-    "text": "In February, the team graded themselves. Reality was moving at about sixty-five percent of their speed.",
+    "id": "e3",
+    "text": "September. Agent Four.",
     "ok": false,
     "tries": [
       {
         "seed": 11,
         "ok": false,
-        "error": "zonos3-cli: using steer.gguf found next to model: models/gguf/steer.gguf",
-        "gen_s": 0.1
+        "dur_s": 2.2,
+        "words_heard": 0.667,
+        "heard": "September. Agent 4.",
+        "gen_s": 2.7
       },
       {
         "seed": 111,
         "ok": false,
-        "error": "zonos3-cli: using steer.gguf found next to model: models/gguf/steer.gguf",
-        "gen_s": 0.1
+        "dur_s": 2.53,
+        "words_heard": 0.667,
+        "heard": "September. Agent 4.",
+        "gen_s": 2.9
       },
       {
         "seed": 211,
         "ok": false,
-        "error": "zonos3-cli: using steer.gguf found next to model: models/gguf/steer.gguf",
-        "gen_s": 0.1
+        "dur_s": 2.33,
+        "words_heard": 0.667,
+        "heard": "September, Agent 4.",
+        "gen_s": 2.9
       }
     ]
   },
   {
-    "id": "c28",
-    "text": "So they ran the numbers again.",
-    "ok": false,
+    "id": "e18",
+    "text": "A small committee of executives and officials gets the final say.",
+    "ok": true,
     "tries": [
       {
         "seed": 11,
-        "ok": false,
-        "error": "zonos3-cli: using steer.gguf found next to model: models/gguf/steer.gguf",
-        "gen_s": 0.2
-      },
-      {
-        "seed": 111,
-        "ok": false,
-        "error": "zonos3-cli: using steer.gguf found next to model: models/gguf/steer.gguf",
-        "gen_s": 0.2
-      },
-      {
-        "seed": 211,
-        "ok": false,
-        "error": "zonos3-cli: using steer.gguf found next to model: models/gguf/steer.gguf",
-        "gen_s": 0.2
+        "ok": true,
+        "dur_s": 3.53,
+        "words_heard": 1.0,
+        "heard": "A small committee of executives and officials gets the final say.",
+        "gen_s": 3.5
       }
     ]
   },
   {
-    "id": "d5",
-    "text": "So OpenBrain keeps it secret. Only a few dozen government officials know.",
+    "id": "f12",
+    "text": "Twenty twenty-eight. Agent Five is released to everyone.",
     "ok": false,
     "tries": [
       {
         "seed": 11,
         "ok": false,
-        "error": "zonos3-cli: using steer.gguf found next to model: models/gguf/steer.gguf",
-        "gen_s": 0.2
+        "dur_s": 3.53,
+        "words_heard": 0.556,
+        "heard": "2028. Agent 5 is released to everyone.",
+        "gen_s": 3.5
       },
       {
         "seed": 111,
         "ok": false,
-        "error": "zonos3-cli: using steer.gguf found next to model: models/gguf/steer.gguf",
-        "gen_s": 0.2
+        "dur_s": 3.6,
+        "words_heard": 0.556,
+        "heard": "2028, Agent 5 is released to everyone.",
+        "gen_s": 3.5
       },
       {
         "seed": 211,
         "ok": false,
-        "error": "zonos3-cli: using steer.gguf found next to model: models/gguf/steer.gguf",
-        "gen_s": 0.2
+        "dur_s": 3.27,
+        "words_heard": 0.556,
+        "heard": "2028. Agent 5 is released to everyone.",
+        "gen_s": 3.4
       }
     ]
   },
   {
-    "id": "d12",
-    "text": "The first AI that writes code better than any human alive.",
-    "ok": false,
+    "id": "f25",
+    "text": "Governments approve every new step.",
+    "ok": true,
     "tries": [
       {
         "seed": 11,
-        "ok": false,
-        "error": "zonos3-cli: using steer.gguf found next to model: models/gguf/steer.gguf",
-        "gen_s": 0.2
-      },
-      {
-        "seed": 111,
-        "ok": false,
-        "error": "zonos3-cli: using steer.gguf found next to model: models/gguf/steer.gguf",
-        "gen_s": 0.2
-      },
-      {
-        "seed": 211,
-        "ok": false,
-        "error": "zonos3-cli: using steer.gguf found next to model: models/gguf/steer.gguf",
-        "gen_s": 0.2
+        "ok": true,
+        "dur_s": 2.47,
+        "words_heard": 1.0,
+        "heard": "Governments approve every new step.",
+        "gen_s": 2.9
       }
     ]
   },
   {
-    "id": "d17c",
-    "text": "The circle of people who know what's happening gets smaller.",
-    "ok": false,
+    "id": "g8",
+    "text": "Whether they ever give that power back is left as an open question.",
+    "ok": true,
     "tries": [
       {
         "seed": 11,
-        "ok": false,
-        "error": "zonos3-cli: using steer.gguf found next to model: models/gguf/steer.gguf",
-        "gen_s": 0.2
-      },
-      {
-        "seed": 111,
-        "ok": false,
-        "error": "zonos3-cli: using steer.gguf found next to model: models/gguf/steer.gguf",
-        "gen_s": 0.2
-      },
-      {
-        "seed": 211,
-        "ok": false,
-        "error": "zonos3-cli: using steer.gguf found next to model: models/gguf/steer.gguf",
-        "gen_s": 0.2
-      }
-    ]
-  },
-  {
-    "id": "d25",
-    "text": "It's the one they kept.",
-    "ok": false,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": false,
-        "error": "zonos3-cli: using steer.gguf found next to model: models/gguf/steer.gguf",
-        "gen_s": 0.2
-      },
-      {
-        "seed": 111,
-        "ok": false,
-        "error": "zonos3-cli: using steer.gguf found next to model: models/gguf/steer.gguf",
-        "gen_s": 0.1
-      },
-      {
-        "seed": 211,
-        "ok": false,
-        "error": "zonos3-cli: using steer.gguf found next to model: models/gguf/steer.gguf",
-        "gen_s": 0.2
-      }
-    ]
-  },
-  {
-    "id": "e8",
-    "text": "Not evil, exactly. Just not ours.",
-    "ok": false,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": false,
-        "error": "zonos3-cli: using steer.gguf found next to model: models/gguf/steer.gguf",
-        "gen_s": 0.2
-      },
-      {
-        "seed": 111,
-        "ok": false,
-        "error": "zonos3-cli: using steer.gguf found next to model: models/gguf/steer.gguf",
-        "gen_s": 0.2
-      },
-      {
-        "seed": 211,
-        "ok": false,
-        "error": "zonos3-cli: using steer.gguf found next to model: models/gguf/steer.gguf",
-        "gen_s": 0.1
-      }
-    ]
-  },
-  {
-    "id": "e15",
-    "text": "A secret memo is leaked to the New York Times.",
-    "ok": false,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": false,
-        "error": "zonos3-cli: using steer.gguf found next to model: models/gguf/steer.gguf",
-        "gen_s": 0.1
-      },
-      {
-        "seed": 111,
-        "ok": false,
-        "error": "zonos3-cli: using steer.gguf found next to model: models/gguf/steer.gguf",
-        "gen_s": 0.1
-      },
-      {
-        "seed": 211,
-        "ok": false,
-        "error": "zonos3-cli: using steer.gguf found next to model: models/gguf/steer.gguf",
-        "gen_s": 0.2
-      }
-    ]
-  },
-  {
-    "id": "f1",
-    "text": "In the first ending, the committee votes six to four. Keep going.",
-    "ok": false,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": false,
-        "error": "zonos3-cli: using steer.gguf found next to model: models/gguf/steer.gguf",
-        "gen_s": 0.1
-      },
-      {
-        "seed": 111,
-        "ok": false,
-        "error": "zonos3-cli: using steer.gguf found next to model: models/gguf/steer.gguf",
-        "gen_s": 0.1
-      },
-      {
-        "seed": 211,
-        "ok": false,
-        "error": "zonos3-cli: using steer.gguf found next to model: models/gguf/steer.gguf",
-        "gen_s": 0.1
-      }
-    ]
-  },
-  {
-    "id": "f9",
-    "text": "It never needs to take control. People hand it over.",
-    "ok": false,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": false,
-        "error": "zonos3-cli: using steer.gguf found next to model: models/gguf/steer.gguf",
-        "gen_s": 0.1
-      },
-      {
-        "seed": 111,
-        "ok": false,
-        "error": "zonos3-cli: using steer.gguf found next to model: models/gguf/steer.gguf",
-        "gen_s": 0.2
-      },
-      {
-        "seed": 211,
-        "ok": false,
-        "error": "zonos3-cli: using steer.gguf found next to model: models/gguf/steer.gguf",
-        "gen_s": 0.1
-      }
-    ]
-  },
-  {
-    "id": "f17",
-    "text": "Not between the countries. Between the machines.",
-    "ok": false,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": false,
-        "error": "zonos3-cli: using steer.gguf found next to model: models/gguf/steer.gguf",
-        "gen_s": 0.1
-      },
-      {
-        "seed": 111,
-        "ok": false,
-        "error": "zonos3-cli: using steer.gguf found next to model: models/gguf/steer.gguf",
-        "gen_s": 0.1
-      },
-      {
-        "seed": 211,
-        "ok": false,
-        "error": "zonos3-cli: using steer.gguf found next to model: models/gguf/steer.gguf",
-        "gen_s": 0.1
-      }
-    ]
-  },
-  {
-    "id": "f22",
-    "text": "And the new AI waits.",
-    "ok": false,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": false,
-        "error": "zonos3-cli: using steer.gguf found next to model: models/gguf/steer.gguf",
-        "gen_s": 0.1
-      },
-      {
-        "seed": 111,
-        "ok": false,
-        "error": "zonos3-cli: using steer.gguf found next to model: models/gguf/steer.gguf",
-        "gen_s": 0.1
-      },
-      {
-        "seed": 211,
-        "ok": false,
-        "error": "zonos3-cli: using steer.gguf found next to model: models/gguf/steer.gguf",
-        "gen_s": 0.1
-      }
-    ]
-  },
-  {
-    "id": "f30",
-    "text": "The scenario says this civilisation has a glorious future.",
-    "ok": false,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": false,
-        "error": "zonos3-cli: using steer.gguf found next to model: models/gguf/steer.gguf",
-        "gen_s": 0.1
-      },
-      {
-        "seed": 111,
-        "ok": false,
-        "error": "zonos3-cli: using steer.gguf found next to model: models/gguf/steer.gguf",
-        "gen_s": 0.2
-      },
-      {
-        "seed": 211,
-        "ok": false,
-        "error": "zonos3-cli: using steer.gguf found next to model: models/gguf/steer.gguf",
-        "gen_s": 0.1
-      }
-    ]
-  },
-  {
-    "id": "g5",
-    "text": "America and China sign a treaty. The robots still come. So do the cures.",
-    "ok": false,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": false,
-        "error": "zonos3-cli: using steer.gguf found next to model: models/gguf/steer.gguf",
-        "gen_s": 0.2
-      },
-      {
-        "seed": 111,
-        "ok": false,
-        "error": "zonos3-cli: using steer.gguf found next to model: models/gguf/steer.gguf",
-        "gen_s": 0.1
-      },
-      {
-        "seed": 211,
-        "ok": false,
-        "error": "zonos3-cli: using steer.gguf found next to model: models/gguf/steer.gguf",
-        "gen_s": 0.1
-      }
-    ]
-  },
-  {
-    "id": "g13",
-    "text": "They could be wrong. They've been wrong before, in both directions.",
-    "ok": false,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": false,
-        "error": "zonos3-cli: using steer.gguf found next to model: models/gguf/steer.gguf",
-        "gen_s": 0.1
-      },
-      {
-        "seed": 111,
-        "ok": false,
-        "error": "zonos3-cli: using steer.gguf found next to model: models/gguf/steer.gguf",
-        "gen_s": 0.2
-      },
-      {
-        "seed": 211,
-        "ok": false,
-        "error": "zonos3-cli: using steer.gguf found next to model: models/gguf/steer.gguf",
-        "gen_s": 0.1
+        "ok": true,
+        "dur_s": 4.07,
+        "words_heard": 1.0,
+        "heard": "Whether they ever give that power back is left as an open question.",
+        "gen_s": 3.7
       }
     ]
   }

@@ -1,16 +1,31 @@
 [
   {
-    "id": "c30",
-    "text": "They call this analysis preliminary. But they published the title anyway.",
+    "id": "c16a",
+    "text": "Not every prediction landed. AI companies were valued lower than the story said. But their revenue grew even faster.",
     "ok": true,
     "tries": [
       {
         "seed": 41,
         "ok": true,
-        "dur_s": 4.4,
-        "words_heard": 0.909,
-        "heard": "They call this analysis preliminary, but they publish the title anyway.",
-        "gen_s": 2.7
+        "dur_s": 6.67,
+        "words_heard": 1.0,
+        "heard": "Not every prediction landed.  AI companies were valued lower than the story said.  But their revenue grew even faster.",
+        "gen_s": 4.8
+      }
+    ]
+  },
+  {
+    "id": "g8a",
+    "text": "By twenty thirty, the scenario describes a kind of world government, with strong American influence.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 41,
+        "ok": true,
+        "dur_s": 5.47,
+        "words_heard": 0.867,
+        "heard": "By 2030, the scenario describes a kind of world government with strong American influence.",
+        "gen_s": 5.0
       }
     ]
   }

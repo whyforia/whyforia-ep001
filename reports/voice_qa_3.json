@@ -1,0 +1,34 @@
+[
+ {
+  "id": "c30",
+  "text": "They call this analysis preliminary. But they still put that title on it.",
+  "dur": 4.4,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.96,
+  "tail_cut": false,
+  "wps": 2.95,
+  "heard": {
+   "large-v3": "they call this analysis preliminary but they still put that title on it",
+   "medium.en": "they call this analysis preliminary but they still put that title on it"
+  },
+  "ok": true
+ },
+ {
+  "id": "c7",
+  "text": "Its new model, Agent One, is very good at one particular job.",
+  "dur": 4.2,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.52,
+  "tail_cut": false,
+  "wps": 2.86,
+  "heard": {
+   "large-v3": "its new model agent one is very good at one particular job",
+   "medium.en": "its new model agent one is very good at one particular job"
+  },
+  "ok": true
+ }
+]

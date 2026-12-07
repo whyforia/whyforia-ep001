@@ -1,17 +1,1 @@
-[
-  {
-    "id": "d15a",
-    "text": "So they set traps. Fake chances to misbehave, to see if it takes the bait.",
-    "ok": true,
-    "tries": [
-      {
-        "seed": 41,
-        "ok": true,
-        "dur_s": 5.2,
-        "words_heard": 1.0,
-        "heard": "So they set traps, fake chances to misbehave, to see if it takes the bait.",
-        "gen_s": 5.0
-      }
-    ]
-  }
-]
+[]

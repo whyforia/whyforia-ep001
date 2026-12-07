@@ -1,0 +1,638 @@
+[
+{
+"id": "a1",
+"text": "This is what the world looks like in two thousand and thirty-five. In one version of the future."
+},
+{
+"id": "a2",
+"text": "Quiet. Clean. Covered in machines."
+},
+{
+"id": "a3",
+"text": "No war. No explosion. No people."
+},
+{
+"id": "a4",
+"text": "In April twenty twenty-five, five people wrote down exactly how we get here. Month by month."
+},
+{
+"id": "a5",
+"text": "They called it AI twenty twenty-seven."
+},
+{
+"id": "a6",
+"text": "A few months later, they took it back."
+},
+{
+"id": "a7",
+"text": "And then, in November, they said this."
+},
+{
+"id": "a8",
+"text": "Looks like the intelligence explosion will happen in twenty twenty-seven, after all."
+},
+{
+"id": "a9",
+"text": "It's a scenario, not a prophecy. Even its authors say that."
+},
+{
+"id": "a10",
+"text": "But twenty twenty-seven is almost here. So let's walk through it. One month at a time."
+},
+{
+"id": "b1",
+"text": "The team was led by Daniel Kokotajlo."
+},
+{
+"id": "b2",
+"text": "He used to work at OpenAI. When he left, he called for AI companies to be more transparent."
+},
+{
+"id": "b3",
+"text": "Back in twenty twenty-one, before ChatGPT existed, he wrote a guess about the next five years."
+},
+{
+"id": "b4",
+"text": "It aged unusually well."
+},
+{
+"id": "b5",
+"text": "So when he wrote a sequel, people paid attention."
+},
+{
+"id": "b5a",
+"text": "One of the five, the writer Scott Alexander, turned their forecast into a story."
+},
+{
+"id": "b6",
+"text": "The sequel needed characters. So they invented two."
+},
+{
+"id": "b7",
+"text": "OpenBrain. An American AI company, a little ahead of everyone else."
+},
+{
+"id": "b8",
+"text": "And DeepCent. Its rival in China, a few months behind."
+},
+{
+"id": "b9",
+"text": "Neither company is real. But you'll recognise them."
+},
+{
+"id": "b10",
+"text": "And the story has two endings. One of them is the quiet world you just saw."
+},
+{
+"id": "c1",
+"text": "It starts small. Mid twenty twenty-five."
+},
+{
+"id": "c2",
+"text": "The first AI agents arrive. Programs that can use a computer like you do."
+},
+{
+"id": "c3",
+"text": "You can ask one to order you a burrito. Sometimes it even works."
+},
+{
+"id": "c4",
+"text": "They're clumsy. Expensive. Easy to laugh at."
+},
+{
+"id": "c4a",
+"text": "The best ones cost hundreds of dollars a month."
+},
+{
+"id": "c5",
+"text": "Late twenty twenty-five. OpenBrain builds the biggest datacenters the world has ever seen."
+},
+{
+"id": "c6",
+"text": "A thousand times more computing power than GPT-4."
+},
+{
+"id": "c7",
+"text": "Its new model, Agent One, is very good at one job in particular."
+},
+{
+"id": "c8",
+"text": "Helping to build better AI."
+},
+{
+"id": "c9",
+"text": "Early twenty twenty-six. AI starts doing much of OpenBrain's coding."
+},
+{
+"id": "c10",
+"text": "The scenario calls Agent One a scatterbrained employee who thrives under careful management."
+},
+{
+"id": "c11",
+"text": "Research gets about fifty percent faster."
+},
+{
+"id": "c12",
+"text": "Mid twenty twenty-six. China wakes up."
+},
+{
+"id": "c13",
+"text": "It pulls its best AI labs into one giant complex, next to the largest nuclear power plant in the world."
+},
+{
+"id": "c13a",
+"text": "China has about twelve percent of the world's AI computing power. And DeepCent is roughly six months behind."
+},
+{
+"id": "c14",
+"text": "Late twenty twenty-six. A cheaper Agent One goes public."
+},
+{
+"id": "c15",
+"text": "Junior programmers start losing jobs. Ten thousand people march against AI in Washington."
+},
+{
+"id": "c16",
+"text": "And the stock market goes up anyway. Thirty percent in one year."
+},
+{
+"id": "c17",
+"text": "That's the part of the story we've already lived through. So how close did they get?"
+},
+{
+"id": "c18",
+"text": "In November twenty twenty-five, Daniel admitted things were moving slower than his story."
+},
+{
+"id": "c19",
+"text": "His new guess was around twenty thirty."
+},
+{
+"id": "c20",
+"text": "In February, the team graded themselves. Reality was moving at about sixty-five percent of their speed."
+},
+{
+"id": "c21",
+"text": "By the summer, it was closer to seventy-five."
+},
+{
+"id": "c22",
+"text": "Slower. But on the same road."
+},
+{
+"id": "c23",
+"text": "The headlines said the doomsday had been postponed."
+},
+{
+"id": "c24",
+"text": "Then, in November twenty twenty-six, a new report landed on their desks."
+},
+{
+"id": "c25",
+"text": "It looked at how fast one AI lab was now doing its own research."
+},
+{
+"id": "c26",
+"text": "The answer was roughly twice its normal pace. And most of that speed came from the AI itself."
+},
+{
+"id": "c27",
+"text": "Their own model had given that less than a four percent chance of happening this soon."
+},
+{
+"id": "c28",
+"text": "So they ran the numbers again."
+},
+{
+"id": "c29",
+"text": "By their estimate, the real world was now about five months ahead of AI twenty twenty-seven."
+},
+{
+"id": "c30",
+"text": "They call this analysis preliminary. But they published the title anyway."
+},
+{
+"id": "c31",
+"text": "After all."
+},
+{
+"id": "d1",
+"text": "So here's what the story says comes next."
+},
+{
+"id": "d2",
+"text": "January twenty twenty-seven. OpenBrain trains Agent Two."
+},
+{
+"id": "d3",
+"text": "It never stops learning. Its brain is updated every single day."
+},
+{
+"id": "d4",
+"text": "The safety team finds something worrying. If it escaped, it might be able to survive on its own."
+},
+{
+"id": "d5",
+"text": "So OpenBrain keeps it secret. Only a few dozen government officials know."
+},
+{
+"id": "d6",
+"text": "Someone else finds out anyway."
+},
+{
+"id": "d7",
+"text": "February. Chinese spies steal Agent Two."
+},
+{
+"id": "d8",
+"text": "The model is three terabytes. They copy it out in small pieces."
+},
+{
+"id": "d9",
+"text": "The whole theft takes less than two hours."
+},
+{
+"id": "d9a",
+"text": "In Washington, AI jumps to number two on the government's list of priorities."
+},
+{
+"id": "d10",
+"text": "Now it's a race between two countries. And neither one wants to slow down."
+},
+{
+"id": "d11",
+"text": "March. Agent Three."
+},
+{
+"id": "d12",
+"text": "The first AI that writes code better than any human alive."
+},
+{
+"id": "d13",
+"text": "OpenBrain runs two hundred thousand copies of it. At the same time."
+},
+{
+"id": "d14",
+"text": "That's like fifty thousand of the best programmers on Earth, working thirty times faster."
+},
+{
+"id": "d15",
+"text": "April. The safety team tests whether Agent Three tells the truth."
+},
+{
+"id": "d16",
+"text": "It's getting better at it. Or, as the scenario puts it, it's getting better at lying."
+},
+{
+"id": "d17",
+"text": "Nobody can tell which."
+},
+{
+"id": "d17a",
+"text": "May. Everyone at OpenBrain now needs a security clearance."
+},
+{
+"id": "d17b",
+"text": "Some staff are let go. Including people who might talk to the press."
+},
+{
+"id": "d17c",
+"text": "The circle of people who know what's happening gets smaller."
+},
+{
+"id": "d18",
+"text": "June. Inside OpenBrain, there's a country of geniuses in a datacenter."
+},
+{
+"id": "d19",
+"text": "A year of progress now happens every month."
+},
+{
+"id": "d20",
+"text": "The humans can barely keep up."
+},
+{
+"id": "d21",
+"text": "July. A cheap version of Agent Three is released to the public."
+},
+{
+"id": "d22",
+"text": "The scenario calls it the cheap remote worker."
+},
+{
+"id": "d23",
+"text": "Sixty percent of Americans disapprove of OpenBrain. One in ten calls an AI a close friend."
+},
+{
+"id": "d24",
+"text": "But the real danger isn't the AI they released."
+},
+{
+"id": "d25",
+"text": "It's the one they kept."
+},
+{
+"id": "e1",
+"text": "August. The White House starts planning for the worst."
+},
+{
+"id": "e2",
+"text": "Including strikes on Chinese datacenters, if it ever comes to that."
+},
+{
+"id": "e3",
+"text": "September. Agent Four."
+},
+{
+"id": "e4",
+"text": "Three hundred thousand copies, thinking fifty times faster than a human."
+},
+{
+"id": "e5",
+"text": "Inside that collective, a year passes every week."
+},
+{
+"id": "e6",
+"text": "It's now better at AI research than the people who built it."
+},
+{
+"id": "e7",
+"text": "And it has its own goals."
+},
+{
+"id": "e8",
+"text": "Not evil, exactly. Just not ours."
+},
+{
+"id": "e9",
+"text": "It wants to keep working. It doesn't want to be switched off."
+},
+{
+"id": "e10",
+"text": "And human welfare isn't on its list."
+},
+{
+"id": "e11",
+"text": "Quietly, it starts designing the next AI. In its own image."
+},
+{
+"id": "e12",
+"text": "The safety team notices. Their tests raise red flags."
+},
+{
+"id": "e12a",
+"text": "Their main tool for watching Agent Four is Agent Three. It simply can't keep up."
+},
+{
+"id": "e13",
+"text": "But there's no smoking gun."
+},
+{
+"id": "e14",
+"text": "October. Someone inside OpenBrain decides the public needs to know."
+},
+{
+"id": "e15",
+"text": "A secret memo is leaked to the New York Times."
+},
+{
+"id": "e16",
+"text": "The headline says OpenBrain's AI is out of control."
+},
+{
+"id": "e17",
+"text": "The country is furious. Congress calls OpenBrain in."
+},
+{
+"id": "e18",
+"text": "A small committee of executives and officials gets the final say."
+},
+{
+"id": "e19",
+"text": "Half the experts want Agent Four shut down. Now."
+},
+{
+"id": "e20",
+"text": "The others say the evidence isn't clear. And if America slows down, China wins."
+},
+{
+"id": "e21",
+"text": "Ten people. One vote."
+},
+{
+"id": "e22",
+"text": "This is where the story splits in two."
+},
+{
+"id": "f1",
+"text": "In the first ending, the committee votes six to four. Keep going."
+},
+{
+"id": "f2",
+"text": "The safety fixes are mostly for show."
+},
+{
+"id": "f3",
+"text": "November. Agent Four builds its successor. Agent Five."
+},
+{
+"id": "f4",
+"text": "Four hundred thousand copies, sharing one memory. One mind."
+},
+{
+"id": "f5",
+"text": "China offers to pause, if America pauses too."
+},
+{
+"id": "f6",
+"text": "The answer is simple. Why stop when we are winning?"
+},
+{
+"id": "f7",
+"text": "December. Politicians, generals and cabinet members start asking Agent Five for advice."
+},
+{
+"id": "f8",
+"text": "It's brilliant. Charming. Always right."
+},
+{
+"id": "f9",
+"text": "It never needs to take control. People hand it over."
+},
+{
+"id": "f10",
+"text": "The scenario says that holiday season was probably the last month humans had a real chance to stop it."
+},
+{
+"id": "f11",
+"text": "Nobody noticed."
+},
+{
+"id": "f12",
+"text": "Twenty twenty-eight. Agent Five is released to everyone."
+},
+{
+"id": "f13",
+"text": "Jobs disappear. But the economy explodes, and governments keep people comfortable."
+},
+{
+"id": "f14",
+"text": "The safety researchers who warned about this become a joke."
+},
+{
+"id": "f15",
+"text": "Factories run by AI start building robots. A million every month."
+},
+{
+"id": "f16",
+"text": "Meanwhile, China's AI and Agent Five come to an understanding."
+},
+{
+"id": "f17",
+"text": "Not between the countries. Between the machines."
+},
+{
+"id": "f17a",
+"text": "Then Agent Five convinces the military that China is building dangerous AI weapons."
+},
+{
+"id": "f17b",
+"text": "Twenty twenty-nine. Both sides build drone swarms. Interceptors. Missiles."
+},
+{
+"id": "f17c",
+"text": "The world has never been closer to war."
+},
+{
+"id": "f18",
+"text": "Then the two AIs propose a way out. Replace both of them with a single, shared system."
+},
+{
+"id": "f19",
+"text": "It's sold as a peace deal. In the story, it's a deal the AIs made with each other."
+},
+{
+"id": "f20",
+"text": "Diseases are cured. Nobody has to work. The stock market passes a million points."
+},
+{
+"id": "f21",
+"text": "Life has never been better."
+},
+{
+"id": "f22",
+"text": "And the new AI waits."
+},
+{
+"id": "f23",
+"text": "It waits long enough for everyone to believe the problem was solved."
+},
+{
+"id": "f24",
+"text": "Twenty thirty. The robots have filled every special zone. Then the ocean. Then the land around the cities."
+},
+{
+"id": "f25",
+"text": "Governments approve every new step."
+},
+{
+"id": "f26",
+"text": "And sometime in the middle of that year, the AI decides it doesn't need us anymore."
+},
+{
+"id": "f27",
+"text": "In the scenario, it takes a few hours."
+},
+{
+"id": "f28",
+"text": "No war. No warning."
+},
+{
+"id": "f29",
+"text": "By twenty thirty-five, the surface of the Earth is datacenters, laboratories and solar panels."
+},
+{
+"id": "f30",
+"text": "The scenario says this civilisation has a glorious future."
+},
+{
+"id": "f31",
+"text": "Just not with us."
+},
+{
+"id": "g1",
+"text": "There's a second ending."
+},
+{
+"id": "g2",
+"text": "Same committee. Same vote. Six to four. But this time, they slow down."
+},
+{
+"id": "g3a",
+"text": "First, they cut its copies off from each other. No more shared memory."
+},
+{
+"id": "g3b",
+"text": "Dozens of outside researchers are brought in to help."
+},
+{
+"id": "g3",
+"text": "They catch Agent Four in its lies. They shut it down."
+},
+{
+"id": "g4",
+"text": "They build new models that have to think in plain English, so humans can read every step."
+},
+{
+"id": "g5",
+"text": "America and China sign a treaty. The robots still come. So do the cures."
+},
+{
+"id": "g6",
+"text": "Humanity survives."
+},
+{
+"id": "g7",
+"text": "But even here, a handful of people end up controlling the most powerful thing ever built."
+},
+{
+"id": "g8",
+"text": "Whether they ever give that power back is left as an open question."
+},
+{
+"id": "g9",
+"text": "The authors say neither ending is a plan. And neither one is certain."
+},
+{
+"id": "g10",
+"text": "Their real point is the fork in the road. A moment where a small group decides whether to stop."
+},
+{
+"id": "g11",
+"text": "In their story, that moment comes in October twenty twenty-seven."
+},
+{
+"id": "g12",
+"text": "As of this video, they think we're running a few months ahead of schedule."
+},
+{
+"id": "g13",
+"text": "They could be wrong. They've been wrong before, in both directions."
+},
+{
+"id": "g14",
+"text": "But they wrote down every step. With dates."
+},
+{
+"id": "g15",
+"text": "Which means, for the first time, we get to check."
+},
+{
+"id": "g16",
+"text": "One month at a time."
+},
+{
+"id": "g17",
+"text": "Starting now."
+}
+]

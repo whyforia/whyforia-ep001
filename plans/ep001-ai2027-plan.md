@@ -25,6 +25,7 @@ Regula proprietarului (7 dec 2026, 23:51): ce discutăm și nu are obiecții = a
 - Fiecare scenă se mișcă; schimbare de cadru la 2–3 scene (prim-plan / larg / alt unghi).
 - Goluri de curiozitate la ~60–90 s, închise mereu.
 - **Muzică de tensiune pe tot parcursul** (excepție față de regula Siphon), puls, lovituri de bas pe tăieturi, ticăit la cartoanele cu date.
+- **Muzica se compune nouă, pentru Whyforia** (proprietarul, 8 dec 2026, 00:22: „nu folosești pe cea de la Siphon Files, fii creativ”): nicio piesă din `heist_tracks`/`heist_design`; partitură proprie în `sound/ep001/score.py`.
 - `check()` extins: niciun plan peste 5 s, niciun design repetat.
 
 ## Personaje și stil (acceptat)

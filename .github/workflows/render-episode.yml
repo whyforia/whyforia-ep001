@@ -103,7 +103,7 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v5
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+      - run: (for i in 1 2 3; do timeout 240 sudo apt-get update -qq && timeout 240 sudo apt-get install -y -qq ffmpeg > /dev/null && break; sleep 10; done)
       - name: Download parts + audio
         run: |
           gh release download "$TAG" --repo "$GITHUB_REPOSITORY" --pattern "part_*.mp4" --dir parts

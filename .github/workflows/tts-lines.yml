@@ -55,7 +55,7 @@ jobs:
           path: models
           key: zonos3-gguf-ptq-steer-spk-v2
       - shell: bash
-        run: "sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null\npip install -q -U huggingface_hub faster-whisper soundfile numpy\nif [ ! -f models/gguf/spk-encoder.gguf ]; then\n  hf\
+        run: "(for i in 1 2 3; do timeout 240 sudo apt-get update -qq && timeout 240 sudo apt-get install -y -qq ffmpeg > /dev/null && break; sleep 10; done)\npip install -q -U huggingface_hub faster-whisper soundfile numpy\nif [ ! -f models/gguf/spk-encoder.gguf ]; then\n  hf\
           \ download Zyphra/ZONOS3-Mini gguf/backbone-ptq.gguf gguf/zac-keep2.gguf gguf/steer.gguf gguf/spk-encoder.gguf --local-dir models\nfi\nls -la models/gguf zonos/servers/ggml/build/zonos3-cli zonos/servers/ggml/build/spk-encoder-cli\n"
       - name: Render lines
         env:

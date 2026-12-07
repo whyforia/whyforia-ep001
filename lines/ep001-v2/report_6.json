@@ -1,501 +1,175 @@
 [
   {
-    "id": "a7",
-    "text": "And then, in November, they said this.",
-    "ok": false,
+    "id": "b4",
+    "text": "It aged unusually well.",
+    "ok": true,
     "tries": [
       {
         "seed": 11,
-        "ok": false,
-        "error": "zonos3: backend = CPU | AMD EPYC 9V74 80-Core Processor; loaded 190 tensors, 0.58 GiB",
-        "gen_s": 6.6
-      },
-      {
-        "seed": 111,
-        "ok": false,
-        "error": "zonos3: backend = CPU | AMD EPYC 9V74 80-Core Processor; loaded 190 tensors, 0.58 GiB",
-        "gen_s": 6.6
-      },
-      {
-        "seed": 211,
-        "ok": false,
-        "error": "zonos3: backend = CPU | AMD EPYC 9V74 80-Core Processor; loaded 190 tensors, 0.58 GiB",
-        "gen_s": 7.4
+        "ok": true,
+        "dur_s": 2.33,
+        "words_heard": 1.0,
+        "heard": "It aged unusually well.",
+        "gen_s": 2.7
       }
     ]
   },
   {
-    "id": "b5",
-    "text": "So when he wrote a sequel, people paid attention.",
-    "ok": false,
+    "id": "c8",
+    "text": "Helping to build better AI.",
+    "ok": true,
     "tries": [
       {
         "seed": 11,
-        "ok": false,
-        "error": "zonos3: backend = CPU | AMD EPYC 9V74 80-Core Processor; loaded 190 tensors, 0.58 GiB",
-        "gen_s": 7.3
-      },
-      {
-        "seed": 111,
-        "ok": false,
-        "error": "zonos3: backend = CPU | AMD EPYC 9V74 80-Core Processor; loaded 190 tensors, 0.58 GiB",
-        "gen_s": 6.6
-      },
-      {
-        "seed": 211,
-        "ok": false,
-        "error": "zonos3: backend = CPU | AMD EPYC 9V74 80-Core Processor; loaded 190 tensors, 0.58 GiB",
-        "gen_s": 7.3
+        "ok": true,
+        "dur_s": 2.13,
+        "words_heard": 1.0,
+        "heard": "helping to build better AI.",
+        "gen_s": 2.6
       }
     ]
   },
   {
-    "id": "c2",
-    "text": "The first AI agents arrive. Programs that can use a computer like you do.",
-    "ok": false,
+    "id": "c23",
+    "text": "The headlines said the doomsday had been postponed.",
+    "ok": true,
     "tries": [
       {
         "seed": 11,
-        "ok": false,
-        "error": "zonos3: backend = CPU | AMD EPYC 9V74 80-Core Processor; loaded 190 tensors, 0.58 GiB",
-        "gen_s": 6.7
-      },
-      {
-        "seed": 111,
-        "ok": false,
-        "error": "zonos3: backend = CPU | AMD EPYC 9V74 80-Core Processor; loaded 190 tensors, 0.58 GiB",
-        "gen_s": 6.7
-      },
-      {
-        "seed": 211,
-        "ok": false,
-        "error": "zonos3: backend = CPU | AMD EPYC 9V74 80-Core Processor; loaded 190 tensors, 0.58 GiB",
-        "gen_s": 7.5
+        "ok": true,
+        "dur_s": 3.4,
+        "words_heard": 1.0,
+        "heard": "The headlines said the doomsday had been postponed.",
+        "gen_s": 3.2
       }
     ]
   },
   {
-    "id": "c9",
-    "text": "Early twenty twenty-six. AI starts doing much of OpenBrain's coding.",
-    "ok": false,
+    "id": "d8",
+    "text": "The model is three terabytes. They copy it out in small pieces.",
+    "ok": true,
     "tries": [
       {
         "seed": 11,
         "ok": false,
-        "error": "zonos3: backend = CPU | AMD EPYC 9V74 80-Core Processor; loaded 190 tensors, 0.58 GiB",
-        "gen_s": 7.4
+        "dur_s": 4.07,
+        "words_heard": 0.833,
+        "heard": "The model is 3TB, they copy it out in small pieces.",
+        "gen_s": 3.7
       },
       {
         "seed": 111,
-        "ok": false,
-        "error": "zonos3: backend = CPU | AMD EPYC 9V74 80-Core Processor; loaded 190 tensors, 0.58 GiB",
-        "gen_s": 7.1
-      },
-      {
-        "seed": 211,
-        "ok": false,
-        "error": "zonos3: backend = CPU | AMD EPYC 9V74 80-Core Processor; loaded 190 tensors, 0.58 GiB",
-        "gen_s": 7.2
+        "ok": true,
+        "dur_s": 4.0,
+        "words_heard": 0.917,
+        "heard": "The model is 3 terabytes. They copy it out in small pieces.",
+        "gen_s": 3.6
       }
     ]
   },
   {
-    "id": "c16",
-    "text": "And the stock market goes up anyway. Thirty percent in one year.",
-    "ok": false,
+    "id": "d20",
+    "text": "The humans can barely keep up.",
+    "ok": true,
     "tries": [
       {
         "seed": 11,
-        "ok": false,
-        "error": "zonos3: backend = CPU | AMD EPYC 9V74 80-Core Processor; loaded 190 tensors, 0.58 GiB",
-        "gen_s": 7.4
-      },
-      {
-        "seed": 111,
-        "ok": false,
-        "error": "zonos3: backend = CPU | AMD EPYC 9V74 80-Core Processor; loaded 190 tensors, 0.58 GiB",
-        "gen_s": 7.1
-      },
-      {
-        "seed": 211,
-        "ok": false,
-        "error": "zonos3: backend = CPU | AMD EPYC 9V74 80-Core Processor; loaded 190 tensors, 0.58 GiB",
-        "gen_s": 6.9
+        "ok": true,
+        "dur_s": 2.53,
+        "words_heard": 1.0,
+        "heard": "The humans can barely keep up.",
+        "gen_s": 2.8
       }
     ]
   },
   {
-    "id": "c24",
-    "text": "Then, in November twenty twenty-six, a new report landed on their desks.",
-    "ok": false,
+    "id": "e11",
+    "text": "Quietly, it starts designing the next AI. In its own image.",
+    "ok": true,
     "tries": [
       {
         "seed": 11,
-        "ok": false,
-        "error": "zonos3: backend = CPU | AMD EPYC 9V74 80-Core Processor; loaded 190 tensors, 0.58 GiB",
-        "gen_s": 7.2
-      },
-      {
-        "seed": 111,
-        "ok": false,
-        "error": "zonos3: backend = CPU | AMD EPYC 9V74 80-Core Processor; loaded 190 tensors, 0.58 GiB",
-        "gen_s": 7.6
-      },
-      {
-        "seed": 211,
-        "ok": false,
-        "error": "zonos3: backend = CPU | AMD EPYC 9V74 80-Core Processor; loaded 190 tensors, 0.58 GiB",
-        "gen_s": 7.4
+        "ok": true,
+        "dur_s": 4.4,
+        "words_heard": 1.0,
+        "heard": "Quietly, it starts designing the next AI in its own image.",
+        "gen_s": 3.8
       }
     ]
   },
   {
-    "id": "d1",
-    "text": "So here's what the story says comes next.",
+    "id": "f4",
+    "text": "Four hundred thousand copies, sharing one memory. One mind.",
     "ok": false,
     "tries": [
       {
         "seed": 11,
         "ok": false,
-        "error": "zonos3: backend = CPU | AMD EPYC 9V74 80-Core Processor; loaded 190 tensors, 0.58 GiB",
-        "gen_s": 7.4
+        "dur_s": 3.87,
+        "words_heard": 0.667,
+        "heard": "400,000 copies, sharing one memory, one mind.",
+        "gen_s": 3.5
       },
       {
         "seed": 111,
         "ok": false,
-        "error": "zonos3: backend = CPU | AMD EPYC 9V74 80-Core Processor; loaded 190 tensors, 0.58 GiB",
-        "gen_s": 7.5
+        "dur_s": 4.4,
+        "words_heard": 0.667,
+        "heard": "400,000 copies, sharing one memory.  One Mind.",
+        "gen_s": 3.8
       },
       {
         "seed": 211,
         "ok": false,
-        "error": "zonos3: backend = CPU | AMD EPYC 9V74 80-Core Processor; loaded 190 tensors, 0.58 GiB",
-        "gen_s": 6.4
+        "dur_s": 4.0,
+        "words_heard": 0.667,
+        "heard": "400,000 copies, sharing one memory, one mind.",
+        "gen_s": 3.6
       }
     ]
   },
   {
-    "id": "d9",
-    "text": "The whole theft takes less than two hours.",
-    "ok": false,
+    "id": "f17c",
+    "text": "The world has never been closer to war.",
+    "ok": true,
     "tries": [
       {
         "seed": 11,
-        "ok": false,
-        "error": "zonos3: backend = CPU | AMD EPYC 9V74 80-Core Processor; loaded 190 tensors, 0.58 GiB",
-        "gen_s": 7.3
-      },
-      {
-        "seed": 111,
-        "ok": false,
-        "error": "zonos3: backend = CPU | AMD EPYC 9V74 80-Core Processor; loaded 190 tensors, 0.58 GiB",
-        "gen_s": 7.4
-      },
-      {
-        "seed": 211,
-        "ok": false,
-        "error": "zonos3: backend = CPU | AMD EPYC 9V74 80-Core Processor; loaded 190 tensors, 0.58 GiB",
-        "gen_s": 7.3
+        "ok": true,
+        "dur_s": 2.93,
+        "words_heard": 1.0,
+        "heard": "The world has never been closer to war.",
+        "gen_s": 2.9
       }
     ]
   },
   {
-    "id": "d16",
-    "text": "It's getting better at it. Or, as the scenario puts it, it's getting better at lying.",
-    "ok": false,
+    "id": "g2",
+    "text": "Same committee. Same vote. Six to four. But this time, they slow down.",
+    "ok": true,
     "tries": [
       {
         "seed": 11,
-        "ok": false,
-        "error": "zonos3: backend = CPU | AMD EPYC 9V74 80-Core Processor; loaded 190 tensors, 0.58 GiB",
-        "gen_s": 7.1
-      },
-      {
-        "seed": 111,
-        "ok": false,
-        "error": "zonos3: backend = CPU | AMD EPYC 9V74 80-Core Processor; loaded 190 tensors, 0.58 GiB",
-        "gen_s": 7.6
-      },
-      {
-        "seed": 211,
-        "ok": false,
-        "error": "zonos3: backend = CPU | AMD EPYC 9V74 80-Core Processor; loaded 190 tensors, 0.58 GiB",
-        "gen_s": 7.3
+        "ok": true,
+        "dur_s": 5.13,
+        "words_heard": 1.0,
+        "heard": "Same committee. Same vote. Six to four.  But this time, they slow down.",
+        "gen_s": 4.1
       }
     ]
   },
   {
-    "id": "d21",
-    "text": "July. A cheap version of Agent Three is released to the public.",
-    "ok": false,
+    "id": "g16",
+    "text": "One month at a time.",
+    "ok": true,
     "tries": [
       {
         "seed": 11,
-        "ok": false,
-        "error": "zonos3: backend = CPU | AMD EPYC 9V74 80-Core Processor; loaded 190 tensors, 0.58 GiB",
-        "gen_s": 7.2
-      },
-      {
-        "seed": 111,
-        "ok": false,
-        "error": "zonos3: backend = CPU | AMD EPYC 9V74 80-Core Processor; loaded 190 tensors, 0.58 GiB",
-        "gen_s": 7.4
-      },
-      {
-        "seed": 211,
-        "ok": false,
-        "error": "zonos3: backend = CPU | AMD EPYC 9V74 80-Core Processor; loaded 190 tensors, 0.58 GiB",
-        "gen_s": 7.6
-      }
-    ]
-  },
-  {
-    "id": "e4",
-    "text": "Three hundred thousand copies, thinking fifty times faster than a human.",
-    "ok": false,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": false,
-        "error": "zonos3: backend = CPU | AMD EPYC 9V74 80-Core Processor; loaded 190 tensors, 0.58 GiB",
-        "gen_s": 7.5
-      },
-      {
-        "seed": 111,
-        "ok": false,
-        "error": "zonos3: backend = CPU | AMD EPYC 9V74 80-Core Processor; loaded 190 tensors, 0.58 GiB",
-        "gen_s": 7.7
-      },
-      {
-        "seed": 211,
-        "ok": false,
-        "error": "zonos3: backend = CPU | AMD EPYC 9V74 80-Core Processor; loaded 190 tensors, 0.58 GiB",
-        "gen_s": 8.1
-      }
-    ]
-  },
-  {
-    "id": "e12",
-    "text": "The safety team notices. Their tests raise red flags.",
-    "ok": false,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": false,
-        "error": "zonos3: backend = CPU | AMD EPYC 9V74 80-Core Processor; loaded 190 tensors, 0.58 GiB",
-        "gen_s": 8.4
-      },
-      {
-        "seed": 111,
-        "ok": false,
-        "error": "zonos3: backend = CPU | AMD EPYC 9V74 80-Core Processor; loaded 190 tensors, 0.58 GiB",
-        "gen_s": 7.0
-      },
-      {
-        "seed": 211,
-        "ok": false,
-        "error": "zonos3: backend = CPU | AMD EPYC 9V74 80-Core Processor; loaded 190 tensors, 0.58 GiB",
-        "gen_s": 7.9
-      }
-    ]
-  },
-  {
-    "id": "e19",
-    "text": "Half the experts want Agent Four shut down. Now.",
-    "ok": false,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": false,
-        "error": "zonos3: backend = CPU | AMD EPYC 9V74 80-Core Processor; loaded 190 tensors, 0.58 GiB",
-        "gen_s": 7.3
-      },
-      {
-        "seed": 111,
-        "ok": false,
-        "error": "zonos3: backend = CPU | AMD EPYC 9V74 80-Core Processor; loaded 190 tensors, 0.58 GiB",
-        "gen_s": 7.5
-      },
-      {
-        "seed": 211,
-        "ok": false,
-        "error": "zonos3: backend = CPU | AMD EPYC 9V74 80-Core Processor; loaded 190 tensors, 0.58 GiB",
-        "gen_s": 7.4
-      }
-    ]
-  },
-  {
-    "id": "f5",
-    "text": "China offers to pause, if America pauses too.",
-    "ok": false,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": false,
-        "error": "zonos3: backend = CPU | AMD EPYC 9V74 80-Core Processor; loaded 190 tensors, 0.58 GiB",
-        "gen_s": 7.5
-      },
-      {
-        "seed": 111,
-        "ok": false,
-        "error": "zonos3: backend = CPU | AMD EPYC 9V74 80-Core Processor; loaded 190 tensors, 0.58 GiB",
-        "gen_s": 7.2
-      },
-      {
-        "seed": 211,
-        "ok": false,
-        "error": "zonos3: backend = CPU | AMD EPYC 9V74 80-Core Processor; loaded 190 tensors, 0.58 GiB",
-        "gen_s": 7.1
-      }
-    ]
-  },
-  {
-    "id": "f13",
-    "text": "Jobs disappear. But the economy explodes, and governments keep people comfortable.",
-    "ok": false,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": false,
-        "error": "zonos3: backend = CPU | AMD EPYC 9V74 80-Core Processor; loaded 190 tensors, 0.58 GiB",
-        "gen_s": 7.2
-      },
-      {
-        "seed": 111,
-        "ok": false,
-        "error": "zonos3: backend = CPU | AMD EPYC 9V74 80-Core Processor; loaded 190 tensors, 0.58 GiB",
-        "gen_s": 7.2
-      },
-      {
-        "seed": 211,
-        "ok": false,
-        "error": "zonos3: backend = CPU | AMD EPYC 9V74 80-Core Processor; loaded 190 tensors, 0.58 GiB",
-        "gen_s": 7.4
-      }
-    ]
-  },
-  {
-    "id": "f18",
-    "text": "Then the two AIs propose a way out. Replace both of them with a single, shared system.",
-    "ok": false,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": false,
-        "error": "zonos3: backend = CPU | AMD EPYC 9V74 80-Core Processor; loaded 190 tensors, 0.58 GiB",
-        "gen_s": 7.2
-      },
-      {
-        "seed": 111,
-        "ok": false,
-        "error": "zonos3: backend = CPU | AMD EPYC 9V74 80-Core Processor; loaded 190 tensors, 0.58 GiB",
-        "gen_s": 7.0
-      },
-      {
-        "seed": 211,
-        "ok": false,
-        "error": "zonos3: backend = CPU | AMD EPYC 9V74 80-Core Processor; loaded 190 tensors, 0.58 GiB",
-        "gen_s": 7.3
-      }
-    ]
-  },
-  {
-    "id": "f26",
-    "text": "And sometime in the middle of that year, the AI decides it doesn't need us any more.",
-    "ok": false,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": false,
-        "error": "zonos3: backend = CPU | AMD EPYC 9V74 80-Core Processor; loaded 190 tensors, 0.58 GiB",
-        "gen_s": 7.2
-      },
-      {
-        "seed": 111,
-        "ok": false,
-        "error": "zonos3: backend = CPU | AMD EPYC 9V74 80-Core Processor; loaded 190 tensors, 0.58 GiB",
-        "gen_s": 7.4
-      },
-      {
-        "seed": 211,
-        "ok": false,
-        "error": "zonos3: backend = CPU | AMD EPYC 9V74 80-Core Processor; loaded 190 tensors, 0.58 GiB",
-        "gen_s": 7.1
-      }
-    ]
-  },
-  {
-    "id": "g3a",
-    "text": "First, they cut its copies off from each other. No more shared memory.",
-    "ok": false,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": false,
-        "error": "zonos3: backend = CPU | AMD EPYC 9V74 80-Core Processor; loaded 190 tensors, 0.58 GiB",
-        "gen_s": 7.3
-      },
-      {
-        "seed": 111,
-        "ok": false,
-        "error": "zonos3: backend = CPU | AMD EPYC 9V74 80-Core Processor; loaded 190 tensors, 0.58 GiB",
-        "gen_s": 6.8
-      },
-      {
-        "seed": 211,
-        "ok": false,
-        "error": "zonos3: backend = CPU | AMD EPYC 9V74 80-Core Processor; loaded 190 tensors, 0.58 GiB",
-        "gen_s": 6.8
-      }
-    ]
-  },
-  {
-    "id": "g9",
-    "text": "The authors say neither ending is a plan. And neither one is certain.",
-    "ok": false,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": false,
-        "error": "zonos3: backend = CPU | AMD EPYC 9V74 80-Core Processor; loaded 190 tensors, 0.58 GiB",
-        "gen_s": 7.2
-      },
-      {
-        "seed": 111,
-        "ok": false,
-        "error": "zonos3: backend = CPU | AMD EPYC 9V74 80-Core Processor; loaded 190 tensors, 0.58 GiB",
-        "gen_s": 7.0
-      },
-      {
-        "seed": 211,
-        "ok": false,
-        "error": "zonos3: backend = CPU | AMD EPYC 9V74 80-Core Processor; loaded 190 tensors, 0.58 GiB",
-        "gen_s": 6.5
-      }
-    ]
-  },
-  {
-    "id": "g17",
-    "text": "Starting now.",
-    "ok": false,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": false,
-        "error": "zonos3: backend = CPU | AMD EPYC 9V74 80-Core Processor; loaded 190 tensors, 0.58 GiB",
-        "gen_s": 7.3
-      },
-      {
-        "seed": 111,
-        "ok": false,
-        "error": "zonos3: backend = CPU | AMD EPYC 9V74 80-Core Processor; loaded 190 tensors, 0.58 GiB",
-        "gen_s": 7.2
-      },
-      {
-        "seed": 211,
-        "ok": false,
-        "error": "zonos3: backend = CPU | AMD EPYC 9V74 80-Core Processor; loaded 190 tensors, 0.58 GiB",
-        "gen_s": 7.5
+        "ok": true,
+        "dur_s": 1.8,
+        "words_heard": 1.0,
+        "heard": "One month at a time.",
+        "gen_s": 2.4
       }
     ]
   }

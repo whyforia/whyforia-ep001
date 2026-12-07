@@ -73,13 +73,18 @@ jobs:
           PART: ${{ matrix.part }}
           ONLY: ${{ inputs.only }}
         run: python3 scripts/tts_lines.py /tmp/lines.json out voices/whyforia_narrator_v1.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: voice-${{ inputs.name }}-${{ matrix.part }}
+          path: out/
       - name: Publish
         if: always()
         env:
           NAME: ${{ inputs.name }}
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898+github-actions[bot]@users.noreply.github.com"
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898+github-actions[bot]@users.noreply.github.com"
           mkdir -p /tmp/pub && cp out/* /tmp/pub/ 2>/dev/null || true
           for i in 1 2 3 4 5 6 7 8; do
             rm -rf pubrepo && git clone -q --depth 1 --branch voice-tests "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" pubrepo 2>/dev/null \

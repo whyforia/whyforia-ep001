@@ -1,3 +1,3 @@
 | line | ok | seed | duration | words heard | transcript |
 |---|---|---|---|---|---|
-| e16 | yes | 41 | 3.27 s | 89% | The headline says OpenBrains AI is out of control. |
+| d9c | yes | 41 | 6.07 s | 100% | Some in Washington want to take over the AI companies.  Tech leaders warn it would kill the goose that lays the golden eggs. |

@@ -21,7 +21,7 @@ WRITE = [
 
 def written(s):
     for a, b in WRITE:
-        s = re.sub(a, b, s)
+        s = re.sub(a, b, s, flags=re.I)
     return s
 
 

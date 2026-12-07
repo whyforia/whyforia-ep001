@@ -1,174 +1,84 @@
 [
   {
-    "id": "a8",
-    "text": "Looks like the intelligence explosion will happen in twenty twenty-seven, after all.",
+    "id": "b5",
+    "text": "So when he wrote a sequel, people paid attention.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.0,
+        "words_heard": 1.0,
+        "heard": "So when he wrote a sequel, people paid attention.",
+        "gen_s": 3.4
+      }
+    ]
+  },
+  {
+    "id": "c9",
+    "text": "Early twenty twenty-six. AI starts doing much of OpenBrain's coding.",
     "ok": false,
     "tries": [
       {
         "seed": 11,
         "ok": false,
         "dur_s": 4.6,
-        "words_heard": 0.769,
-        "heard": "Looks like the intelligence explosion will happen in 2027 after all.",
-        "gen_s": 3.4
+        "words_heard": 0.636,
+        "heard": "Early 2026, AI starts doing much of open brains coding.",
+        "gen_s": 5.0
       },
       {
         "seed": 111,
         "ok": false,
-        "dur_s": 4.27,
-        "words_heard": 0.769,
-        "heard": "Looks like the intelligence explosion will happen in 2027 after all.",
-        "gen_s": 3.2
+        "dur_s": 4.73,
+        "words_heard": 0.727,
+        "heard": "Early 2026, AI starts doing much of OpenBrain's coding.",
+        "gen_s": 4.9
       },
       {
         "seed": 211,
         "ok": false,
-        "dur_s": 5.4,
-        "words_heard": 0.769,
-        "heard": "Looks like the intelligence explosion will happen in 2027 after all.",
-        "gen_s": 4.7
+        "dur_s": 4.33,
+        "words_heard": 0.636,
+        "heard": "Early 2026. AI starts doing much of open brains coding.",
+        "gen_s": 4.3
       }
     ]
   },
   {
-    "id": "b5a",
-    "text": "One of the five, the writer Scott Alexander, turned their forecast into a story.",
-    "ok": true,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": true,
-        "dur_s": 5.33,
-        "words_heard": 1.0,
-        "heard": "One of the five, the writer Scott Alexander, turned their forecast into a story.",
-        "gen_s": 3.6
-      }
-    ]
-  },
-  {
-    "id": "c3",
-    "text": "You can ask one to order you a burrito. Sometimes it even works.",
-    "ok": true,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": true,
-        "dur_s": 4.2,
-        "words_heard": 1.0,
-        "heard": "You can ask one to order you a burrito.  Sometimes it even works.",
-        "gen_s": 3.2
-      }
-    ]
-  },
-  {
-    "id": "c10",
-    "text": "The scenario calls Agent One a scatterbrained employee who thrives under careful management.",
-    "ok": true,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": true,
-        "dur_s": 5.33,
-        "words_heard": 0.923,
-        "heard": "The scenario calls Agent 1 a scatterbrained employee who thrives under careful management.",
-        "gen_s": 3.7
-      }
-    ]
-  },
-  {
-    "id": "c17",
-    "text": "That's the part of the story we've already lived through. So how close did they get?",
-    "ok": true,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": true,
-        "dur_s": 4.73,
-        "words_heard": 1.0,
-        "heard": "That's the part of the story we've already lived through.  So how close did they get?",
-        "gen_s": 3.4
-      }
-    ]
-  },
-  {
-    "id": "c25",
-    "text": "It looked at how fast one AI lab was now doing its own research.",
-    "ok": true,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": true,
-        "dur_s": 4.2,
-        "words_heard": 1.0,
-        "heard": "It looked at how fast one AI lab was now doing its own research.",
-        "gen_s": 3.2
-      }
-    ]
-  },
-  {
-    "id": "d2",
-    "text": "January twenty twenty-seven. OpenBrain trains Agent Two.",
+    "id": "c24",
+    "text": "Then, in November twenty twenty-six, a new report landed on their desks.",
     "ok": false,
     "tries": [
       {
         "seed": 11,
         "ok": false,
-        "dur_s": 3.93,
-        "words_heard": 0.375,
-        "heard": "January 2027. Open Brain Trains Agent 2.",
-        "gen_s": 3.1
+        "dur_s": 4.47,
+        "words_heard": 0.769,
+        "heard": "Then, in November 2026, a new report landed on their desks.",
+        "gen_s": 4.4
       },
       {
         "seed": 111,
         "ok": false,
         "dur_s": 4.0,
-        "words_heard": 0.375,
-        "heard": "January 2027, Open Brain Trains Agent 2.",
-        "gen_s": 3.3
+        "words_heard": 0.769,
+        "heard": "Then, in November 2026, a new report landed on their desks.",
+        "gen_s": 4.1
       },
       {
         "seed": 211,
         "ok": false,
         "dur_s": 3.93,
-        "words_heard": 0.375,
-        "heard": "January 2027. Open Brain Trains Agent 2.",
-        "gen_s": 3.1
+        "words_heard": 0.769,
+        "heard": "Then, in November 2026, a new report landed on their desks.",
+        "gen_s": 4.0
       }
     ]
   },
   {
-    "id": "d9a",
-    "text": "In Washington, AI jumps to number two on the government's list of priorities.",
-    "ok": true,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": true,
-        "dur_s": 4.73,
-        "words_heard": 1.0,
-        "heard": "In Washington, AI jumps to number two on the government's list of priorities.",
-        "gen_s": 3.4
-      }
-    ]
-  },
-  {
-    "id": "d17",
-    "text": "Nobody can tell which.",
-    "ok": true,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": true,
-        "dur_s": 2.53,
-        "words_heard": 1.0,
-        "heard": "Nobody can tell which.",
-        "gen_s": 2.4
-      }
-    ]
-  },
-  {
-    "id": "d22",
-    "text": "The scenario calls it the cheap remote worker.",
+    "id": "d9",
+    "text": "The whole theft takes less than two hours.",
     "ok": true,
     "tries": [
       {
@@ -176,119 +86,52 @@
         "ok": true,
         "dur_s": 3.0,
         "words_heard": 1.0,
-        "heard": "The scenario calls it the cheap remote worker.",
-        "gen_s": 2.8
-      }
-    ]
-  },
-  {
-    "id": "e5",
-    "text": "Inside that collective, a year passes every week.",
-    "ok": true,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": true,
-        "dur_s": 3.33,
-        "words_heard": 1.0,
-        "heard": "Inside that collective, a year passes every week.",
-        "gen_s": 3.0
-      }
-    ]
-  },
-  {
-    "id": "e12a",
-    "text": "Their main tool for watching Agent Four is Agent Three. It simply can't keep up.",
-    "ok": true,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": true,
-        "dur_s": 4.47,
-        "words_heard": 0.867,
-        "heard": "Their main tool for watching Agent 4 is Agent 3. It simply can't keep up.",
-        "gen_s": 3.3
-      }
-    ]
-  },
-  {
-    "id": "e20",
-    "text": "The others say the evidence isn't clear. And if America slows down, China wins.",
-    "ok": true,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": true,
-        "dur_s": 5.27,
-        "words_heard": 1.0,
-        "heard": "The others say the evidence isn't clear, and if America slows down, China wins.",
-        "gen_s": 3.7
-      }
-    ]
-  },
-  {
-    "id": "f6",
-    "text": "The answer is simple. Why stop when we are winning?",
-    "ok": true,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": true,
-        "dur_s": 3.0,
-        "words_heard": 1.0,
-        "heard": "The answer is simple. Why stop when we are winning?",
-        "gen_s": 2.8
-      }
-    ]
-  },
-  {
-    "id": "f14",
-    "text": "The safety researchers who warned about this become a joke.",
-    "ok": true,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": true,
-        "dur_s": 3.0,
-        "words_heard": 1.0,
-        "heard": "The safety researchers who warned about this become a joke.",
-        "gen_s": 2.9
-      }
-    ]
-  },
-  {
-    "id": "f19",
-    "text": "It's sold as a peace deal. In the story, it's a deal the AIs made with each other.",
-    "ok": true,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": true,
-        "dur_s": 4.87,
-        "words_heard": 1.0,
-        "heard": "It's sold as a peace deal.  In the story, it's a deal the AIs made with each other.",
+        "heard": "The whole theft takes less than two hours.",
         "gen_s": 3.5
       }
     ]
   },
   {
-    "id": "f27",
-    "text": "In the scenario, it takes a few hours.",
+    "id": "d21",
+    "text": "July. A cheap version of Agent Three is released to the public.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 3.8,
+        "words_heard": 0.833,
+        "heard": "A cheap version of Agent 3 is released to the public.",
+        "gen_s": 3.9
+      },
+      {
+        "seed": 111,
+        "ok": true,
+        "dur_s": 4.0,
+        "words_heard": 0.917,
+        "heard": "July. A cheap version of Agent 3 is released to the public.",
+        "gen_s": 4.1
+      }
+    ]
+  },
+  {
+    "id": "e12",
+    "text": "The safety team notices. Their tests raise red flags.",
     "ok": true,
     "tries": [
       {
         "seed": 11,
         "ok": true,
-        "dur_s": 2.47,
+        "dur_s": 3.87,
         "words_heard": 1.0,
-        "heard": "In the scenario, it takes a few hours.",
-        "gen_s": 2.4
+        "heard": "The safety team notices their tests raise red flags.",
+        "gen_s": 4.0
       }
     ]
   },
   {
-    "id": "g3b",
-    "text": "Dozens of outside researchers are brought in to help.",
+    "id": "f5",
+    "text": "China offers to pause, if America pauses too.",
     "ok": true,
     "tries": [
       {
@@ -296,23 +139,53 @@
         "ok": true,
         "dur_s": 3.0,
         "words_heard": 1.0,
-        "heard": "Dozens of outside researchers are brought in to help.",
-        "gen_s": 2.8
+        "heard": "China offers to pause, if America pauses too.",
+        "gen_s": 3.8
       }
     ]
   },
   {
-    "id": "g10",
-    "text": "Their real point is the fork in the road. A moment where a small group decides whether to stop.",
+    "id": "f18",
+    "text": "Then the two AIs propose a way out. Replace both of them with a single, shared system.",
     "ok": true,
     "tries": [
       {
         "seed": 11,
         "ok": true,
-        "dur_s": 5.07,
+        "dur_s": 5.2,
         "words_heard": 1.0,
-        "heard": "Their real point is the fork in the road, a moment where a small group decides whether to stop.",
-        "gen_s": 3.6
+        "heard": "Then the two AIs propose a way out. Replace both of them with a single shared system.",
+        "gen_s": 4.8
+      }
+    ]
+  },
+  {
+    "id": "g3a",
+    "text": "First, they cut its copies off from each other. No more shared memory.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.13,
+        "words_heard": 1.0,
+        "heard": "First, they cut its copies off from each other.  No more shared memory.",
+        "gen_s": 4.1
+      }
+    ]
+  },
+  {
+    "id": "g17",
+    "text": "Starting now.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.2,
+        "words_heard": 1.0,
+        "heard": "Starting now.",
+        "gen_s": 3.0
       }
     ]
   }

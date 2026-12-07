@@ -1,989 +1,9387 @@
 {
- "total": 692.497,
+ "total": 614.541,
  "lines": [
   {
    "id": "a1",
    "start": 1.6,
-   "end": 8.029,
-   "text": "This is what the world looks like in two thousand and thirty-five. In one version of the future."
+   "end": 5.896,
+   "text": "This is what the world looks like in two thousand and thirty-five. In one version of the future.",
+   "words": [
+    [
+     "This",
+     1.6,
+     1.74
+    ],
+    [
+     "is",
+     1.74,
+     1.84
+    ],
+    [
+     "what",
+     1.84,
+     1.98
+    ],
+    [
+     "the",
+     1.98,
+     2.1
+    ],
+    [
+     "world",
+     2.1,
+     2.28
+    ],
+    [
+     "looks",
+     2.28,
+     2.48
+    ],
+    [
+     "like",
+     2.48,
+     2.72
+    ],
+    [
+     "in",
+     2.72,
+     2.86
+    ],
+    [
+     "2035,",
+     2.86,
+     4.04
+    ],
+    [
+     "in",
+     4.68,
+     4.8
+    ],
+    [
+     "one",
+     4.8,
+     4.98
+    ],
+    [
+     "version",
+     4.98,
+     5.26
+    ],
+    [
+     "of",
+     5.26,
+     5.44
+    ],
+    [
+     "the",
+     5.44,
+     5.54
+    ],
+    [
+     "future.",
+     5.54,
+     5.72
+    ]
+   ]
   },
   {
    "id": "a2",
-   "start": 8.629,
-   "end": 10.414,
-   "text": "Quiet. Clean. Covered in machines."
+   "start": 6.496,
+   "end": 8.972,
+   "text": "Quiet. Clean. Covered in machines.",
+   "words": [
+    [
+     "Quiet,",
+     6.496,
+     6.836
+    ],
+    [
+     "clean,",
+     7.236,
+     7.416
+    ],
+    [
+     "covered",
+     8.036,
+     8.196
+    ],
+    [
+     "in",
+     8.196,
+     8.356
+    ],
+    [
+     "machines.",
+     8.356,
+     8.656
+    ]
+   ]
   },
   {
    "id": "a3",
-   "start": 11.114,
-   "end": 13.257,
-   "text": "No war. No explosion. No people."
+   "start": 9.672,
+   "end": 12.48,
+   "text": "No war. No explosion. No people.",
+   "words": [
+    [
+     "No",
+     9.672,
+     9.892
+    ],
+    [
+     "war.",
+     9.892,
+     10.172
+    ],
+    [
+     "No",
+     10.652,
+     10.792
+    ],
+    [
+     "explosion.",
+     10.792,
+     11.272
+    ],
+    [
+     "No",
+     11.812,
+     11.932
+    ],
+    [
+     "people.",
+     11.932,
+     12.212
+    ]
+   ]
   },
   {
    "id": "a4",
-   "start": 15.057,
-   "end": 20.771,
-   "text": "In April twenty twenty-five, five people wrote down exactly how we get here. Month by month."
+   "start": 14.28,
+   "end": 19.746,
+   "text": "In April twenty twenty-five, five people wrote down exactly how we get here. Month by month.",
+   "words": [
+    [
+     "In",
+     14.28,
+     14.42
+    ],
+    [
+     "April",
+     14.42,
+     14.66
+    ],
+    [
+     "2025,",
+     14.66,
+     15.46
+    ],
+    [
+     "five",
+     16.04,
+     16.14
+    ],
+    [
+     "people",
+     16.14,
+     16.48
+    ],
+    [
+     "wrote",
+     16.48,
+     16.7
+    ],
+    [
+     "down",
+     16.7,
+     16.92
+    ],
+    [
+     "exactly",
+     16.92,
+     17.22
+    ],
+    [
+     "how",
+     17.22,
+     17.54
+    ],
+    [
+     "we",
+     17.54,
+     17.68
+    ],
+    [
+     "get",
+     17.68,
+     17.84
+    ],
+    [
+     "here,",
+     17.84,
+     18.14
+    ],
+    [
+     "month",
+     18.82,
+     19.12
+    ],
+    [
+     "by",
+     19.12,
+     19.34
+    ],
+    [
+     "month.",
+     19.34,
+     19.58
+    ]
+   ]
   },
   {
    "id": "a5",
-   "start": 21.191,
-   "end": 23.334,
-   "text": "They called it AI twenty twenty-seven."
+   "start": 20.166,
+   "end": 22.112,
+   "text": "They called it AI twenty twenty-seven.",
+   "words": [
+    [
+     "They",
+     20.166,
+     20.306
+    ],
+    [
+     "called",
+     20.306,
+     20.526
+    ],
+    [
+     "it",
+     20.526,
+     20.686
+    ],
+    [
+     "AI",
+     20.686,
+     21.006
+    ],
+    [
+     "2027.",
+     21.006,
+     21.786
+    ]
+   ]
   },
   {
    "id": "a6",
-   "start": 24.234,
-   "end": 27.091,
-   "text": "A few months later, they took it back."
+   "start": 23.012,
+   "end": 24.604,
+   "text": "A few months later, they took it back.",
+   "words": [
+    [
+     "A",
+     23.012,
+     23.132
+    ],
+    [
+     "few",
+     23.132,
+     23.272
+    ],
+    [
+     "months",
+     23.272,
+     23.452
+    ],
+    [
+     "later",
+     23.452,
+     23.772
+    ],
+    [
+     "they",
+     23.772,
+     23.932
+    ],
+    [
+     "took",
+     23.932,
+     24.072
+    ],
+    [
+     "it",
+     24.072,
+     24.212
+    ],
+    [
+     "back.",
+     24.212,
+     24.432
+    ]
+   ]
   },
   {
    "id": "a7",
-   "start": 27.991,
-   "end": 30.491,
-   "text": "And then, in November, they said this."
+   "start": 25.504,
+   "end": 27.466,
+   "text": "And then, in November, they said this.",
+   "words": [
+    [
+     "And",
+     25.504,
+     25.664
+    ],
+    [
+     "then",
+     25.664,
+     25.804
+    ],
+    [
+     "in",
+     25.804,
+     25.924
+    ],
+    [
+     "November,",
+     25.924,
+     26.344
+    ],
+    [
+     "they",
+     26.664,
+     26.764
+    ],
+    [
+     "said",
+     26.764,
+     26.984
+    ],
+    [
+     "this.",
+     26.984,
+     27.224
+    ]
+   ]
   },
   {
    "id": "a8",
-   "start": 30.991,
-   "end": 35.277,
-   "text": "Looks like the intelligence explosion will happen in twenty twenty-seven, after all."
+   "start": 27.966,
+   "end": 31.545,
+   "text": "Looks like the intelligence explosion will happen in twenty twenty-seven, after all.",
+   "words": [
+    [
+     "Looks",
+     27.966,
+     28.126
+    ],
+    [
+     "like",
+     28.126,
+     28.326
+    ],
+    [
+     "the",
+     28.326,
+     28.446
+    ],
+    [
+     "intelligence",
+     28.446,
+     28.906
+    ],
+    [
+     "explosion",
+     28.906,
+     29.366
+    ],
+    [
+     "will",
+     29.366,
+     29.666
+    ],
+    [
+     "happen",
+     29.666,
+     29.906
+    ],
+    [
+     "in",
+     29.906,
+     30.086
+    ],
+    [
+     "2027",
+     30.086,
+     30.886
+    ],
+    [
+     "after",
+     30.886,
+     31.186
+    ],
+    [
+     "all.",
+     31.186,
+     31.406
+    ]
+   ]
   },
   {
    "id": "a9",
-   "start": 36.677,
-   "end": 40.606,
-   "text": "It's a scenario, not a prophecy. Even its authors say that."
+   "start": 32.945,
+   "end": 36.026,
+   "text": "It's a scenario, not a prophecy. Even its authors say that.",
+   "words": [
+    [
+     "It's",
+     32.945,
+     33.105
+    ],
+    [
+     "a",
+     33.105,
+     33.205
+    ],
+    [
+     "scenario,",
+     33.205,
+     33.525
+    ],
+    [
+     "not",
+     33.785,
+     33.825
+    ],
+    [
+     "a",
+     33.825,
+     33.985
+    ],
+    [
+     "prophecy.",
+     33.985,
+     34.285
+    ],
+    [
+     "Even",
+     34.925,
+     35.045
+    ],
+    [
+     "its",
+     35.045,
+     35.225
+    ],
+    [
+     "authors",
+     35.225,
+     35.505
+    ],
+    [
+     "say",
+     35.505,
+     35.745
+    ],
+    [
+     "that.",
+     35.745,
+     35.945
+    ]
+   ]
   },
   {
    "id": "a10",
-   "start": 41.206,
-   "end": 46.92,
-   "text": "But twenty twenty-seven is almost here. So let's walk through it. One month at a time."
+   "start": 36.626,
+   "end": 41.539,
+   "text": "But twenty twenty-seven is almost here. So let's walk through it. One month at a time.",
+   "words": [
+    [
+     "But",
+     36.626,
+     36.786
+    ],
+    [
+     "2027",
+     36.786,
+     37.626
+    ],
+    [
+     "is",
+     37.626,
+     37.826
+    ],
+    [
+     "almost",
+     37.826,
+     38.086
+    ],
+    [
+     "here.",
+     38.086,
+     38.446
+    ],
+    [
+     "So",
+     39.126,
+     39.226
+    ],
+    [
+     "let's",
+     39.226,
+     39.446
+    ],
+    [
+     "walk",
+     39.446,
+     39.586
+    ],
+    [
+     "through",
+     39.586,
+     39.806
+    ],
+    [
+     "it.",
+     39.806,
+     40.066
+    ],
+    [
+     "One",
+     40.546,
+     40.686
+    ],
+    [
+     "month",
+     40.686,
+     40.846
+    ],
+    [
+     "at",
+     40.846,
+     41.006
+    ],
+    [
+     "a",
+     41.006,
+     41.146
+    ],
+    [
+     "time.",
+     41.146,
+     41.326
+    ]
+   ]
   },
   {
    "id": "b1",
-   "start": 48.32,
-   "end": 50.82,
-   "text": "The team was led by Daniel Kokotajlo."
+   "start": 42.939,
+   "end": 44.882,
+   "text": "The team was led by Daniel Kokotajlo.",
+   "words": [
+    [
+     "The",
+     42.939,
+     43.059
+    ],
+    [
+     "team",
+     43.059,
+     43.219
+    ],
+    [
+     "was",
+     43.219,
+     43.359
+    ],
+    [
+     "led",
+     43.359,
+     43.559
+    ],
+    [
+     "by",
+     43.559,
+     43.779
+    ],
+    [
+     "Daniel",
+     43.779,
+     44.079
+    ],
+    [
+     "Cocotuglo.",
+     44.079,
+     44.679
+    ]
+   ]
   },
   {
    "id": "b2",
-   "start": 51.24,
-   "end": 57.669,
-   "text": "He used to work at OpenAI. When he left, he called for AI companies to be more transparent."
+   "start": 45.302,
+   "end": 50.276,
+   "text": "He used to work at OpenAI. When he left, he called for AI companies to be more transparent.",
+   "words": [
+    [
+     "He",
+     45.302,
+     45.442
+    ],
+    [
+     "used",
+     45.442,
+     45.562
+    ],
+    [
+     "to",
+     45.562,
+     45.682
+    ],
+    [
+     "work",
+     45.682,
+     45.842
+    ],
+    [
+     "at",
+     45.842,
+     45.982
+    ],
+    [
+     "OpenAI.",
+     45.982,
+     46.462
+    ],
+    [
+     "When",
+     46.982,
+     47.082
+    ],
+    [
+     "he",
+     47.082,
+     47.202
+    ],
+    [
+     "left,",
+     47.202,
+     47.462
+    ],
+    [
+     "he",
+     47.942,
+     48.042
+    ],
+    [
+     "called",
+     48.042,
+     48.242
+    ],
+    [
+     "for",
+     48.242,
+     48.422
+    ],
+    [
+     "AI",
+     48.422,
+     48.722
+    ],
+    [
+     "companies",
+     48.722,
+     49.022
+    ],
+    [
+     "to",
+     49.022,
+     49.262
+    ],
+    [
+     "be",
+     49.262,
+     49.362
+    ],
+    [
+     "more",
+     49.362,
+     49.522
+    ],
+    [
+     "transparent.",
+     49.522,
+     49.982
+    ]
+   ]
   },
   {
    "id": "b3",
-   "start": 58.089,
-   "end": 63.803,
-   "text": "Back in twenty twenty-one, before ChatGPT existed, he wrote a guess about the next five years."
+   "start": 50.696,
+   "end": 56.249,
+   "text": "Back in twenty twenty-one, before ChatGPT existed, he wrote a guess about the next five years.",
+   "words": [
+    [
+     "Back",
+     50.696,
+     50.876
+    ],
+    [
+     "in",
+     50.876,
+     51.016
+    ],
+    [
+     "2021,",
+     51.016,
+     51.696
+    ],
+    [
+     "before",
+     52.176,
+     52.416
+    ],
+    [
+     "chat",
+     52.416,
+     52.656
+    ],
+    [
+     "GPT",
+     52.656,
+     53.016
+    ],
+    [
+     "existed,",
+     53.016,
+     53.596
+    ],
+    [
+     "he",
+     54.196,
+     54.416
+    ],
+    [
+     "wrote",
+     54.416,
+     54.556
+    ],
+    [
+     "a",
+     54.556,
+     54.736
+    ],
+    [
+     "guess",
+     54.736,
+     54.896
+    ],
+    [
+     "about",
+     54.896,
+     55.136
+    ],
+    [
+     "the",
+     55.136,
+     55.276
+    ],
+    [
+     "next",
+     55.276,
+     55.456
+    ],
+    [
+     "five",
+     55.456,
+     55.696
+    ],
+    [
+     "years.",
+     55.696,
+     55.996
+    ]
+   ]
   },
   {
    "id": "b4",
-   "start": 64.223,
-   "end": 65.651,
-   "text": "It aged unusually well."
+   "start": 56.669,
+   "end": 58.313,
+   "text": "It aged unusually well.",
+   "words": [
+    [
+     "It",
+     56.669,
+     56.809
+    ],
+    [
+     "aged",
+     56.809,
+     57.129
+    ],
+    [
+     "unusually",
+     57.129,
+     57.669
+    ],
+    [
+     "well.",
+     57.669,
+     58.089
+    ]
+   ]
   },
   {
    "id": "b5",
-   "start": 66.071,
-   "end": 69.286,
-   "text": "So when he wrote a sequel, people paid attention."
+   "start": 58.733,
+   "end": 61.445,
+   "text": "So when he wrote a sequel, people paid attention.",
+   "words": [
+    [
+     "So",
+     58.733,
+     58.953
+    ],
+    [
+     "when",
+     58.953,
+     59.113
+    ],
+    [
+     "he",
+     59.113,
+     59.233
+    ],
+    [
+     "wrote",
+     59.233,
+     59.413
+    ],
+    [
+     "a",
+     59.413,
+     59.573
+    ],
+    [
+     "sequel,",
+     59.573,
+     59.873
+    ],
+    [
+     "people",
+     60.353,
+     60.513
+    ],
+    [
+     "paid",
+     60.513,
+     60.813
+    ],
+    [
+     "attention.",
+     60.813,
+     61.193
+    ]
+   ]
   },
   {
    "id": "b5a",
-   "start": 69.706,
-   "end": 74.706,
-   "text": "One of the five, the writer Scott Alexander, turned their forecast into a story."
+   "start": 61.865,
+   "end": 66.158,
+   "text": "One of the five, the writer Scott Alexander, turned their forecast into a story.",
+   "words": [
+    [
+     "One",
+     61.865,
+     62.005
+    ],
+    [
+     "of",
+     62.005,
+     62.085
+    ],
+    [
+     "the",
+     62.085,
+     62.205
+    ],
+    [
+     "five,",
+     62.205,
+     62.525
+    ],
+    [
+     "the",
+     62.805,
+     62.885
+    ],
+    [
+     "writer",
+     62.885,
+     63.145
+    ],
+    [
+     "Scott",
+     63.145,
+     63.445
+    ],
+    [
+     "Alexander,",
+     63.445,
+     63.965
+    ],
+    [
+     "turned",
+     64.445,
+     64.605
+    ],
+    [
+     "their",
+     64.605,
+     64.805
+    ],
+    [
+     "forecast",
+     64.805,
+     65.205
+    ],
+    [
+     "into",
+     65.205,
+     65.525
+    ],
+    [
+     "a",
+     65.525,
+     65.665
+    ],
+    [
+     "story.",
+     65.665,
+     65.925
+    ]
+   ]
   },
   {
    "id": "b6",
-   "start": 75.126,
-   "end": 77.983,
-   "text": "The sequel needed characters. So they invented two."
+   "start": 66.578,
+   "end": 69.348,
+   "text": "The sequel needed characters. So they invented two.",
+   "words": [
+    [
+     "The",
+     66.578,
+     66.738
+    ],
+    [
+     "sequel",
+     66.738,
+     66.958
+    ],
+    [
+     "needed",
+     66.958,
+     67.218
+    ],
+    [
+     "characters,",
+     67.218,
+     67.738
+    ],
+    [
+     "so",
+     68.258,
+     68.398
+    ],
+    [
+     "they",
+     68.398,
+     68.538
+    ],
+    [
+     "invented",
+     68.538,
+     68.838
+    ],
+    [
+     "two.",
+     68.838,
+     69.218
+    ]
+   ]
   },
   {
    "id": "b7",
-   "start": 78.403,
-   "end": 82.331,
-   "text": "OpenBrain. An American AI company, a little ahead of everyone else."
+   "start": 69.768,
+   "end": 73.954,
+   "text": "OpenBrain. An American AI company, a little ahead of everyone else.",
+   "words": [
+    [
+     "OpenBrain,",
+     69.768,
+     70.288
+    ],
+    [
+     "an",
+     71.008,
+     71.148
+    ],
+    [
+     "American",
+     71.148,
+     71.428
+    ],
+    [
+     "AI",
+     71.428,
+     71.748
+    ],
+    [
+     "company,",
+     71.748,
+     72.128
+    ],
+    [
+     "a",
+     72.668,
+     72.768
+    ],
+    [
+     "little",
+     72.768,
+     72.888
+    ],
+    [
+     "ahead",
+     72.888,
+     73.108
+    ],
+    [
+     "of",
+     73.108,
+     73.248
+    ],
+    [
+     "everyone",
+     73.248,
+     73.548
+    ],
+    [
+     "else.",
+     73.548,
+     73.768
+    ]
+   ]
   },
   {
    "id": "b8",
-   "start": 82.751,
-   "end": 86.323,
-   "text": "And DeepCent. Its rival in China, a few months behind."
+   "start": 74.374,
+   "end": 77.79,
+   "text": "And DeepCent. Its rival in China, a few months behind.",
+   "words": [
+    [
+     "and",
+     74.374,
+     74.534
+    ],
+    [
+     "deep",
+     74.534,
+     74.694
+    ],
+    [
+     "scent.",
+     74.694,
+     75.034
+    ],
+    [
+     "It's",
+     75.654,
+     75.834
+    ],
+    [
+     "rival",
+     75.834,
+     76.054
+    ],
+    [
+     "in",
+     76.054,
+     76.254
+    ],
+    [
+     "China,",
+     76.254,
+     76.574
+    ],
+    [
+     "a",
+     76.834,
+     76.934
+    ],
+    [
+     "few",
+     76.934,
+     77.074
+    ],
+    [
+     "months",
+     77.074,
+     77.254
+    ],
+    [
+     "behind.",
+     77.254,
+     77.614
+    ]
+   ]
   },
   {
    "id": "b9",
-   "start": 86.743,
-   "end": 89.6,
-   "text": "Neither company is real. But you'll recognise them."
+   "start": 78.21,
+   "end": 81.097,
+   "text": "Neither company is real. But you'll recognise them.",
+   "words": [
+    [
+     "Neither",
+     78.21,
+     78.43
+    ],
+    [
+     "company",
+     78.43,
+     78.81
+    ],
+    [
+     "is",
+     78.81,
+     79.01
+    ],
+    [
+     "real,",
+     79.01,
+     79.29
+    ],
+    [
+     "but",
+     79.81,
+     80.03
+    ],
+    [
+     "you'll",
+     80.03,
+     80.25
+    ],
+    [
+     "recognise",
+     80.25,
+     80.59
+    ],
+    [
+     "them.",
+     80.59,
+     80.93
+    ]
+   ]
   },
   {
    "id": "b10",
-   "start": 90.2,
-   "end": 95.914,
-   "text": "And the story has two endings. One of them is the quiet world you just saw."
+   "start": 81.697,
+   "end": 85.633,
+   "text": "And the story has two endings. One of them is the quiet world you just saw.",
+   "words": [
+    [
+     "And",
+     81.697,
+     81.837
+    ],
+    [
+     "the",
+     81.837,
+     81.937
+    ],
+    [
+     "story",
+     81.937,
+     82.197
+    ],
+    [
+     "has",
+     82.197,
+     82.437
+    ],
+    [
+     "two",
+     82.437,
+     82.657
+    ],
+    [
+     "endings.",
+     82.657,
+     83.057
+    ],
+    [
+     "One",
+     83.737,
+     83.857
+    ],
+    [
+     "of",
+     83.857,
+     84.017
+    ],
+    [
+     "them",
+     84.017,
+     84.137
+    ],
+    [
+     "is",
+     84.137,
+     84.277
+    ],
+    [
+     "the",
+     84.277,
+     84.417
+    ],
+    [
+     "quiet",
+     84.417,
+     84.677
+    ],
+    [
+     "world",
+     84.677,
+     84.977
+    ],
+    [
+     "you",
+     84.977,
+     85.137
+    ],
+    [
+     "just",
+     85.137,
+     85.277
+    ],
+    [
+     "saw.",
+     85.277,
+     85.537
+    ]
+   ]
   },
   {
    "id": "c1",
-   "start": 97.314,
-   "end": 99.457,
-   "text": "It starts small. Mid twenty twenty-five."
+   "start": 87.033,
+   "end": 89.511,
+   "text": "It starts small. Mid-twenty twenty-five.",
+   "words": [
+    [
+     "It",
+     87.033,
+     87.173
+    ],
+    [
+     "starts",
+     87.173,
+     87.373
+    ],
+    [
+     "small,",
+     87.373,
+     87.833
+    ],
+    [
+     "mid",
+     88.253,
+     88.393
+    ],
+    [
+     "2025.",
+     88.393,
+     89.053
+    ]
+   ]
   },
   {
    "id": "c2",
-   "start": 99.877,
-   "end": 104.877,
-   "text": "The first AI agents arrive. Programs that can use a computer like you do."
+   "start": 89.931,
+   "end": 93.795,
+   "text": "The first AI agents arrive. Programs that can use a computer like you do.",
+   "words": [
+    [
+     "The",
+     89.931,
+     90.051
+    ],
+    [
+     "first",
+     90.051,
+     90.311
+    ],
+    [
+     "AI",
+     90.311,
+     90.631
+    ],
+    [
+     "agents",
+     90.631,
+     91.011
+    ],
+    [
+     "arrive,",
+     91.011,
+     91.371
+    ],
+    [
+     "programs",
+     91.891,
+     92.151
+    ],
+    [
+     "that",
+     92.151,
+     92.371
+    ],
+    [
+     "can",
+     92.371,
+     92.491
+    ],
+    [
+     "use",
+     92.491,
+     92.651
+    ],
+    [
+     "a",
+     92.651,
+     92.771
+    ],
+    [
+     "computer",
+     92.771,
+     93.051
+    ],
+    [
+     "like",
+     93.051,
+     93.311
+    ],
+    [
+     "you",
+     93.311,
+     93.511
+    ],
+    [
+     "do.",
+     93.511,
+     93.651
+    ]
+   ]
   },
   {
    "id": "c3",
-   "start": 105.297,
-   "end": 109.94,
-   "text": "You can ask one to order you a burrito. Sometimes it even works."
+   "start": 94.215,
+   "end": 97.92,
+   "text": "You can ask one to order you a burrito. Sometimes it even works.",
+   "words": [
+    [
+     "You",
+     94.215,
+     94.335
+    ],
+    [
+     "can",
+     94.335,
+     94.475
+    ],
+    [
+     "ask",
+     94.475,
+     94.655
+    ],
+    [
+     "one",
+     94.655,
+     94.815
+    ],
+    [
+     "to",
+     94.815,
+     94.995
+    ],
+    [
+     "order",
+     94.995,
+     95.135
+    ],
+    [
+     "you",
+     95.135,
+     95.315
+    ],
+    [
+     "a",
+     95.315,
+     95.415
+    ],
+    [
+     "burrito.",
+     95.415,
+     95.855
+    ],
+    [
+     "Sometimes",
+     96.775,
+     97.015
+    ],
+    [
+     "it",
+     97.015,
+     97.215
+    ],
+    [
+     "even",
+     97.215,
+     97.355
+    ],
+    [
+     "works.",
+     97.355,
+     97.655
+    ]
+   ]
   },
   {
    "id": "c4",
-   "start": 110.36,
-   "end": 112.86,
-   "text": "They're clumsy. Expensive. Easy to laugh at."
+   "start": 98.34,
+   "end": 101.493,
+   "text": "They're clumsy. Expensive. Easy to laugh at.",
+   "words": [
+    [
+     "They're",
+     98.34,
+     98.98
+    ],
+    [
+     "clumsy,",
+     98.98,
+     98.98
+    ],
+    [
+     "expensive,",
+     99.42,
+     99.82
+    ],
+    [
+     "easy",
+     100.58,
+     100.72
+    ],
+    [
+     "to",
+     100.72,
+     100.96
+    ],
+    [
+     "laugh",
+     100.96,
+     101.16
+    ],
+    [
+     "at.",
+     101.16,
+     101.4
+    ]
+   ]
   },
   {
    "id": "c4a",
-   "start": 113.28,
-   "end": 116.494,
-   "text": "The best ones cost hundreds of dollars a month."
+   "start": 101.913,
+   "end": 104.051,
+   "text": "The best ones cost hundreds of dollars a month.",
+   "words": [
+    [
+     "The",
+     101.913,
+     102.033
+    ],
+    [
+     "best",
+     102.033,
+     102.213
+    ],
+    [
+     "ones",
+     102.213,
+     102.433
+    ],
+    [
+     "cost",
+     102.433,
+     102.673
+    ],
+    [
+     "hundreds",
+     102.673,
+     103.033
+    ],
+    [
+     "of",
+     103.033,
+     103.213
+    ],
+    [
+     "dollars",
+     103.213,
+     103.413
+    ],
+    [
+     "a",
+     103.413,
+     103.573
+    ],
+    [
+     "month.",
+     103.573,
+     103.773
+    ]
+   ]
   },
   {
    "id": "c5",
-   "start": 117.494,
-   "end": 122.137,
-   "text": "Late twenty twenty-five. OpenBrain builds the biggest datacenters the world has ever seen."
+   "start": 105.051,
+   "end": 109.924,
+   "text": "Late twenty twenty-five. OpenBrain builds the biggest datacenters the world has ever seen.",
+   "words": [
+    [
+     "Late",
+     105.051,
+     105.231
+    ],
+    [
+     "2025.",
+     105.231,
+     105.991
+    ],
+    [
+     "OpenBrain",
+     107.191,
+     107.411
+    ],
+    [
+     "builds",
+     107.411,
+     107.711
+    ],
+    [
+     "the",
+     107.711,
+     107.931
+    ],
+    [
+     "biggest",
+     107.931,
+     108.151
+    ],
+    [
+     "adjacent",
+     108.151,
+     108.531
+    ],
+    [
+     "as",
+     108.531,
+     108.831
+    ],
+    [
+     "the",
+     108.831,
+     108.971
+    ],
+    [
+     "world",
+     108.971,
+     109.151
+    ],
+    [
+     "has",
+     109.151,
+     109.311
+    ],
+    [
+     "ever",
+     109.311,
+     109.471
+    ],
+    [
+     "seen.",
+     109.471,
+     109.751
+    ]
+   ]
   },
   {
    "id": "c6",
-   "start": 122.557,
-   "end": 125.414,
-   "text": "A thousand times more computing power than GPT-4."
+   "start": 110.344,
+   "end": 113.05,
+   "text": "A thousand times more computing power than GPT-4.",
+   "words": [
+    [
+     "a",
+     110.344,
+     110.484
+    ],
+    [
+     "thousand",
+     110.484,
+     110.804
+    ],
+    [
+     "times",
+     110.804,
+     111.124
+    ],
+    [
+     "more",
+     111.124,
+     111.364
+    ],
+    [
+     "computing",
+     111.364,
+     111.684
+    ],
+    [
+     "power",
+     111.684,
+     112.064
+    ],
+    [
+     "than",
+     112.064,
+     112.284
+    ],
+    [
+     "GPT",
+     112.284,
+     112.644
+    ],
+    [
+     "-4.",
+     112.644,
+     112.964
+    ]
+   ]
   },
   {
    "id": "c7",
-   "start": 125.834,
-   "end": 130.477,
-   "text": "Its new model, Agent One, is very good at one job in particular."
+   "start": 113.47,
+   "end": 116.775,
+   "text": "Its new model, Agent One, is very good at one job in particular.",
+   "words": [
+    [
+     "Its",
+     113.47,
+     113.65
+    ],
+    [
+     "new",
+     113.65,
+     113.85
+    ],
+    [
+     "model,",
+     113.85,
+     114.17
+    ],
+    [
+     "Agent",
+     114.29,
+     114.47
+    ],
+    [
+     "1,",
+     114.47,
+     114.81
+    ],
+    [
+     "is",
+     115.11,
+     115.27
+    ],
+    [
+     "very",
+     115.27,
+     115.49
+    ],
+    [
+     "good",
+     115.49,
+     115.63
+    ],
+    [
+     "at",
+     115.63,
+     115.77
+    ],
+    [
+     "one",
+     115.77,
+     115.93
+    ],
+    [
+     "job",
+     115.93,
+     116.15
+    ],
+    [
+     "in",
+     116.15,
+     116.29
+    ],
+    [
+     "particular.",
+     116.29,
+     116.57
+    ]
+   ]
   },
   {
    "id": "c8",
-   "start": 130.897,
-   "end": 132.683,
-   "text": "Helping to build better AI."
+   "start": 117.195,
+   "end": 118.752,
+   "text": "Helping to build better AI.",
+   "words": [
+    [
+     "helping",
+     117.195,
+     117.415
+    ],
+    [
+     "to",
+     117.415,
+     117.635
+    ],
+    [
+     "build",
+     117.635,
+     117.875
+    ],
+    [
+     "better",
+     117.875,
+     118.195
+    ],
+    [
+     "AI.",
+     118.195,
+     118.415
+    ]
+   ]
   },
   {
    "id": "c9",
-   "start": 133.103,
-   "end": 136.674,
-   "text": "Early twenty twenty-six. AI starts doing much of OpenBrain's coding."
+   "start": 119.172,
+   "end": 123.291,
+   "text": "Early twenty twenty-six. AI starts doing much of OpenBrain's coding.",
+   "words": [
+    [
+     "early",
+     119.172,
+     119.412
+    ],
+    [
+     "2026.",
+     119.412,
+     120.312
+    ],
+    [
+     "AI",
+     121.092,
+     121.272
+    ],
+    [
+     "starts",
+     121.272,
+     121.592
+    ],
+    [
+     "doing",
+     121.592,
+     121.892
+    ],
+    [
+     "much",
+     121.892,
+     122.112
+    ],
+    [
+     "of",
+     122.112,
+     122.292
+    ],
+    [
+     "open",
+     122.292,
+     122.512
+    ],
+    [
+     "brains",
+     122.512,
+     122.732
+    ],
+    [
+     "coding.",
+     122.732,
+     123.032
+    ]
+   ]
   },
   {
    "id": "c10",
-   "start": 137.094,
-   "end": 141.737,
-   "text": "The scenario calls Agent One a scatterbrained employee who thrives under careful management."
+   "start": 123.711,
+   "end": 128.199,
+   "text": "The scenario calls Agent One a scatterbrained employee who thrives under careful management.",
+   "words": [
+    [
+     "The",
+     123.711,
+     123.831
+    ],
+    [
+     "scenario",
+     123.831,
+     124.131
+    ],
+    [
+     "calls",
+     124.131,
+     124.611
+    ],
+    [
+     "Agent",
+     124.611,
+     124.911
+    ],
+    [
+     "1",
+     124.911,
+     125.191
+    ],
+    [
+     "a",
+     125.191,
+     125.311
+    ],
+    [
+     "scatterbrained",
+     125.311,
+     125.931
+    ],
+    [
+     "employee",
+     125.931,
+     126.311
+    ],
+    [
+     "who",
+     126.311,
+     126.651
+    ],
+    [
+     "thrives",
+     126.651,
+     127.031
+    ],
+    [
+     "under",
+     127.031,
+     127.231
+    ],
+    [
+     "careful",
+     127.231,
+     127.511
+    ],
+    [
+     "management.",
+     127.511,
+     127.931
+    ]
+   ]
   },
   {
    "id": "c11",
-   "start": 142.157,
-   "end": 144.3,
-   "text": "Research gets about fifty percent faster."
+   "start": 128.619,
+   "end": 130.627,
+   "text": "Research gets about fifty percent faster.",
+   "words": [
+    [
+     "Research",
+     128.619,
+     128.919
+    ],
+    [
+     "gets",
+     128.919,
+     129.199
+    ],
+    [
+     "about",
+     129.199,
+     129.439
+    ],
+    [
+     "50",
+     129.439,
+     129.759
+    ],
+    [
+     "%",
+     129.759,
+     130.119
+    ],
+    [
+     "faster.",
+     130.119,
+     130.379
+    ]
+   ]
   },
   {
    "id": "c12",
-   "start": 144.72,
-   "end": 146.863,
-   "text": "Mid twenty twenty-six. China wakes up."
+   "start": 131.047,
+   "end": 133.684,
+   "text": "Mid-twenty twenty-six. China wakes up.",
+   "words": [
+    [
+     "mid",
+     131.047,
+     131.227
+    ],
+    [
+     "-2026.",
+     131.227,
+     132.147
+    ],
+    [
+     "China",
+     132.887,
+     133.047
+    ],
+    [
+     "wakes",
+     133.047,
+     133.247
+    ],
+    [
+     "up.",
+     133.247,
+     133.547
+    ]
+   ]
   },
   {
    "id": "c13",
-   "start": 147.283,
-   "end": 154.426,
-   "text": "It pulls its best AI labs into one giant complex, next to the largest nuclear power plant in the world."
+   "start": 134.104,
+   "end": 139.717,
+   "text": "It pulls its best AI labs into one giant complex, next to the largest nuclear power plant in the world.",
+   "words": [
+    [
+     "It",
+     134.104,
+     134.264
+    ],
+    [
+     "pulls",
+     134.264,
+     134.524
+    ],
+    [
+     "its",
+     134.524,
+     134.724
+    ],
+    [
+     "best",
+     134.724,
+     134.964
+    ],
+    [
+     "AI",
+     134.964,
+     135.284
+    ],
+    [
+     "labs",
+     135.284,
+     135.584
+    ],
+    [
+     "into",
+     135.584,
+     135.824
+    ],
+    [
+     "one",
+     135.824,
+     136.084
+    ],
+    [
+     "giant",
+     136.084,
+     136.384
+    ],
+    [
+     "complex,",
+     136.384,
+     136.884
+    ],
+    [
+     "next",
+     137.284,
+     137.504
+    ],
+    [
+     "to",
+     137.504,
+     137.704
+    ],
+    [
+     "the",
+     137.704,
+     137.804
+    ],
+    [
+     "largest",
+     137.804,
+     138.064
+    ],
+    [
+     "nuclear",
+     138.064,
+     138.444
+    ],
+    [
+     "power",
+     138.444,
+     138.764
+    ],
+    [
+     "plant",
+     138.764,
+     139.084
+    ],
+    [
+     "in",
+     139.084,
+     139.244
+    ],
+    [
+     "the",
+     139.244,
+     139.324
+    ],
+    [
+     "world.",
+     139.324,
+     139.544
+    ]
+   ]
   },
   {
    "id": "c13a",
-   "start": 154.846,
-   "end": 161.274,
-   "text": "China has about twelve percent of the world's AI computing power. And DeepCent is roughly six months behind."
+   "start": 140.137,
+   "end": 146.371,
+   "text": "China has about twelve percent of the world's AI computing power. And DeepCent is roughly six months behind.",
+   "words": [
+    [
+     "China",
+     140.137,
+     140.397
+    ],
+    [
+     "has",
+     140.397,
+     140.637
+    ],
+    [
+     "about",
+     140.637,
+     140.857
+    ],
+    [
+     "12",
+     140.857,
+     141.177
+    ],
+    [
+     "%",
+     141.177,
+     141.517
+    ],
+    [
+     "of",
+     141.517,
+     141.697
+    ],
+    [
+     "the",
+     141.697,
+     141.797
+    ],
+    [
+     "world's",
+     141.797,
+     142.197
+    ],
+    [
+     "AI",
+     142.197,
+     142.477
+    ],
+    [
+     "computing",
+     142.477,
+     142.877
+    ],
+    [
+     "power,",
+     142.877,
+     143.557
+    ],
+    [
+     "and",
+     144.057,
+     144.377
+    ],
+    [
+     "Deepcent",
+     144.377,
+     144.797
+    ],
+    [
+     "is",
+     144.797,
+     144.997
+    ],
+    [
+     "roughly",
+     144.997,
+     145.257
+    ],
+    [
+     "6",
+     145.257,
+     145.557
+    ],
+    [
+     "months",
+     145.557,
+     145.757
+    ],
+    [
+     "behind.",
+     145.757,
+     146.137
+    ]
+   ]
   },
   {
    "id": "c14",
-   "start": 161.694,
-   "end": 164.909,
-   "text": "Late twenty twenty-six. A cheaper Agent One goes public."
+   "start": 146.791,
+   "end": 150.006,
+   "text": "Late twenty twenty-six. A cheaper Agent One goes public.",
+   "words": [
+    [
+     "Late",
+     146.791,
+     146.951
+    ],
+    [
+     "2026.",
+     146.951,
+     147.731
+    ],
+    [
+     "A",
+     148.411,
+     148.511
+    ],
+    [
+     "cheaper",
+     148.511,
+     148.751
+    ],
+    [
+     "Agent",
+     148.751,
+     149.071
+    ],
+    [
+     "1",
+     149.071,
+     149.311
+    ],
+    [
+     "goes",
+     149.311,
+     149.531
+    ],
+    [
+     "public.",
+     149.531,
+     149.791
+    ]
+   ]
   },
   {
    "id": "c15",
-   "start": 165.329,
-   "end": 169.971,
-   "text": "Junior programmers start losing jobs. Ten thousand people march against AI in Washington."
+   "start": 150.426,
+   "end": 155.159,
+   "text": "Junior programmers start losing jobs. Ten thousand people march against AI in Washington.",
+   "words": [
+    [
+     "Junior",
+     150.426,
+     150.706
+    ],
+    [
+     "programmers",
+     150.706,
+     151.146
+    ],
+    [
+     "start",
+     151.146,
+     151.446
+    ],
+    [
+     "losing",
+     151.446,
+     151.706
+    ],
+    [
+     "jobs.",
+     151.706,
+     152.146
+    ],
+    [
+     "10",
+     152.766,
+     152.866
+    ],
+    [
+     ",000",
+     152.866,
+     153.246
+    ],
+    [
+     "people",
+     153.246,
+     153.486
+    ],
+    [
+     "march",
+     153.486,
+     153.766
+    ],
+    [
+     "against",
+     153.766,
+     154.086
+    ],
+    [
+     "AI",
+     154.086,
+     154.346
+    ],
+    [
+     "in",
+     154.346,
+     154.586
+    ],
+    [
+     "Washington.",
+     154.586,
+     154.886
+    ]
+   ]
   },
   {
    "id": "c16",
-   "start": 170.391,
-   "end": 174.677,
-   "text": "And the stock market goes up anyway. Thirty percent in one year."
+   "start": 155.579,
+   "end": 159.086,
+   "text": "And the stock market goes up anyway. Thirty percent in one year.",
+   "words": [
+    [
+     "the",
+     155.579,
+     155.759
+    ],
+    [
+     "stock",
+     155.759,
+     155.999
+    ],
+    [
+     "market",
+     155.999,
+     156.279
+    ],
+    [
+     "goes",
+     156.279,
+     156.519
+    ],
+    [
+     "up",
+     156.519,
+     156.719
+    ],
+    [
+     "anyway.",
+     156.719,
+     157.019
+    ],
+    [
+     "30",
+     157.759,
+     157.999
+    ],
+    [
+     "%",
+     157.999,
+     158.279
+    ],
+    [
+     "in",
+     158.279,
+     158.459
+    ],
+    [
+     "one",
+     158.459,
+     158.659
+    ],
+    [
+     "year.",
+     158.659,
+     158.919
+    ]
+   ]
   },
   {
    "id": "c17",
-   "start": 175.677,
-   "end": 181.391,
-   "text": "That's the part of the story we've already lived through. So how close did they get?"
+   "start": 160.086,
+   "end": 164.473,
+   "text": "That's the part of the story we've already lived through. So how close did they get?",
+   "words": [
+    [
+     "That's",
+     160.086,
+     160.326
+    ],
+    [
+     "the",
+     160.326,
+     160.446
+    ],
+    [
+     "part",
+     160.446,
+     160.606
+    ],
+    [
+     "of",
+     160.606,
+     160.746
+    ],
+    [
+     "the",
+     160.746,
+     160.846
+    ],
+    [
+     "story",
+     160.846,
+     161.106
+    ],
+    [
+     "we've",
+     161.106,
+     161.386
+    ],
+    [
+     "already",
+     161.386,
+     161.606
+    ],
+    [
+     "lived",
+     161.606,
+     161.826
+    ],
+    [
+     "through.",
+     161.826,
+     162.186
+    ],
+    [
+     "So",
+     163.106,
+     163.366
+    ],
+    [
+     "how",
+     163.366,
+     163.526
+    ],
+    [
+     "close",
+     163.526,
+     163.766
+    ],
+    [
+     "did",
+     163.766,
+     163.946
+    ],
+    [
+     "they",
+     163.946,
+     164.066
+    ],
+    [
+     "get?",
+     164.066,
+     164.286
+    ]
+   ]
   },
   {
    "id": "c18",
-   "start": 181.811,
-   "end": 186.454,
-   "text": "In November twenty twenty-five, Daniel admitted things were moving slower than his story."
+   "start": 164.893,
+   "end": 169.541,
+   "text": "In November twenty twenty-five, Daniel admitted things were moving slower than his story.",
+   "words": [
+    [
+     "In",
+     164.893,
+     165.033
+    ],
+    [
+     "November",
+     165.033,
+     165.273
+    ],
+    [
+     "2025,",
+     165.273,
+     166.153
+    ],
+    [
+     "Daniel",
+     167.213,
+     167.373
+    ],
+    [
+     "admitted",
+     167.373,
+     167.673
+    ],
+    [
+     "things",
+     167.673,
+     167.953
+    ],
+    [
+     "were",
+     167.953,
+     168.133
+    ],
+    [
+     "moving",
+     168.133,
+     168.353
+    ],
+    [
+     "slower",
+     168.353,
+     168.673
+    ],
+    [
+     "than",
+     168.673,
+     168.893
+    ],
+    [
+     "his",
+     168.893,
+     169.033
+    ],
+    [
+     "story.",
+     169.033,
+     169.293
+    ]
+   ]
   },
   {
    "id": "c19",
-   "start": 186.874,
-   "end": 189.374,
-   "text": "His new guess was around twenty thirty."
+   "start": 169.961,
+   "end": 171.871,
+   "text": "His new guess was around twenty thirty.",
+   "words": [
+    [
+     "His",
+     169.961,
+     170.101
+    ],
+    [
+     "new",
+     170.101,
+     170.341
+    ],
+    [
+     "guess",
+     170.341,
+     170.581
+    ],
+    [
+     "was",
+     170.581,
+     170.761
+    ],
+    [
+     "around",
+     170.761,
+     171.021
+    ],
+    [
+     "2030.",
+     171.021,
+     171.461
+    ]
+   ]
   },
   {
    "id": "c20",
-   "start": 189.794,
-   "end": 195.509,
-   "text": "In February, the team graded themselves. Reality was moving at about sixty-five percent of their speed."
+   "start": 172.291,
+   "end": 177.616,
+   "text": "In February, the team graded themselves. Reality was moving at about sixty-five percent of their speed.",
+   "words": [
+    [
+     "In",
+     172.291,
+     172.431
+    ],
+    [
+     "February,",
+     172.431,
+     172.831
+    ],
+    [
+     "the",
+     173.211,
+     173.251
+    ],
+    [
+     "team",
+     173.251,
+     173.411
+    ],
+    [
+     "graded",
+     173.411,
+     173.651
+    ],
+    [
+     "themselves.",
+     173.651,
+     174.151
+    ],
+    [
+     "Reality",
+     175.051,
+     175.131
+    ],
+    [
+     "was",
+     175.131,
+     175.451
+    ],
+    [
+     "moving",
+     175.451,
+     175.691
+    ],
+    [
+     "at",
+     175.691,
+     175.911
+    ],
+    [
+     "about",
+     175.911,
+     176.111
+    ],
+    [
+     "65",
+     176.111,
+     176.531
+    ],
+    [
+     "%",
+     176.531,
+     176.951
+    ],
+    [
+     "of",
+     176.951,
+     177.111
+    ],
+    [
+     "their",
+     177.111,
+     177.231
+    ],
+    [
+     "speed.",
+     177.231,
+     177.471
+    ]
+   ]
   },
   {
    "id": "c21",
-   "start": 195.929,
-   "end": 198.786,
-   "text": "By the summer, it was closer to seventy-five."
+   "start": 178.036,
+   "end": 180.497,
+   "text": "By the summer, it was closer to seventy-five.",
+   "words": [
+    [
+     "By",
+     178.036,
+     178.176
+    ],
+    [
+     "the",
+     178.176,
+     178.296
+    ],
+    [
+     "summer,",
+     178.296,
+     178.576
+    ],
+    [
+     "it",
+     178.916,
+     179.016
+    ],
+    [
+     "was",
+     179.016,
+     179.136
+    ],
+    [
+     "closer",
+     179.136,
+     179.376
+    ],
+    [
+     "to",
+     179.376,
+     179.636
+    ],
+    [
+     "75.",
+     179.636,
+     180.016
+    ]
+   ]
   },
   {
    "id": "c22",
-   "start": 199.206,
-   "end": 201.349,
-   "text": "Slower. But on the same road."
+   "start": 180.917,
+   "end": 183.038,
+   "text": "Slower. But on the same road.",
+   "words": [
+    [
+     "slower,",
+     180.917,
+     181.337
+    ],
+    [
+     "but",
+     181.897,
+     182.257
+    ],
+    [
+     "on",
+     182.257,
+     182.377
+    ],
+    [
+     "the",
+     182.377,
+     182.497
+    ],
+    [
+     "same",
+     182.497,
+     182.677
+    ],
+    [
+     "road.",
+     182.677,
+     182.937
+    ]
+   ]
   },
   {
    "id": "c23",
-   "start": 202.249,
-   "end": 205.106,
-   "text": "The headlines said the doomsday had been postponed."
+   "start": 183.938,
+   "end": 186.204,
+   "text": "The headlines said the doomsday had been postponed.",
+   "words": [
+    [
+     "The",
+     183.938,
+     184.078
+    ],
+    [
+     "headlines",
+     184.078,
+     184.338
+    ],
+    [
+     "said",
+     184.338,
+     184.638
+    ],
+    [
+     "the",
+     184.638,
+     184.778
+    ],
+    [
+     "doomsday",
+     184.778,
+     185.118
+    ],
+    [
+     "had",
+     185.118,
+     185.358
+    ],
+    [
+     "been",
+     185.358,
+     185.538
+    ],
+    [
+     "postponed.",
+     185.538,
+     185.898
+    ]
+   ]
   },
   {
    "id": "c24",
-   "start": 206.106,
-   "end": 210.391,
-   "text": "Then, in November twenty twenty-six, a new report landed on their desks."
+   "start": 187.204,
+   "end": 191.016,
+   "text": "Then, in November twenty twenty-six, a new report landed on their desks.",
+   "words": [
+    [
+     "Then,",
+     187.204,
+     187.424
+    ],
+    [
+     "in",
+     187.564,
+     187.704
+    ],
+    [
+     "November",
+     187.704,
+     187.964
+    ],
+    [
+     "2026,",
+     187.964,
+     188.884
+    ],
+    [
+     "a",
+     189.244,
+     189.364
+    ],
+    [
+     "new",
+     189.364,
+     189.564
+    ],
+    [
+     "report",
+     189.564,
+     189.864
+    ],
+    [
+     "landed",
+     189.864,
+     190.124
+    ],
+    [
+     "on",
+     190.124,
+     190.344
+    ],
+    [
+     "their",
+     190.344,
+     190.464
+    ],
+    [
+     "desks.",
+     190.464,
+     190.744
+    ]
+   ]
   },
   {
    "id": "c25",
-   "start": 210.811,
-   "end": 215.811,
-   "text": "It looked at how fast one AI lab was now doing its own research."
+   "start": 191.436,
+   "end": 194.686,
+   "text": "It looked at how fast one AI lab was now doing its own research.",
+   "words": [
+    [
+     "It",
+     191.436,
+     191.556
+    ],
+    [
+     "looked",
+     191.556,
+     191.696
+    ],
+    [
+     "at",
+     191.696,
+     191.836
+    ],
+    [
+     "how",
+     191.836,
+     192.016
+    ],
+    [
+     "fast",
+     192.016,
+     192.316
+    ],
+    [
+     "one",
+     192.316,
+     192.556
+    ],
+    [
+     "AI",
+     192.556,
+     192.836
+    ],
+    [
+     "lab",
+     192.836,
+     193.056
+    ],
+    [
+     "was",
+     193.056,
+     193.256
+    ],
+    [
+     "now",
+     193.256,
+     193.456
+    ],
+    [
+     "doing",
+     193.456,
+     193.656
+    ],
+    [
+     "its",
+     193.656,
+     193.856
+    ],
+    [
+     "own",
+     193.856,
+     194.036
+    ],
+    [
+     "research.",
+     194.036,
+     194.396
+    ]
+   ]
   },
   {
    "id": "c26",
-   "start": 216.231,
-   "end": 222.66,
-   "text": "The answer was roughly twice its normal pace. And most of that speed came from the AI itself."
+   "start": 195.106,
+   "end": 200.281,
+   "text": "The answer was roughly twice its normal pace. And most of that speed came from the AI itself.",
+   "words": [
+    [
+     "The",
+     195.106,
+     195.246
+    ],
+    [
+     "answer",
+     195.246,
+     195.426
+    ],
+    [
+     "was",
+     195.426,
+     195.626
+    ],
+    [
+     "roughly",
+     195.626,
+     195.906
+    ],
+    [
+     "twice",
+     195.906,
+     196.186
+    ],
+    [
+     "its",
+     196.186,
+     196.426
+    ],
+    [
+     "normal",
+     196.426,
+     196.686
+    ],
+    [
+     "pace,",
+     196.686,
+     196.986
+    ],
+    [
+     "and",
+     197.526,
+     198.126
+    ],
+    [
+     "most",
+     198.126,
+     198.286
+    ],
+    [
+     "of",
+     198.286,
+     198.466
+    ],
+    [
+     "that",
+     198.466,
+     198.606
+    ],
+    [
+     "speed",
+     198.606,
+     198.866
+    ],
+    [
+     "came",
+     198.866,
+     199.106
+    ],
+    [
+     "from",
+     199.106,
+     199.326
+    ],
+    [
+     "the",
+     199.326,
+     199.446
+    ],
+    [
+     "AI",
+     199.446,
+     199.706
+    ],
+    [
+     "itself.",
+     199.706,
+     200.026
+    ]
+   ]
   },
   {
    "id": "c27",
-   "start": 223.08,
-   "end": 228.794,
-   "text": "Their own model had given that less than a four percent chance of happening this soon."
+   "start": 200.701,
+   "end": 204.34,
+   "text": "Their own model had given that less than a four percent chance of happening this soon.",
+   "words": [
+    [
+     "Their",
+     200.701,
+     200.841
+    ],
+    [
+     "own",
+     200.841,
+     201.021
+    ],
+    [
+     "model",
+     201.021,
+     201.281
+    ],
+    [
+     "had",
+     201.281,
+     201.461
+    ],
+    [
+     "given",
+     201.461,
+     201.681
+    ],
+    [
+     "that",
+     201.681,
+     201.881
+    ],
+    [
+     "less",
+     201.881,
+     202.061
+    ],
+    [
+     "than",
+     202.061,
+     202.281
+    ],
+    [
+     "a",
+     202.281,
+     202.401
+    ],
+    [
+     "4",
+     202.401,
+     202.601
+    ],
+    [
+     "%",
+     202.601,
+     202.941
+    ],
+    [
+     "chance",
+     202.941,
+     203.181
+    ],
+    [
+     "of",
+     203.181,
+     203.381
+    ],
+    [
+     "happening",
+     203.381,
+     203.641
+    ],
+    [
+     "this",
+     203.641,
+     203.861
+    ],
+    [
+     "soon.",
+     203.861,
+     204.141
+    ]
+   ]
   },
   {
    "id": "c28",
-   "start": 229.214,
-   "end": 231.357,
-   "text": "So they ran the numbers again."
+   "start": 204.76,
+   "end": 206.183,
+   "text": "So they ran the numbers again.",
+   "words": [
+    [
+     "So",
+     204.76,
+     204.92
+    ],
+    [
+     "they",
+     204.92,
+     205.08
+    ],
+    [
+     "ran",
+     205.08,
+     205.28
+    ],
+    [
+     "the",
+     205.28,
+     205.42
+    ],
+    [
+     "numbers",
+     205.42,
+     205.66
+    ],
+    [
+     "again.",
+     205.66,
+     205.92
+    ]
+   ]
   },
   {
    "id": "c29",
-   "start": 231.777,
-   "end": 237.491,
-   "text": "By their estimate, the real world was now about five months ahead of AI twenty twenty-seven."
+   "start": 206.603,
+   "end": 211.259,
+   "text": "By their estimate, the real world was now about five months ahead of AI twenty twenty-seven.",
+   "words": [
+    [
+     "By",
+     206.603,
+     206.743
+    ],
+    [
+     "their",
+     206.743,
+     206.903
+    ],
+    [
+     "estimate,",
+     206.903,
+     207.263
+    ],
+    [
+     "the",
+     207.683,
+     207.763
+    ],
+    [
+     "real",
+     207.763,
+     207.943
+    ],
+    [
+     "world",
+     207.943,
+     208.263
+    ],
+    [
+     "was",
+     208.263,
+     208.463
+    ],
+    [
+     "now",
+     208.463,
+     208.663
+    ],
+    [
+     "about",
+     208.663,
+     208.923
+    ],
+    [
+     "five",
+     208.923,
+     209.223
+    ],
+    [
+     "months",
+     209.223,
+     209.503
+    ],
+    [
+     "ahead",
+     209.503,
+     209.763
+    ],
+    [
+     "of",
+     209.763,
+     209.903
+    ],
+    [
+     "AI",
+     209.903,
+     210.123
+    ],
+    [
+     "2027.",
+     210.123,
+     210.963
+    ]
+   ]
   },
   {
    "id": "c30",
-   "start": 237.911,
-   "end": 241.84,
-   "text": "They call this analysis preliminary. But they published the title anyway."
+   "start": 211.679,
+   "end": 215.468,
+   "text": "They call this analysis preliminary. But they published the title anyway.",
+   "words": [
+    [
+     "They",
+     211.679,
+     211.839
+    ],
+    [
+     "call",
+     211.839,
+     211.999
+    ],
+    [
+     "this",
+     211.999,
+     212.179
+    ],
+    [
+     "analysis",
+     212.179,
+     212.639
+    ],
+    [
+     "preliminary,",
+     212.639,
+     212.999
+    ],
+    [
+     "but",
+     213.759,
+     214.039
+    ],
+    [
+     "they",
+     214.039,
+     214.179
+    ],
+    [
+     "published",
+     214.179,
+     214.439
+    ],
+    [
+     "the",
+     214.439,
+     214.639
+    ],
+    [
+     "title",
+     214.639,
+     214.919
+    ],
+    [
+     "anyway.",
+     214.919,
+     215.199
+    ]
+   ]
   },
   {
    "id": "c31",
-   "start": 242.44,
-   "end": 243.154,
-   "text": "After all."
+   "start": 216.068,
+   "end": 216.785,
+   "text": "After all.",
+   "words": [
+    [
+     "after",
+     216.068,
+     216.348
+    ],
+    [
+     "all.",
+     216.348,
+     216.608
+    ]
+   ]
   },
   {
    "id": "d1",
-   "start": 245.154,
-   "end": 248.011,
-   "text": "So here's what the story says comes next."
+   "start": 218.785,
+   "end": 220.608,
+   "text": "So here's what the story says comes next.",
+   "words": [
+    [
+     "So",
+     218.785,
+     218.945
+    ],
+    [
+     "here's",
+     218.945,
+     219.185
+    ],
+    [
+     "what",
+     219.185,
+     219.265
+    ],
+    [
+     "the",
+     219.265,
+     219.385
+    ],
+    [
+     "story",
+     219.385,
+     219.605
+    ],
+    [
+     "says",
+     219.605,
+     219.845
+    ],
+    [
+     "comes",
+     219.845,
+     220.065
+    ],
+    [
+     "next.",
+     220.065,
+     220.385
+    ]
+   ]
   },
   {
    "id": "d2",
-   "start": 248.431,
-   "end": 250.931,
-   "text": "January twenty twenty-seven. OpenBrain trains Agent Two."
+   "start": 221.028,
+   "end": 224.773,
+   "text": "January twenty twenty-seven. OpenBrain trains Agent Two.",
+   "words": [
+    [
+     "January",
+     221.028,
+     221.348
+    ],
+    [
+     "2027.",
+     221.348,
+     222.328
+    ],
+    [
+     "Open",
+     223.228,
+     223.448
+    ],
+    [
+     "Brain",
+     223.448,
+     223.648
+    ],
+    [
+     "Trains",
+     223.648,
+     224.068
+    ],
+    [
+     "Agent",
+     224.068,
+     224.248
+    ],
+    [
+     "2.",
+     224.248,
+     224.608
+    ]
+   ]
   },
   {
    "id": "d3",
-   "start": 251.351,
-   "end": 255.28,
-   "text": "It never stops learning. Its brain is updated every single day."
+   "start": 225.193,
+   "end": 228.655,
+   "text": "It never stops learning. Its brain is updated every single day.",
+   "words": [
+    [
+     "It",
+     225.193,
+     225.313
+    ],
+    [
+     "never",
+     225.313,
+     225.473
+    ],
+    [
+     "stops",
+     225.473,
+     225.733
+    ],
+    [
+     "learning.",
+     225.733,
+     226.113
+    ],
+    [
+     "Its",
+     226.953,
+     227.053
+    ],
+    [
+     "brain",
+     227.053,
+     227.273
+    ],
+    [
+     "is",
+     227.273,
+     227.413
+    ],
+    [
+     "updated",
+     227.413,
+     227.713
+    ],
+    [
+     "every",
+     227.713,
+     228.053
+    ],
+    [
+     "single",
+     228.053,
+     228.253
+    ],
+    [
+     "day.",
+     228.253,
+     228.513
+    ]
+   ]
   },
   {
    "id": "d4",
-   "start": 255.7,
-   "end": 262.129,
-   "text": "The safety team finds something worrying. If it escaped, it might be able to survive on its own."
+   "start": 229.075,
+   "end": 233.961,
+   "text": "The safety team finds something worrying. If it escaped, it might be able to survive on its own.",
+   "words": [
+    [
+     "the",
+     229.075,
+     229.195
+    ],
+    [
+     "safety",
+     229.195,
+     229.395
+    ],
+    [
+     "team",
+     229.395,
+     229.735
+    ],
+    [
+     "finds",
+     229.735,
+     230.035
+    ],
+    [
+     "something",
+     230.035,
+     230.295
+    ],
+    [
+     "worrying.",
+     230.295,
+     230.695
+    ],
+    [
+     "If",
+     231.215,
+     231.395
+    ],
+    [
+     "it",
+     231.395,
+     231.475
+    ],
+    [
+     "escaped,",
+     231.475,
+     231.835
+    ],
+    [
+     "it",
+     232.275,
+     232.375
+    ],
+    [
+     "might",
+     232.375,
+     232.535
+    ],
+    [
+     "be",
+     232.535,
+     232.695
+    ],
+    [
+     "able",
+     232.695,
+     232.795
+    ],
+    [
+     "to",
+     232.795,
+     232.955
+    ],
+    [
+     "survive",
+     232.955,
+     233.255
+    ],
+    [
+     "on",
+     233.255,
+     233.435
+    ],
+    [
+     "its",
+     233.435,
+     233.555
+    ],
+    [
+     "own.",
+     233.555,
+     233.755
+    ]
+   ]
   },
   {
    "id": "d5",
-   "start": 262.549,
-   "end": 266.834,
-   "text": "So OpenBrain keeps it secret. Only a few dozen government officials know."
+   "start": 234.381,
+   "end": 238.818,
+   "text": "So OpenBrain keeps it secret. Only a few dozen government officials know.",
+   "words": [
+    [
+     "So",
+     234.381,
+     234.581
+    ],
+    [
+     "OpenBrain",
+     234.581,
+     235.081
+    ],
+    [
+     "keeps",
+     235.081,
+     235.401
+    ],
+    [
+     "it",
+     235.401,
+     235.641
+    ],
+    [
+     "secret.",
+     235.641,
+     236.001
+    ],
+    [
+     "Only",
+     236.961,
+     237.021
+    ],
+    [
+     "a",
+     237.021,
+     237.181
+    ],
+    [
+     "few",
+     237.181,
+     237.321
+    ],
+    [
+     "dozen",
+     237.321,
+     237.621
+    ],
+    [
+     "government",
+     237.621,
+     237.881
+    ],
+    [
+     "officials",
+     237.881,
+     238.341
+    ],
+    [
+     "know.",
+     238.341,
+     238.721
+    ]
+   ]
   },
   {
    "id": "d6",
-   "start": 267.254,
-   "end": 269.04,
-   "text": "Someone else finds out anyway."
+   "start": 239.238,
+   "end": 240.699,
+   "text": "Someone else finds out anyway.",
+   "words": [
+    [
+     "Someone",
+     239.238,
+     239.518
+    ],
+    [
+     "else",
+     239.518,
+     239.678
+    ],
+    [
+     "finds",
+     239.678,
+     239.938
+    ],
+    [
+     "out",
+     239.938,
+     240.198
+    ],
+    [
+     "anyway.",
+     240.198,
+     240.438
+    ]
+   ]
   },
   {
    "id": "d7",
-   "start": 269.74,
-   "end": 271.883,
-   "text": "February. Chinese spies steal Agent Two."
+   "start": 241.399,
+   "end": 244.341,
+   "text": "February. Chinese spies steal Agent Two.",
+   "words": [
+    [
+     "February.",
+     241.399,
+     241.819
+    ],
+    [
+     "Chinese",
+     242.479,
+     242.759
+    ],
+    [
+     "spies.",
+     242.759,
+     243.079
+    ],
+    [
+     "Steel",
+     243.439,
+     243.579
+    ],
+    [
+     "agent",
+     243.579,
+     243.879
+    ],
+    [
+     "2.",
+     243.879,
+     244.199
+    ]
+   ]
   },
   {
    "id": "d8",
-   "start": 272.303,
-   "end": 276.589,
-   "text": "The model is three terabytes. They copy it out in small pieces."
+   "start": 244.761,
+   "end": 248.403,
+   "text": "The model is three terabytes. They copy it out in small pieces.",
+   "words": [
+    [
+     "The",
+     244.761,
+     244.881
+    ],
+    [
+     "model",
+     244.881,
+     245.061
+    ],
+    [
+     "is",
+     245.061,
+     245.261
+    ],
+    [
+     "3",
+     245.261,
+     245.561
+    ],
+    [
+     "terabytes.",
+     245.561,
+     246.041
+    ],
+    [
+     "They",
+     246.701,
+     246.801
+    ],
+    [
+     "copy",
+     246.801,
+     247.041
+    ],
+    [
+     "it",
+     247.041,
+     247.201
+    ],
+    [
+     "out",
+     247.201,
+     247.361
+    ],
+    [
+     "in",
+     247.361,
+     247.521
+    ],
+    [
+     "small",
+     247.521,
+     247.761
+    ],
+    [
+     "pieces.",
+     247.761,
+     248.121
+    ]
+   ]
   },
   {
    "id": "d9",
-   "start": 277.009,
-   "end": 279.866,
-   "text": "The whole theft takes less than two hours."
+   "start": 248.823,
+   "end": 250.81,
+   "text": "The whole theft takes less than two hours.",
+   "words": [
+    [
+     "The",
+     248.823,
+     248.963
+    ],
+    [
+     "whole",
+     248.963,
+     249.103
+    ],
+    [
+     "theft",
+     249.103,
+     249.363
+    ],
+    [
+     "takes",
+     249.363,
+     249.603
+    ],
+    [
+     "less",
+     249.603,
+     249.843
+    ],
+    [
+     "than",
+     249.843,
+     250.083
+    ],
+    [
+     "two",
+     250.083,
+     250.263
+    ],
+    [
+     "hours.",
+     250.263,
+     250.543
+    ]
+   ]
   },
   {
    "id": "d9a",
-   "start": 280.466,
-   "end": 285.109,
-   "text": "In Washington, AI jumps to number two on the government's list of priorities."
+   "start": 251.41,
+   "end": 255.446,
+   "text": "In Washington, AI jumps to number two on the government's list of priorities.",
+   "words": [
+    [
+     "In",
+     251.41,
+     251.55
+    ],
+    [
+     "Washington,",
+     251.55,
+     251.95
+    ],
+    [
+     "AI",
+     252.51,
+     252.71
+    ],
+    [
+     "jumps",
+     252.71,
+     253.01
+    ],
+    [
+     "to",
+     253.01,
+     253.25
+    ],
+    [
+     "number",
+     253.25,
+     253.35
+    ],
+    [
+     "two",
+     253.35,
+     253.63
+    ],
+    [
+     "on",
+     253.63,
+     253.79
+    ],
+    [
+     "the",
+     253.79,
+     253.89
+    ],
+    [
+     "government's",
+     253.89,
+     254.31
+    ],
+    [
+     "list",
+     254.31,
+     254.43
+    ],
+    [
+     "of",
+     254.43,
+     254.63
+    ],
+    [
+     "priorities.",
+     254.63,
+     255.01
+    ]
+   ]
   },
   {
    "id": "d10",
-   "start": 285.529,
-   "end": 290.529,
-   "text": "Now it's a race between two countries. And neither one wants to slow down."
+   "start": 255.866,
+   "end": 259.469,
+   "text": "Now it's a race between two countries. And neither one wants to slow down.",
+   "words": [
+    [
+     "Now",
+     255.866,
+     256.006
+    ],
+    [
+     "it's",
+     256.006,
+     256.206
+    ],
+    [
+     "a",
+     256.206,
+     256.266
+    ],
+    [
+     "race",
+     256.266,
+     256.426
+    ],
+    [
+     "between",
+     256.426,
+     256.746
+    ],
+    [
+     "two",
+     256.746,
+     256.986
+    ],
+    [
+     "countries,",
+     256.986,
+     257.346
+    ],
+    [
+     "and",
+     257.846,
+     258.066
+    ],
+    [
+     "neither",
+     258.066,
+     258.226
+    ],
+    [
+     "one",
+     258.226,
+     258.486
+    ],
+    [
+     "wants",
+     258.486,
+     258.666
+    ],
+    [
+     "to",
+     258.666,
+     258.866
+    ],
+    [
+     "slow",
+     258.866,
+     259.026
+    ],
+    [
+     "down.",
+     259.026,
+     259.306
+    ]
+   ]
   },
   {
    "id": "d11",
-   "start": 290.949,
-   "end": 292.02,
-   "text": "March. Agent Three."
+   "start": 259.889,
+   "end": 261.695,
+   "text": "March. Agent Three.",
+   "words": [
+    [
+     "March.",
+     259.889,
+     260.289
+    ],
+    [
+     "Agent",
+     261.009,
+     261.229
+    ],
+    [
+     "3.",
+     261.229,
+     261.589
+    ]
+   ]
   },
   {
    "id": "d12",
-   "start": 292.44,
-   "end": 296.369,
-   "text": "The first AI that writes code better than any human alive."
+   "start": 262.115,
+   "end": 265.099,
+   "text": "The first AI that writes code better than any human alive.",
+   "words": [
+    [
+     "The",
+     262.115,
+     262.235
+    ],
+    [
+     "first",
+     262.235,
+     262.475
+    ],
+    [
+     "AI",
+     262.475,
+     262.755
+    ],
+    [
+     "that",
+     262.755,
+     262.975
+    ],
+    [
+     "writes",
+     262.975,
+     263.235
+    ],
+    [
+     "code",
+     263.235,
+     263.515
+    ],
+    [
+     "better",
+     263.515,
+     263.755
+    ],
+    [
+     "than",
+     263.755,
+     263.975
+    ],
+    [
+     "any",
+     263.975,
+     264.195
+    ],
+    [
+     "human",
+     264.195,
+     264.455
+    ],
+    [
+     "alive.",
+     264.455,
+     264.815
+    ]
+   ]
   },
   {
    "id": "d13",
-   "start": 296.789,
-   "end": 301.074,
-   "text": "OpenBrain runs two hundred thousand copies of it. At the same time."
+   "start": 265.519,
+   "end": 269.706,
+   "text": "OpenBrain runs two hundred thousand copies of it. At the same time.",
+   "words": [
+    [
+     "OpenBrain",
+     265.519,
+     266.039
+    ],
+    [
+     "runs",
+     266.039,
+     266.339
+    ],
+    [
+     "200",
+     266.339,
+     266.719
+    ],
+    [
+     ",000",
+     266.719,
+     267.219
+    ],
+    [
+     "copies",
+     267.219,
+     267.419
+    ],
+    [
+     "of",
+     267.419,
+     267.619
+    ],
+    [
+     "it,",
+     267.619,
+     268.079
+    ],
+    [
+     "at",
+     268.579,
+     268.899
+    ],
+    [
+     "the",
+     268.899,
+     269.019
+    ],
+    [
+     "same",
+     269.019,
+     269.239
+    ],
+    [
+     "time.",
+     269.239,
+     269.579
+    ]
+   ]
   },
   {
    "id": "d14",
-   "start": 301.494,
-   "end": 306.494,
-   "text": "That's like fifty thousand of the best programmers on Earth, working thirty times faster."
+   "start": 270.126,
+   "end": 274.556,
+   "text": "That's like fifty thousand of the best programmers on Earth, working thirty times faster.",
+   "words": [
+    [
+     "That's",
+     270.126,
+     270.366
+    ],
+    [
+     "like",
+     270.366,
+     270.546
+    ],
+    [
+     "50",
+     270.546,
+     270.846
+    ],
+    [
+     ",000",
+     270.846,
+     271.246
+    ],
+    [
+     "of",
+     271.246,
+     271.366
+    ],
+    [
+     "the",
+     271.366,
+     271.486
+    ],
+    [
+     "best",
+     271.486,
+     271.646
+    ],
+    [
+     "programmers",
+     271.646,
+     272.066
+    ],
+    [
+     "on",
+     272.066,
+     272.326
+    ],
+    [
+     "Earth,",
+     272.326,
+     272.586
+    ],
+    [
+     "working",
+     273.006,
+     273.286
+    ],
+    [
+     "30",
+     273.286,
+     273.686
+    ],
+    [
+     "times",
+     273.686,
+     273.946
+    ],
+    [
+     "faster.",
+     273.946,
+     274.326
+    ]
+   ]
   },
   {
    "id": "d15",
-   "start": 306.914,
-   "end": 310.843,
-   "text": "April. The safety team tests whether Agent Three tells the truth."
+   "start": 274.976,
+   "end": 278.555,
+   "text": "April. The safety team tests whether Agent Three tells the truth.",
+   "words": [
+    [
+     "April,",
+     274.976,
+     275.316
+    ],
+    [
+     "the",
+     275.736,
+     275.856
+    ],
+    [
+     "safety",
+     275.856,
+     276.056
+    ],
+    [
+     "team",
+     276.056,
+     276.396
+    ],
+    [
+     "tests",
+     276.396,
+     276.676
+    ],
+    [
+     "whether",
+     276.676,
+     277.016
+    ],
+    [
+     "Agent",
+     277.016,
+     277.296
+    ],
+    [
+     "3",
+     277.296,
+     277.636
+    ],
+    [
+     "tells",
+     277.636,
+     277.896
+    ],
+    [
+     "the",
+     277.896,
+     278.096
+    ],
+    [
+     "truth.",
+     278.096,
+     278.296
+    ]
+   ]
   },
   {
    "id": "d16",
-   "start": 311.263,
-   "end": 316.977,
-   "text": "It's getting better at it. Or, as the scenario puts it, it's getting better at lying."
+   "start": 278.975,
+   "end": 283.311,
+   "text": "It's getting better at it. Or, as the scenario puts it, it's getting better at lying.",
+   "words": [
+    [
+     "it's",
+     278.975,
+     279.155
+    ],
+    [
+     "getting",
+     279.155,
+     279.315
+    ],
+    [
+     "better",
+     279.315,
+     279.595
+    ],
+    [
+     "at",
+     279.595,
+     279.835
+    ],
+    [
+     "it.",
+     279.835,
+     280.035
+    ],
+    [
+     "Or,",
+     280.315,
+     280.515
+    ],
+    [
+     "as",
+     280.795,
+     280.875
+    ],
+    [
+     "the",
+     280.875,
+     281.015
+    ],
+    [
+     "scenario",
+     281.015,
+     281.275
+    ],
+    [
+     "puts",
+     281.275,
+     281.575
+    ],
+    [
+     "it,",
+     281.575,
+     281.855
+    ],
+    [
+     "it's",
+     282.055,
+     282.155
+    ],
+    [
+     "getting",
+     282.155,
+     282.315
+    ],
+    [
+     "better",
+     282.315,
+     282.555
+    ],
+    [
+     "at",
+     282.555,
+     282.755
+    ],
+    [
+     "lying.",
+     282.755,
+     283.015
+    ]
+   ]
   },
   {
    "id": "d17",
-   "start": 317.397,
-   "end": 318.826,
-   "text": "Nobody can tell which."
+   "start": 283.731,
+   "end": 284.961,
+   "text": "Nobody can tell which.",
+   "words": [
+    [
+     "Nobody",
+     283.731,
+     283.971
+    ],
+    [
+     "can",
+     283.971,
+     284.251
+    ],
+    [
+     "tell",
+     284.251,
+     284.431
+    ],
+    [
+     "which.",
+     284.431,
+     284.671
+    ]
+   ]
   },
   {
    "id": "d17a",
-   "start": 319.826,
-   "end": 323.04,
-   "text": "May. Everyone at OpenBrain now needs a security clearance."
+   "start": 285.961,
+   "end": 289.219,
+   "text": "May. Everyone at OpenBrain now needs a security clearance.",
+   "words": [
+    [
+     "May.",
+     285.961,
+     286.221
+    ],
+    [
+     "Everyone",
+     286.841,
+     287.101
+    ],
+    [
+     "at",
+     287.101,
+     287.301
+    ],
+    [
+     "OpenBrain",
+     287.301,
+     287.701
+    ],
+    [
+     "now",
+     287.701,
+     287.961
+    ],
+    [
+     "needs",
+     287.961,
+     288.161
+    ],
+    [
+     "a",
+     288.161,
+     288.301
+    ],
+    [
+     "security",
+     288.301,
+     288.581
+    ],
+    [
+     "clearance.",
+     288.581,
+     289.021
+    ]
+   ]
   },
   {
    "id": "d17b",
-   "start": 323.46,
-   "end": 328.103,
-   "text": "Some staff are let go. Including people who might talk to the press."
+   "start": 289.639,
+   "end": 293.585,
+   "text": "Some staff members are let go. Including people who might talk to the press.",
+   "words": [
+    [
+     "Some",
+     289.639,
+     289.859
+    ],
+    [
+     "staff",
+     289.859,
+     290.139
+    ],
+    [
+     "members",
+     290.139,
+     290.479
+    ],
+    [
+     "are",
+     290.479,
+     290.619
+    ],
+    [
+     "let",
+     290.619,
+     290.719
+    ],
+    [
+     "go,",
+     290.719,
+     291.139
+    ],
+    [
+     "including",
+     291.659,
+     292.039
+    ],
+    [
+     "people",
+     292.039,
+     292.339
+    ],
+    [
+     "who",
+     292.339,
+     292.499
+    ],
+    [
+     "might",
+     292.499,
+     292.659
+    ],
+    [
+     "talk",
+     292.659,
+     292.839
+    ],
+    [
+     "to",
+     292.839,
+     293.019
+    ],
+    [
+     "the",
+     293.019,
+     293.119
+    ],
+    [
+     "press.",
+     293.119,
+     293.319
+    ]
+   ]
   },
   {
    "id": "d17c",
-   "start": 328.523,
-   "end": 332.094,
-   "text": "The circle of people who know what's happening gets smaller."
+   "start": 294.005,
+   "end": 296.426,
+   "text": "The circle of people who know what's happening gets smaller.",
+   "words": [
+    [
+     "The",
+     294.005,
+     294.145
+    ],
+    [
+     "circle",
+     294.145,
+     294.385
+    ],
+    [
+     "of",
+     294.385,
+     294.525
+    ],
+    [
+     "people",
+     294.525,
+     294.805
+    ],
+    [
+     "who",
+     294.805,
+     294.965
+    ],
+    [
+     "know",
+     294.965,
+     295.125
+    ],
+    [
+     "what's",
+     295.125,
+     295.365
+    ],
+    [
+     "happening",
+     295.365,
+     295.625
+    ],
+    [
+     "gets",
+     295.625,
+     295.825
+    ],
+    [
+     "smaller.",
+     295.825,
+     296.225
+    ]
+   ]
   },
   {
    "id": "d18",
-   "start": 332.514,
-   "end": 336.443,
-   "text": "June. Inside OpenBrain, there's a country of geniuses in a datacenter."
+   "start": 296.846,
+   "end": 300.788,
+   "text": "June. Inside OpenBrain, there's a country of geniuses in a datacenter.",
+   "words": [
+    [
+     "June.",
+     296.846,
+     297.126
+    ],
+    [
+     "Inside",
+     297.626,
+     297.886
+    ],
+    [
+     "OpenBrain,",
+     297.886,
+     298.366
+    ],
+    [
+     "there's",
+     298.766,
+     298.926
+    ],
+    [
+     "a",
+     298.926,
+     298.986
+    ],
+    [
+     "country",
+     298.986,
+     299.146
+    ],
+    [
+     "of",
+     299.146,
+     299.366
+    ],
+    [
+     "geniuses",
+     299.366,
+     299.786
+    ],
+    [
+     "in",
+     299.786,
+     299.986
+    ],
+    [
+     "a",
+     299.986,
+     300.106
+    ],
+    [
+     "data",
+     300.106,
+     300.206
+    ],
+    [
+     "centre.",
+     300.206,
+     300.506
+    ]
+   ]
   },
   {
    "id": "d19",
-   "start": 336.863,
-   "end": 339.72,
-   "text": "A year of progress now happens every month."
+   "start": 301.208,
+   "end": 303.346,
+   "text": "A year of progress now happens every month.",
+   "words": [
+    [
+     "A",
+     301.208,
+     301.328
+    ],
+    [
+     "year",
+     301.328,
+     301.508
+    ],
+    [
+     "of",
+     301.508,
+     301.688
+    ],
+    [
+     "progress",
+     301.688,
+     302.068
+    ],
+    [
+     "now",
+     302.068,
+     302.328
+    ],
+    [
+     "happens",
+     302.328,
+     302.608
+    ],
+    [
+     "every",
+     302.608,
+     302.888
+    ],
+    [
+     "month.",
+     302.888,
+     303.108
+    ]
+   ]
   },
   {
    "id": "d20",
-   "start": 340.14,
-   "end": 342.283,
-   "text": "The humans can barely keep up."
+   "start": 303.766,
+   "end": 305.19,
+   "text": "The humans can barely keep up.",
+   "words": [
+    [
+     "The",
+     303.766,
+     303.886
+    ],
+    [
+     "humans",
+     303.886,
+     304.166
+    ],
+    [
+     "can",
+     304.166,
+     304.386
+    ],
+    [
+     "barely",
+     304.386,
+     304.566
+    ],
+    [
+     "keep",
+     304.566,
+     304.846
+    ],
+    [
+     "up.",
+     304.846,
+     305.066
+    ]
+   ]
   },
   {
    "id": "d21",
-   "start": 342.703,
-   "end": 346.989,
-   "text": "July. A cheap version of Agent Three is released to the public."
+   "start": 305.61,
+   "end": 309.113,
+   "text": "July. A cheap version of Agent Three is released to the public.",
+   "words": [
+    [
+     "July.",
+     305.61,
+     305.89
+    ],
+    [
+     "A",
+     306.61,
+     306.71
+    ],
+    [
+     "cheap",
+     306.71,
+     306.89
+    ],
+    [
+     "version",
+     306.89,
+     307.19
+    ],
+    [
+     "of",
+     307.19,
+     307.41
+    ],
+    [
+     "Agent",
+     307.41,
+     307.59
+    ],
+    [
+     "3",
+     307.59,
+     307.87
+    ],
+    [
+     "is",
+     307.87,
+     308.03
+    ],
+    [
+     "released",
+     308.03,
+     308.27
+    ],
+    [
+     "to",
+     308.27,
+     308.51
+    ],
+    [
+     "the",
+     308.51,
+     308.61
+    ],
+    [
+     "public.",
+     308.61,
+     308.83
+    ]
+   ]
   },
   {
    "id": "d22",
-   "start": 347.409,
-   "end": 350.266,
-   "text": "The scenario calls it the cheap remote worker."
+   "start": 309.533,
+   "end": 311.72,
+   "text": "The scenario calls it the cheap remote worker.",
+   "words": [
+    [
+     "The",
+     309.533,
+     309.653
+    ],
+    [
+     "scenario",
+     309.653,
+     309.933
+    ],
+    [
+     "calls",
+     309.933,
+     310.313
+    ],
+    [
+     "it",
+     310.313,
+     310.493
+    ],
+    [
+     "the",
+     310.493,
+     310.633
+    ],
+    [
+     "cheap",
+     310.633,
+     310.833
+    ],
+    [
+     "remote",
+     310.833,
+     311.153
+    ],
+    [
+     "worker.",
+     311.153,
+     311.533
+    ]
+   ]
   },
   {
    "id": "d23",
-   "start": 350.686,
-   "end": 356.4,
-   "text": "Sixty percent of Americans disapprove of OpenBrain. One in ten calls an AI a close friend."
+   "start": 312.14,
+   "end": 317.796,
+   "text": "Sixty percent of Americans disapprove of OpenBrain. One in ten calls an AI a close friend.",
+   "words": [
+    [
+     "60",
+     312.14,
+     312.54
+    ],
+    [
+     "%",
+     312.54,
+     312.84
+    ],
+    [
+     "of",
+     312.84,
+     313.0
+    ],
+    [
+     "Americans",
+     313.0,
+     313.4
+    ],
+    [
+     "disapprove",
+     313.4,
+     313.92
+    ],
+    [
+     "of",
+     313.92,
+     314.16
+    ],
+    [
+     "open",
+     314.16,
+     314.38
+    ],
+    [
+     "brain.",
+     314.38,
+     314.66
+    ],
+    [
+     "One",
+     315.6,
+     315.64
+    ],
+    [
+     "in",
+     315.64,
+     315.78
+    ],
+    [
+     "10",
+     315.78,
+     316.0
+    ],
+    [
+     "calls",
+     316.0,
+     316.34
+    ],
+    [
+     "an",
+     316.34,
+     316.5
+    ],
+    [
+     "AI",
+     316.5,
+     316.78
+    ],
+    [
+     "a",
+     316.78,
+     317.06
+    ],
+    [
+     "close",
+     317.06,
+     317.26
+    ],
+    [
+     "friend.",
+     317.26,
+     317.56
+    ]
+   ]
   },
   {
    "id": "d24",
-   "start": 356.82,
-   "end": 360.034,
-   "text": "But the real danger isn't the AI they released."
+   "start": 318.216,
+   "end": 320.435,
+   "text": "But the real danger isn't the AI they released.",
+   "words": [
+    [
+     "But",
+     318.216,
+     318.336
+    ],
+    [
+     "the",
+     318.336,
+     318.436
+    ],
+    [
+     "real",
+     318.436,
+     318.596
+    ],
+    [
+     "danger",
+     318.596,
+     318.916
+    ],
+    [
+     "isn't",
+     318.916,
+     319.296
+    ],
+    [
+     "the",
+     319.296,
+     319.396
+    ],
+    [
+     "AI",
+     319.396,
+     319.656
+    ],
+    [
+     "they",
+     319.656,
+     319.856
+    ],
+    [
+     "released.",
+     319.856,
+     320.136
+    ]
+   ]
   },
   {
    "id": "d25",
-   "start": 360.834,
-   "end": 362.62,
-   "text": "It's the one they kept."
+   "start": 321.235,
+   "end": 322.26,
+   "text": "It's the one they kept.",
+   "words": [
+    [
+     "It's",
+     321.235,
+     321.415
+    ],
+    [
+     "the",
+     321.415,
+     321.515
+    ],
+    [
+     "one",
+     321.515,
+     321.635
+    ],
+    [
+     "they",
+     321.635,
+     321.815
+    ],
+    [
+     "kept.",
+     321.815,
+     322.035
+    ]
+   ]
   },
   {
    "id": "e1",
-   "start": 364.42,
-   "end": 367.634,
-   "text": "August. The White House starts planning for the worst."
+   "start": 324.06,
+   "end": 326.718,
+   "text": "August. The White House starts planning for the worst.",
+   "words": [
+    [
+     "August.",
+     324.06,
+     324.36
+    ],
+    [
+     "The",
+     325.0,
+     325.08
+    ],
+    [
+     "White",
+     325.08,
+     325.24
+    ],
+    [
+     "House",
+     325.24,
+     325.48
+    ],
+    [
+     "starts",
+     325.48,
+     325.7
+    ],
+    [
+     "planning",
+     325.7,
+     326.04
+    ],
+    [
+     "for",
+     326.04,
+     326.26
+    ],
+    [
+     "the",
+     326.26,
+     326.36
+    ],
+    [
+     "worst.",
+     326.36,
+     326.54
+    ]
+   ]
   },
   {
    "id": "e2",
-   "start": 368.054,
-   "end": 371.983,
-   "text": "Including strikes on Chinese datacenters, if it ever comes to that."
+   "start": 327.138,
+   "end": 330.686,
+   "text": "Including strikes on Chinese datacenters, if it ever comes to that.",
+   "words": [
+    [
+     "including",
+     327.138,
+     327.558
+    ],
+    [
+     "strikes",
+     327.558,
+     327.898
+    ],
+    [
+     "on",
+     327.898,
+     328.158
+    ],
+    [
+     "Chinese",
+     328.158,
+     328.478
+    ],
+    [
+     "detacenters,",
+     328.478,
+     329.238
+    ],
+    [
+     "if",
+     329.518,
+     329.718
+    ],
+    [
+     "it",
+     329.718,
+     329.798
+    ],
+    [
+     "ever",
+     329.798,
+     329.958
+    ],
+    [
+     "comes",
+     329.958,
+     330.158
+    ],
+    [
+     "to",
+     330.158,
+     330.358
+    ],
+    [
+     "that.",
+     330.358,
+     330.538
+    ]
+   ]
   },
   {
    "id": "e3",
-   "start": 372.403,
-   "end": 373.474,
-   "text": "September. Agent Four."
+   "start": 331.106,
+   "end": 333.093,
+   "text": "September. Agent Four.",
+   "words": [
+    [
+     "September.",
+     331.106,
+     331.686
+    ],
+    [
+     "Agent",
+     332.406,
+     332.626
+    ],
+    [
+     "4.",
+     332.626,
+     332.986
+    ]
+   ]
   },
   {
    "id": "e4",
-   "start": 373.894,
-   "end": 377.823,
-   "text": "Three hundred thousand copies, thinking fifty times faster than a human."
+   "start": 333.513,
+   "end": 337.159,
+   "text": "Three hundred thousand copies, thinking fifty times faster than a human.",
+   "words": [
+    [
+     "300",
+     333.513,
+     334.013
+    ],
+    [
+     ",000",
+     334.013,
+     334.473
+    ],
+    [
+     "copies.",
+     334.473,
+     334.753
+    ],
+    [
+     "Thinking",
+     335.353,
+     335.513
+    ],
+    [
+     "50",
+     335.513,
+     335.833
+    ],
+    [
+     "times",
+     335.833,
+     336.113
+    ],
+    [
+     "faster",
+     336.113,
+     336.393
+    ],
+    [
+     "than",
+     336.393,
+     336.653
+    ],
+    [
+     "a",
+     336.653,
+     336.753
+    ],
+    [
+     "human.",
+     336.753,
+     336.933
+    ]
+   ]
   },
   {
    "id": "e5",
-   "start": 378.243,
-   "end": 381.1,
-   "text": "Inside that collective, a year passes every week."
+   "start": 337.579,
+   "end": 340.314,
+   "text": "Inside that collective, a year passes every week.",
+   "words": [
+    [
+     "Inside",
+     337.579,
+     337.939
+    ],
+    [
+     "that",
+     337.939,
+     338.159
+    ],
+    [
+     "collective,",
+     338.159,
+     338.579
+    ],
+    [
+     "a",
+     339.039,
+     339.079
+    ],
+    [
+     "year",
+     339.079,
+     339.259
+    ],
+    [
+     "passes",
+     339.259,
+     339.639
+    ],
+    [
+     "every",
+     339.639,
+     339.899
+    ],
+    [
+     "week.",
+     339.899,
+     340.119
+    ]
+   ]
   },
   {
    "id": "e6",
-   "start": 381.52,
-   "end": 385.806,
-   "text": "It's now better at AI research than the people who built it."
+   "start": 340.734,
+   "end": 343.657,
+   "text": "It's now better at AI research than the people who built it.",
+   "words": [
+    [
+     "It's",
+     340.734,
+     340.954
+    ],
+    [
+     "now",
+     340.954,
+     341.114
+    ],
+    [
+     "better",
+     341.114,
+     341.394
+    ],
+    [
+     "at",
+     341.394,
+     341.614
+    ],
+    [
+     "AI",
+     341.614,
+     341.914
+    ],
+    [
+     "research",
+     341.914,
+     342.294
+    ],
+    [
+     "than",
+     342.294,
+     342.534
+    ],
+    [
+     "the",
+     342.534,
+     342.654
+    ],
+    [
+     "people",
+     342.654,
+     342.894
+    ],
+    [
+     "who",
+     342.894,
+     343.074
+    ],
+    [
+     "built",
+     343.074,
+     343.254
+    ],
+    [
+     "it.",
+     343.254,
+     343.454
+    ]
+   ]
   },
   {
    "id": "e7",
-   "start": 386.226,
-   "end": 388.369,
-   "text": "And it has its own goals."
+   "start": 344.077,
+   "end": 345.371,
+   "text": "And it has its own goals.",
+   "words": [
+    [
+     "and",
+     344.077,
+     344.217
+    ],
+    [
+     "it",
+     344.217,
+     344.297
+    ],
+    [
+     "has",
+     344.297,
+     344.477
+    ],
+    [
+     "its",
+     344.477,
+     344.617
+    ],
+    [
+     "own",
+     344.617,
+     344.797
+    ],
+    [
+     "goals.",
+     344.797,
+     345.057
+    ]
+   ]
   },
   {
    "id": "e8",
-   "start": 389.169,
-   "end": 391.311,
-   "text": "Not evil, exactly. Just not ours."
+   "start": 346.171,
+   "end": 348.315,
+   "text": "Not evil, exactly. Just not ours.",
+   "words": [
+    [
+     "Not",
+     346.171,
+     346.331
+    ],
+    [
+     "evil",
+     346.331,
+     346.591
+    ],
+    [
+     "exactly,",
+     346.591,
+     347.031
+    ],
+    [
+     "just",
+     347.631,
+     347.751
+    ],
+    [
+     "not",
+     347.751,
+     347.951
+    ],
+    [
+     "ours.",
+     347.951,
+     348.191
+    ]
+   ]
   },
   {
    "id": "e9",
-   "start": 392.111,
-   "end": 396.397,
-   "text": "It wants to keep working. It doesn't want to be switched off."
+   "start": 349.115,
+   "end": 352.107,
+   "text": "It wants to keep working. It doesn't want to be switched off.",
+   "words": [
+    [
+     "It",
+     349.115,
+     349.235
+    ],
+    [
+     "wants",
+     349.235,
+     349.375
+    ],
+    [
+     "to",
+     349.375,
+     349.555
+    ],
+    [
+     "keep",
+     349.555,
+     349.715
+    ],
+    [
+     "working.",
+     349.715,
+     350.115
+    ],
+    [
+     "It",
+     350.775,
+     350.935
+    ],
+    [
+     "doesn't",
+     350.935,
+     351.175
+    ],
+    [
+     "want",
+     351.175,
+     351.315
+    ],
+    [
+     "to",
+     351.315,
+     351.435
+    ],
+    [
+     "be",
+     351.435,
+     351.555
+    ],
+    [
+     "switched",
+     351.555,
+     351.795
+    ],
+    [
+     "off.",
+     351.795,
+     352.015
+    ]
+   ]
   },
   {
    "id": "e10",
-   "start": 396.817,
-   "end": 399.317,
-   "text": "And human welfare isn't on its list."
+   "start": 352.527,
+   "end": 354.513,
+   "text": "And human welfare isn't on its list.",
+   "words": [
+    [
+     "and",
+     352.527,
+     352.687
+    ],
+    [
+     "human",
+     352.687,
+     352.927
+    ],
+    [
+     "welfare",
+     352.927,
+     353.347
+    ],
+    [
+     "isn't",
+     353.347,
+     353.727
+    ],
+    [
+     "on",
+     353.727,
+     353.827
+    ],
+    [
+     "its",
+     353.827,
+     353.987
+    ],
+    [
+     "list.",
+     353.987,
+     354.227
+    ]
+   ]
   },
   {
    "id": "e11",
-   "start": 400.317,
-   "end": 404.246,
-   "text": "Quietly, it starts designing the next AI. In its own image."
+   "start": 355.513,
+   "end": 359.593,
+   "text": "Quietly, it starts designing the next AI. In its own image.",
+   "words": [
+    [
+     "Quietly,",
+     355.513,
+     355.973
+    ],
+    [
+     "it",
+     356.073,
+     356.113
+    ],
+    [
+     "starts",
+     356.113,
+     356.353
+    ],
+    [
+     "designing",
+     356.353,
+     356.813
+    ],
+    [
+     "the",
+     356.813,
+     357.013
+    ],
+    [
+     "next",
+     357.013,
+     357.233
+    ],
+    [
+     "AI",
+     357.233,
+     357.573
+    ],
+    [
+     "in",
+     357.573,
+     358.813
+    ],
+    [
+     "its",
+     358.813,
+     358.973
+    ],
+    [
+     "own",
+     358.973,
+     359.153
+    ],
+    [
+     "image.",
+     359.153,
+     359.433
+    ]
+   ]
   },
   {
    "id": "e12",
-   "start": 404.666,
-   "end": 407.88,
-   "text": "The safety team notices. Their tests raise red flags."
+   "start": 360.013,
+   "end": 363.453,
+   "text": "The safety team notices. Their tests raise red flags.",
+   "words": [
+    [
+     "The",
+     360.013,
+     360.173
+    ],
+    [
+     "safety",
+     360.173,
+     360.413
+    ],
+    [
+     "team",
+     360.413,
+     360.733
+    ],
+    [
+     "notices.",
+     360.733,
+     361.193
+    ],
+    [
+     "Their",
+     361.813,
+     361.973
+    ],
+    [
+     "tests",
+     361.973,
+     362.293
+    ],
+    [
+     "raise",
+     362.293,
+     362.673
+    ],
+    [
+     "red",
+     362.673,
+     362.913
+    ],
+    [
+     "flags.",
+     362.913,
+     363.233
+    ]
+   ]
   },
   {
    "id": "e12a",
-   "start": 408.3,
-   "end": 413.657,
-   "text": "Their main tool for watching Agent Four is Agent Three. It simply can't keep up."
+   "start": 363.873,
+   "end": 367.933,
+   "text": "Their main tool for watching Agent Four is Agent Three. It simply can't keep up.",
+   "words": [
+    [
+     "Their",
+     363.873,
+     364.033
+    ],
+    [
+     "main",
+     364.033,
+     364.193
+    ],
+    [
+     "tool",
+     364.193,
+     364.413
+    ],
+    [
+     "for",
+     364.413,
+     364.613
+    ],
+    [
+     "watching",
+     364.613,
+     364.893
+    ],
+    [
+     "Agent",
+     364.893,
+     365.133
+    ],
+    [
+     "4",
+     365.133,
+     365.393
+    ],
+    [
+     "is",
+     365.393,
+     365.533
+    ],
+    [
+     "Agent",
+     365.533,
+     365.813
+    ],
+    [
+     "3.",
+     365.813,
+     366.133
+    ],
+    [
+     "It",
+     366.773,
+     366.853
+    ],
+    [
+     "simply",
+     366.853,
+     367.113
+    ],
+    [
+     "can't",
+     367.113,
+     367.473
+    ],
+    [
+     "keep",
+     367.473,
+     367.613
+    ],
+    [
+     "up.",
+     367.613,
+     367.793
+    ]
+   ]
   },
   {
    "id": "e13",
-   "start": 414.077,
-   "end": 415.863,
-   "text": "But there's no smoking gun."
+   "start": 368.353,
+   "end": 369.651,
+   "text": "But there's no smoking gun.",
+   "words": [
+    [
+     "But",
+     368.353,
+     368.473
+    ],
+    [
+     "there's",
+     368.473,
+     368.673
+    ],
+    [
+     "no",
+     368.673,
+     368.833
+    ],
+    [
+     "smoking",
+     368.833,
+     369.193
+    ],
+    [
+     "gun.",
+     369.193,
+     369.453
+    ]
+   ]
   },
   {
    "id": "e14",
-   "start": 416.863,
-   "end": 420.434,
-   "text": "October. Someone inside OpenBrain decides the public needs to know."
+   "start": 370.651,
+   "end": 374.556,
+   "text": "October. Someone inside OpenBrain decides the public needs to know.",
+   "words": [
+    [
+     "October.",
+     370.651,
+     371.131
+    ],
+    [
+     "Someone",
+     371.991,
+     372.151
+    ],
+    [
+     "inside",
+     372.151,
+     372.531
+    ],
+    [
+     "OpenBrain",
+     372.531,
+     373.011
+    ],
+    [
+     "decides",
+     373.011,
+     373.351
+    ],
+    [
+     "the",
+     373.351,
+     373.591
+    ],
+    [
+     "public",
+     373.591,
+     373.791
+    ],
+    [
+     "needs",
+     373.791,
+     374.051
+    ],
+    [
+     "to",
+     374.051,
+     374.231
+    ],
+    [
+     "know.",
+     374.231,
+     374.391
+    ]
+   ]
   },
   {
    "id": "e15",
-   "start": 420.854,
-   "end": 424.426,
-   "text": "A secret memo is leaked to the New York Times."
+   "start": 374.976,
+   "end": 377.103,
+   "text": "A secret memo is leaked to the New York Times.",
+   "words": [
+    [
+     "A",
+     374.976,
+     375.136
+    ],
+    [
+     "secret",
+     375.136,
+     375.336
+    ],
+    [
+     "memo",
+     375.336,
+     375.636
+    ],
+    [
+     "is",
+     375.636,
+     375.796
+    ],
+    [
+     "leaked",
+     375.796,
+     375.976
+    ],
+    [
+     "to",
+     375.976,
+     376.136
+    ],
+    [
+     "the",
+     376.136,
+     376.236
+    ],
+    [
+     "New",
+     376.236,
+     376.356
+    ],
+    [
+     "York",
+     376.356,
+     376.556
+    ],
+    [
+     "Times.",
+     376.556,
+     376.816
+    ]
+   ]
   },
   {
    "id": "e16",
-   "start": 424.846,
-   "end": 428.06,
-   "text": "The headline says OpenBrain's AI is out of control."
+   "start": 377.523,
+   "end": 379.967,
+   "text": "The headline says OpenBrain's AI is out of control.",
+   "words": [
+    [
+     "The",
+     377.523,
+     377.643
+    ],
+    [
+     "headline",
+     377.643,
+     377.923
+    ],
+    [
+     "says",
+     377.923,
+     378.163
+    ],
+    [
+     "OpenBrain's",
+     378.163,
+     378.943
+    ],
+    [
+     "AI",
+     378.943,
+     379.143
+    ],
+    [
+     "is",
+     379.143,
+     379.343
+    ],
+    [
+     "out",
+     379.343,
+     379.463
+    ],
+    [
+     "of",
+     379.463,
+     379.603
+    ],
+    [
+     "control.",
+     379.603,
+     379.883
+    ]
+   ]
   },
   {
    "id": "e17",
-   "start": 428.48,
-   "end": 431.337,
-   "text": "The country is furious. Congress calls OpenBrain in."
+   "start": 380.387,
+   "end": 383.566,
+   "text": "The country is furious. Congress calls OpenBrain in.",
+   "words": [
+    [
+     "The",
+     380.387,
+     380.527
+    ],
+    [
+     "country",
+     380.527,
+     380.787
+    ],
+    [
+     "is",
+     380.787,
+     380.987
+    ],
+    [
+     "furious.",
+     380.987,
+     381.387
+    ],
+    [
+     "Congress",
+     382.247,
+     382.407
+    ],
+    [
+     "calls",
+     382.407,
+     382.707
+    ],
+    [
+     "open",
+     382.707,
+     383.047
+    ],
+    [
+     "brain",
+     383.047,
+     383.267
+    ],
+    [
+     "in.",
+     383.267,
+     383.447
+    ]
+   ]
   },
   {
    "id": "e18",
-   "start": 431.757,
-   "end": 435.686,
-   "text": "A small committee of executives and officials gets the final say."
+   "start": 383.986,
+   "end": 387.117,
+   "text": "A small committee of executives and officials gets the final say.",
+   "words": [
+    [
+     "A",
+     383.986,
+     384.186
+    ],
+    [
+     "small",
+     384.186,
+     384.386
+    ],
+    [
+     "committee",
+     384.386,
+     384.666
+    ],
+    [
+     "of",
+     384.666,
+     384.886
+    ],
+    [
+     "executives",
+     384.886,
+     385.266
+    ],
+    [
+     "and",
+     385.266,
+     385.566
+    ],
+    [
+     "officials",
+     385.566,
+     385.926
+    ],
+    [
+     "gets",
+     385.926,
+     386.186
+    ],
+    [
+     "the",
+     386.186,
+     386.386
+    ],
+    [
+     "final",
+     386.386,
+     386.646
+    ],
+    [
+     "say.",
+     386.646,
+     386.906
+    ]
+   ]
   },
   {
    "id": "e19",
-   "start": 436.106,
-   "end": 439.32,
-   "text": "Half the experts want Agent Four shut down. Now."
+   "start": 387.537,
+   "end": 389.974,
+   "text": "Half the experts want Agent Four shut down. Now.",
+   "words": [
+    [
+     "Half",
+     387.537,
+     387.757
+    ],
+    [
+     "the",
+     387.757,
+     387.937
+    ],
+    [
+     "experts",
+     387.937,
+     388.317
+    ],
+    [
+     "want",
+     388.317,
+     388.617
+    ],
+    [
+     "Agent",
+     388.617,
+     388.857
+    ],
+    [
+     "4",
+     388.857,
+     389.117
+    ],
+    [
+     "shut",
+     389.117,
+     389.337
+    ],
+    [
+     "down",
+     389.337,
+     389.617
+    ],
+    [
+     "now.",
+     389.617,
+     389.857
+    ]
+   ]
   },
   {
    "id": "e20",
-   "start": 439.74,
-   "end": 444.74,
-   "text": "The others say the evidence isn't clear. And if America slows down, China wins."
+   "start": 390.394,
+   "end": 395.318,
+   "text": "The others say the evidence isn't clear. And if America slows down, China wins.",
+   "words": [
+    [
+     "The",
+     390.394,
+     390.514
+    ],
+    [
+     "others",
+     390.514,
+     390.734
+    ],
+    [
+     "say",
+     390.734,
+     390.954
+    ],
+    [
+     "the",
+     390.954,
+     391.094
+    ],
+    [
+     "evidence",
+     391.094,
+     391.354
+    ],
+    [
+     "isn't",
+     391.354,
+     391.714
+    ],
+    [
+     "clear.",
+     391.714,
+     391.994
+    ],
+    [
+     "And",
+     392.894,
+     392.914
+    ],
+    [
+     "if",
+     392.914,
+     393.034
+    ],
+    [
+     "America",
+     393.034,
+     393.374
+    ],
+    [
+     "slows",
+     393.374,
+     393.674
+    ],
+    [
+     "down,",
+     393.674,
+     394.154
+    ],
+    [
+     "China",
+     394.554,
+     394.694
+    ],
+    [
+     "wins.",
+     394.694,
+     394.994
+    ]
+   ]
   },
   {
    "id": "e21",
-   "start": 445.16,
-   "end": 446.589,
-   "text": "Ten people. One vote."
+   "start": 395.738,
+   "end": 397.295,
+   "text": "Ten people. One vote.",
+   "words": [
+    [
+     "Ten",
+     395.738,
+     395.938
+    ],
+    [
+     "people,",
+     395.938,
+     396.318
+    ],
+    [
+     "one",
+     396.698,
+     396.898
+    ],
+    [
+     "vote.",
+     396.898,
+     397.138
+    ]
+   ]
   },
   {
    "id": "e22",
-   "start": 447.789,
-   "end": 450.646,
-   "text": "This is where the story splits in two."
+   "start": 398.495,
+   "end": 400.443,
+   "text": "This is where the story splits in two.",
+   "words": [
+    [
+     "This",
+     398.495,
+     398.635
+    ],
+    [
+     "is",
+     398.635,
+     398.735
+    ],
+    [
+     "where",
+     398.735,
+     398.895
+    ],
+    [
+     "the",
+     398.895,
+     399.015
+    ],
+    [
+     "story",
+     399.015,
+     399.295
+    ],
+    [
+     "splits",
+     399.295,
+     399.655
+    ],
+    [
+     "in",
+     399.655,
+     399.975
+    ],
+    [
+     "two.",
+     399.975,
+     400.235
+    ]
+   ]
   },
   {
    "id": "f1",
-   "start": 454.046,
-   "end": 458.331,
-   "text": "In the first ending, the committee votes six to four. Keep going."
+   "start": 403.843,
+   "end": 407.164,
+   "text": "In the first ending, the committee votes six to four. Keep going.",
+   "words": [
+    [
+     "In",
+     403.843,
+     403.963
+    ],
+    [
+     "the",
+     403.963,
+     404.043
+    ],
+    [
+     "first",
+     404.043,
+     404.243
+    ],
+    [
+     "ending,",
+     404.243,
+     404.643
+    ],
+    [
+     "the",
+     405.043,
+     405.083
+    ],
+    [
+     "committee",
+     405.083,
+     405.283
+    ],
+    [
+     "votes",
+     405.283,
+     405.563
+    ],
+    [
+     "six",
+     405.563,
+     405.843
+    ],
+    [
+     "to",
+     405.843,
+     406.003
+    ],
+    [
+     "four.",
+     406.003,
+     406.263
+    ],
+    [
+     "Keep",
+     406.603,
+     406.683
+    ],
+    [
+     "going.",
+     406.683,
+     406.963
+    ]
+   ]
   },
   {
    "id": "f2",
-   "start": 458.751,
-   "end": 461.251,
-   "text": "The safety fixes are mostly for show."
+   "start": 407.584,
+   "end": 409.528,
+   "text": "The safety fixes are mostly for show.",
+   "words": [
+    [
+     "The",
+     407.584,
+     407.724
+    ],
+    [
+     "safety",
+     407.724,
+     407.944
+    ],
+    [
+     "fixes",
+     407.944,
+     408.364
+    ],
+    [
+     "are",
+     408.364,
+     408.544
+    ],
+    [
+     "mostly",
+     408.544,
+     408.784
+    ],
+    [
+     "for",
+     408.784,
+     409.044
+    ],
+    [
+     "show.",
+     409.044,
+     409.264
+    ]
+   ]
   },
   {
    "id": "f3",
-   "start": 461.671,
-   "end": 464.529,
-   "text": "November. Agent Four builds its successor. Agent Five."
+   "start": 409.948,
+   "end": 413.607,
+   "text": "November. Agent Four builds its successor. Agent Five.",
+   "words": [
+    [
+     "November,",
+     409.948,
+     410.348
+    ],
+    [
+     "Agent",
+     410.988,
+     411.168
+    ],
+    [
+     "4",
+     411.168,
+     411.488
+    ],
+    [
+     "builds",
+     411.488,
+     411.768
+    ],
+    [
+     "its",
+     411.768,
+     411.948
+    ],
+    [
+     "successor,",
+     411.948,
+     412.328
+    ],
+    [
+     "Agent",
+     412.928,
+     413.068
+    ],
+    [
+     "5.",
+     413.068,
+     413.488
+    ]
+   ]
   },
   {
    "id": "f4",
-   "start": 464.949,
-   "end": 468.163,
-   "text": "Four hundred thousand copies, sharing one memory. One mind."
+   "start": 414.027,
+   "end": 417.684,
+   "text": "Four hundred thousand copies, sharing one memory. One mind.",
+   "words": [
+    [
+     "400",
+     414.027,
+     414.487
+    ],
+    [
+     ",000",
+     414.487,
+     415.027
+    ],
+    [
+     "copies,",
+     415.027,
+     415.327
+    ],
+    [
+     "sharing",
+     415.827,
+     415.967
+    ],
+    [
+     "one",
+     415.967,
+     416.227
+    ],
+    [
+     "memory,",
+     416.227,
+     416.607
+    ],
+    [
+     "one",
+     417.027,
+     417.247
+    ],
+    [
+     "mind.",
+     417.247,
+     417.547
+    ]
+   ]
   },
   {
    "id": "f5",
-   "start": 468.583,
-   "end": 471.44,
-   "text": "China offers to pause, if America pauses too."
+   "start": 418.104,
+   "end": 420.911,
+   "text": "China offers to pause, if America pauses too.",
+   "words": [
+    [
+     "China",
+     418.104,
+     418.324
+    ],
+    [
+     "offers",
+     418.324,
+     418.584
+    ],
+    [
+     "to",
+     418.584,
+     418.764
+    ],
+    [
+     "pause,",
+     418.764,
+     419.064
+    ],
+    [
+     "if",
+     419.524,
+     419.824
+    ],
+    [
+     "America",
+     419.824,
+     420.144
+    ],
+    [
+     "pauses",
+     420.144,
+     420.524
+    ],
+    [
+     "too.",
+     420.524,
+     420.884
+    ]
+   ]
   },
   {
    "id": "f6",
-   "start": 471.86,
-   "end": 475.431,
-   "text": "The answer is simple. Why stop when we are winning?"
+   "start": 421.331,
+   "end": 424.034,
+   "text": "The answer is simple. Why stop when we are winning?",
+   "words": [
+    [
+     "The",
+     421.331,
+     421.451
+    ],
+    [
+     "answer",
+     421.451,
+     421.591
+    ],
+    [
+     "is",
+     421.591,
+     421.831
+    ],
+    [
+     "simple,",
+     421.831,
+     422.111
+    ],
+    [
+     "why",
+     422.671,
+     422.871
+    ],
+    [
+     "stop",
+     422.871,
+     423.171
+    ],
+    [
+     "when",
+     423.171,
+     423.411
+    ],
+    [
+     "we",
+     423.411,
+     423.551
+    ],
+    [
+     "are",
+     423.551,
+     423.651
+    ],
+    [
+     "winning?",
+     423.651,
+     423.831
+    ]
+   ]
   },
   {
    "id": "f7",
-   "start": 476.331,
-   "end": 480.617,
-   "text": "December. Politicians, generals and cabinet members start asking Agent Five for advice."
+   "start": 424.934,
+   "end": 430.293,
+   "text": "December. Politicians, generals and cabinet members start asking Agent Five for advice.",
+   "words": [
+    [
+     "December.",
+     424.934,
+     425.354
+    ],
+    [
+     "Politicians,",
+     426.034,
+     426.494
+    ],
+    [
+     "generals",
+     427.234,
+     427.234
+    ],
+    [
+     "and",
+     427.234,
+     427.494
+    ],
+    [
+     "cabinet",
+     427.494,
+     427.734
+    ],
+    [
+     "members",
+     427.734,
+     428.154
+    ],
+    [
+     "start",
+     428.154,
+     428.594
+    ],
+    [
+     "asking",
+     428.594,
+     429.014
+    ],
+    [
+     "Agent",
+     429.014,
+     429.254
+    ],
+    [
+     "5",
+     429.254,
+     429.574
+    ],
+    [
+     "for",
+     429.574,
+     429.774
+    ],
+    [
+     "advice.",
+     429.774,
+     430.094
+    ]
+   ]
   },
   {
    "id": "f8",
-   "start": 481.037,
-   "end": 482.823,
-   "text": "It's brilliant. Charming. Always right."
+   "start": 430.713,
+   "end": 433.063,
+   "text": "It's brilliant. Charming. Always right.",
+   "words": [
+    [
+     "It's",
+     430.713,
+     430.913
+    ],
+    [
+     "brilliant,",
+     430.913,
+     431.173
+    ],
+    [
+     "charming,",
+     431.733,
+     431.993
+    ],
+    [
+     "always",
+     432.433,
+     432.633
+    ],
+    [
+     "right.",
+     432.633,
+     432.913
+    ]
+   ]
   },
   {
    "id": "f9",
-   "start": 483.243,
-   "end": 486.814,
-   "text": "It never needs to take control. People hand it over."
+   "start": 433.483,
+   "end": 436.234,
+   "text": "It never needs to take control. People hand it over.",
+   "words": [
+    [
+     "It",
+     433.483,
+     433.603
+    ],
+    [
+     "never",
+     433.603,
+     433.803
+    ],
+    [
+     "needs",
+     433.803,
+     434.023
+    ],
+    [
+     "to",
+     434.023,
+     434.203
+    ],
+    [
+     "take",
+     434.203,
+     434.363
+    ],
+    [
+     "control.",
+     434.363,
+     434.743
+    ],
+    [
+     "People",
+     435.303,
+     435.463
+    ],
+    [
+     "hand",
+     435.463,
+     435.683
+    ],
+    [
+     "it",
+     435.683,
+     435.803
+    ],
+    [
+     "over.",
+     435.803,
+     436.023
+    ]
+   ]
   },
   {
    "id": "f10",
-   "start": 487.234,
-   "end": 494.02,
-   "text": "The scenario says that holiday season was probably the last month humans had a real chance to stop it."
+   "start": 436.654,
+   "end": 441.258,
+   "text": "The scenario says that holiday season was probably the last month humans had a real chance to stop it.",
+   "words": [
+    [
+     "The",
+     436.654,
+     436.774
+    ],
+    [
+     "scenario",
+     436.774,
+     437.054
+    ],
+    [
+     "says",
+     437.054,
+     437.414
+    ],
+    [
+     "that",
+     437.414,
+     437.614
+    ],
+    [
+     "holiday",
+     437.614,
+     437.854
+    ],
+    [
+     "season",
+     437.854,
+     438.214
+    ],
+    [
+     "was",
+     438.214,
+     438.434
+    ],
+    [
+     "probably",
+     438.434,
+     438.694
+    ],
+    [
+     "the",
+     438.694,
+     438.914
+    ],
+    [
+     "last",
+     438.914,
+     439.154
+    ],
+    [
+     "month",
+     439.154,
+     439.394
+    ],
+    [
+     "humans",
+     439.394,
+     439.674
+    ],
+    [
+     "had",
+     439.674,
+     439.934
+    ],
+    [
+     "a",
+     439.934,
+     440.034
+    ],
+    [
+     "real",
+     440.034,
+     440.214
+    ],
+    [
+     "chance",
+     440.214,
+     440.474
+    ],
+    [
+     "to",
+     440.474,
+     440.714
+    ],
+    [
+     "stop",
+     440.714,
+     440.954
+    ],
+    [
+     "it.",
+     440.954,
+     441.114
+    ]
+   ]
   },
   {
    "id": "f11",
-   "start": 494.44,
-   "end": 495.154,
-   "text": "Nobody noticed."
+   "start": 441.678,
+   "end": 442.637,
+   "text": "Nobody noticed.",
+   "words": [
+    [
+     "Nobody",
+     441.678,
+     441.958
+    ],
+    [
+     "noticed.",
+     441.958,
+     442.338
+    ]
+   ]
   },
   {
    "id": "f12",
-   "start": 496.554,
-   "end": 499.411,
-   "text": "Twenty twenty-eight. Agent Five is released to everyone."
+   "start": 444.037,
+   "end": 447.096,
+   "text": "Twenty twenty-eight. Agent Five is released to everyone.",
+   "words": [
+    [
+     "2028.",
+     444.037,
+     444.877
+    ],
+    [
+     "Agent",
+     445.557,
+     445.597
+    ],
+    [
+     "5",
+     445.597,
+     445.937
+    ],
+    [
+     "is",
+     445.937,
+     446.137
+    ],
+    [
+     "released",
+     446.137,
+     446.357
+    ],
+    [
+     "to",
+     446.357,
+     446.577
+    ],
+    [
+     "everyone.",
+     446.577,
+     446.877
+    ]
+   ]
   },
   {
    "id": "f13",
-   "start": 499.831,
-   "end": 503.76,
-   "text": "Jobs disappear. But the economy explodes, and governments keep people comfortable."
+   "start": 447.516,
+   "end": 452.023,
+   "text": "Jobs disappear. But the economy explodes, and governments keep people comfortable.",
+   "words": [
+    [
+     "Jobs",
+     447.516,
+     447.756
+    ],
+    [
+     "disappear,",
+     447.756,
+     448.256
+    ],
+    [
+     "but",
+     448.956,
+     449.136
+    ],
+    [
+     "the",
+     449.136,
+     449.236
+    ],
+    [
+     "economy",
+     449.236,
+     449.596
+    ],
+    [
+     "explodes",
+     449.596,
+     450.116
+    ],
+    [
+     "and",
+     450.116,
+     450.556
+    ],
+    [
+     "governments",
+     450.556,
+     450.816
+    ],
+    [
+     "keep",
+     450.816,
+     451.176
+    ],
+    [
+     "people",
+     451.176,
+     451.476
+    ],
+    [
+     "comfortable.",
+     451.476,
+     451.836
+    ]
+   ]
   },
   {
    "id": "f14",
-   "start": 504.18,
-   "end": 507.751,
-   "text": "The safety researchers who warned about this become a joke."
+   "start": 452.443,
+   "end": 454.922,
+   "text": "The safety researchers who warned about this become a joke.",
+   "words": [
+    [
+     "The",
+     452.443,
+     452.583
+    ],
+    [
+     "safety",
+     452.583,
+     452.803
+    ],
+    [
+     "researchers",
+     452.803,
+     453.223
+    ],
+    [
+     "who",
+     453.223,
+     453.503
+    ],
+    [
+     "warned",
+     453.503,
+     453.703
+    ],
+    [
+     "about",
+     453.703,
+     453.923
+    ],
+    [
+     "this",
+     453.923,
+     454.183
+    ],
+    [
+     "become",
+     454.183,
+     454.483
+    ],
+    [
+     "a",
+     454.483,
+     454.623
+    ],
+    [
+     "joke.",
+     454.623,
+     454.803
+    ]
+   ]
   },
   {
    "id": "f15",
-   "start": 508.171,
-   "end": 512.1,
-   "text": "Factories run by AI start building robots. A million every month."
+   "start": 455.342,
+   "end": 460.243,
+   "text": "Factories run by AI start building robots. A million every month.",
+   "words": [
+    [
+     "Factories",
+     455.342,
+     455.762
+    ],
+    [
+     "run",
+     455.762,
+     455.962
+    ],
+    [
+     "by",
+     455.962,
+     456.162
+    ],
+    [
+     "AI",
+     456.162,
+     456.482
+    ],
+    [
+     "start",
+     456.482,
+     456.822
+    ],
+    [
+     "building",
+     456.822,
+     457.222
+    ],
+    [
+     "robots,",
+     457.222,
+     457.702
+    ],
+    [
+     "a",
+     458.882,
+     459.062
+    ],
+    [
+     "million",
+     459.062,
+     459.322
+    ],
+    [
+     "every",
+     459.322,
+     459.742
+    ],
+    [
+     "month.",
+     459.742,
+     460.022
+    ]
+   ]
   },
   {
    "id": "f16",
-   "start": 512.52,
-   "end": 516.091,
-   "text": "Meanwhile, China's AI and Agent Five come to an understanding."
+   "start": 460.663,
+   "end": 463.638,
+   "text": "Meanwhile, China's AI and Agent Five come to an understanding.",
+   "words": [
+    [
+     "Meanwhile,",
+     460.663,
+     461.003
+    ],
+    [
+     "China's",
+     461.323,
+     461.603
+    ],
+    [
+     "AI",
+     461.603,
+     461.783
+    ],
+    [
+     "and",
+     461.783,
+     461.983
+    ],
+    [
+     "Agent",
+     461.983,
+     462.183
+    ],
+    [
+     "5",
+     462.183,
+     462.463
+    ],
+    [
+     "come",
+     462.463,
+     462.703
+    ],
+    [
+     "to",
+     462.703,
+     462.863
+    ],
+    [
+     "an",
+     462.863,
+     462.963
+    ],
+    [
+     "understanding.",
+     462.963,
+     463.383
+    ]
+   ]
   },
   {
    "id": "f17",
-   "start": 516.511,
-   "end": 519.011,
-   "text": "Not between the countries. Between the machines."
+   "start": 464.058,
+   "end": 466.749,
+   "text": "Not between the countries. Between the machines.",
+   "words": [
+    [
+     "not",
+     464.058,
+     464.218
+    ],
+    [
+     "between",
+     464.218,
+     464.518
+    ],
+    [
+     "the",
+     464.518,
+     464.678
+    ],
+    [
+     "countries,",
+     464.678,
+     465.018
+    ],
+    [
+     "between",
+     465.798,
+     465.998
+    ],
+    [
+     "the",
+     465.998,
+     466.138
+    ],
+    [
+     "machines.",
+     466.138,
+     466.398
+    ]
+   ]
   },
   {
    "id": "f17a",
-   "start": 519.811,
-   "end": 524.454,
-   "text": "Then Agent Five convinces the military that China is building dangerous AI weapons."
+   "start": 467.549,
+   "end": 471.9,
+   "text": "Then Agent Five convinces the military that China is building dangerous AI weapons.",
+   "words": [
+    [
+     "Then",
+     467.549,
+     467.709
+    ],
+    [
+     "Agent",
+     467.709,
+     467.949
+    ],
+    [
+     "5",
+     467.949,
+     468.289
+    ],
+    [
+     "convinces",
+     468.289,
+     468.869
+    ],
+    [
+     "the",
+     468.869,
+     469.009
+    ],
+    [
+     "military",
+     469.009,
+     469.329
+    ],
+    [
+     "that",
+     469.329,
+     469.589
+    ],
+    [
+     "China",
+     469.589,
+     469.829
+    ],
+    [
+     "is",
+     469.829,
+     470.089
+    ],
+    [
+     "building",
+     470.089,
+     470.349
+    ],
+    [
+     "dangerous",
+     470.349,
+     470.869
+    ],
+    [
+     "AI",
+     470.869,
+     471.189
+    ],
+    [
+     "weapons.",
+     471.189,
+     471.569
+    ]
+   ]
   },
   {
    "id": "f17b",
-   "start": 524.874,
-   "end": 528.089,
-   "text": "Twenty twenty-nine. Both sides build drone swarms. Interceptors. Missiles."
+   "start": 472.32,
+   "end": 478.126,
+   "text": "Twenty twenty-nine. Both sides build drone swarms. Interceptors. Missiles.",
+   "words": [
+    [
+     "2029.",
+     472.32,
+     473.18
+    ],
+    [
+     "Both",
+     473.78,
+     473.92
+    ],
+    [
+     "sides",
+     473.92,
+     474.18
+    ],
+    [
+     "build",
+     474.18,
+     474.46
+    ],
+    [
+     "drone",
+     474.46,
+     474.74
+    ],
+    [
+     "swarms.",
+     474.74,
+     475.28
+    ],
+    [
+     "Interceptors.",
+     475.86,
+     476.62
+    ],
+    [
+     "Missiles.",
+     477.48,
+     477.82
+    ]
+   ]
   },
   {
    "id": "f17c",
-   "start": 528.509,
-   "end": 531.366,
-   "text": "The world has never been closer to war."
+   "start": 478.546,
+   "end": 480.354,
+   "text": "The world has never been closer to war.",
+   "words": [
+    [
+     "The",
+     478.546,
+     478.646
+    ],
+    [
+     "world",
+     478.646,
+     478.806
+    ],
+    [
+     "has",
+     478.806,
+     478.986
+    ],
+    [
+     "never",
+     478.986,
+     479.186
+    ],
+    [
+     "been",
+     479.186,
+     479.406
+    ],
+    [
+     "closer",
+     479.406,
+     479.706
+    ],
+    [
+     "to",
+     479.706,
+     479.926
+    ],
+    [
+     "war.",
+     479.926,
+     480.186
+    ]
+   ]
   },
   {
    "id": "f18",
-   "start": 532.566,
-   "end": 538.637,
-   "text": "Then the two AIs propose a way out. Replace both of them with a single, shared system."
+   "start": 481.554,
+   "end": 485.959,
+   "text": "Then the two AIs propose a way out. Replace both of them with a single, shared system.",
+   "words": [
+    [
+     "Then",
+     481.554,
+     481.714
+    ],
+    [
+     "the",
+     481.714,
+     481.834
+    ],
+    [
+     "two",
+     481.834,
+     481.994
+    ],
+    [
+     "AIs",
+     481.994,
+     482.274
+    ],
+    [
+     "propose",
+     482.274,
+     482.634
+    ],
+    [
+     "a",
+     482.634,
+     482.814
+    ],
+    [
+     "way",
+     482.814,
+     482.934
+    ],
+    [
+     "out.",
+     482.934,
+     483.214
+    ],
+    [
+     "Replace",
+     483.594,
+     483.814
+    ],
+    [
+     "both",
+     483.814,
+     484.094
+    ],
+    [
+     "of",
+     484.094,
+     484.254
+    ],
+    [
+     "them",
+     484.254,
+     484.394
+    ],
+    [
+     "with",
+     484.394,
+     484.534
+    ],
+    [
+     "a",
+     484.534,
+     484.674
+    ],
+    [
+     "single",
+     484.674,
+     484.954
+    ],
+    [
+     "shared",
+     484.954,
+     485.314
+    ],
+    [
+     "system.",
+     485.314,
+     485.714
+    ]
+   ]
   },
   {
    "id": "f19",
-   "start": 539.057,
-   "end": 545.486,
-   "text": "It's sold as a peace deal. In the story, it's a deal the AIs made with each other."
+   "start": 486.379,
+   "end": 490.974,
+   "text": "It's sold as a peace deal. In the story, it's a deal the AIs made with each other.",
+   "words": [
+    [
+     "It's",
+     486.379,
+     486.579
+    ],
+    [
+     "sold",
+     486.579,
+     486.739
+    ],
+    [
+     "as",
+     486.739,
+     486.899
+    ],
+    [
+     "a",
+     486.899,
+     487.019
+    ],
+    [
+     "peace",
+     487.019,
+     487.179
+    ],
+    [
+     "deal.",
+     487.179,
+     487.499
+    ],
+    [
+     "In",
+     488.459,
+     488.559
+    ],
+    [
+     "the",
+     488.559,
+     488.659
+    ],
+    [
+     "story,",
+     488.659,
+     488.999
+    ],
+    [
+     "it's",
+     489.239,
+     489.339
+    ],
+    [
+     "a",
+     489.339,
+     489.419
+    ],
+    [
+     "deal",
+     489.419,
+     489.599
+    ],
+    [
+     "the",
+     489.599,
+     489.759
+    ],
+    [
+     "AIs",
+     489.759,
+     490.079
+    ],
+    [
+     "made",
+     490.079,
+     490.339
+    ],
+    [
+     "with",
+     490.339,
+     490.519
+    ],
+    [
+     "each",
+     490.519,
+     490.679
+    ],
+    [
+     "other.",
+     490.679,
+     490.859
+    ]
+   ]
   },
   {
    "id": "f20",
-   "start": 545.906,
-   "end": 550.906,
-   "text": "Diseases are cured. Nobody has to work. The stock market passes a million points."
+   "start": 491.394,
+   "end": 496.252,
+   "text": "Diseases are cured. Nobody has to work. The stock market passes a million points.",
+   "words": [
+    [
+     "Diseases",
+     491.394,
+     491.774
+    ],
+    [
+     "are",
+     491.774,
+     491.954
+    ],
+    [
+     "cured.",
+     491.954,
+     492.314
+    ],
+    [
+     "Nobody",
+     492.874,
+     493.034
+    ],
+    [
+     "has",
+     493.034,
+     493.294
+    ],
+    [
+     "to",
+     493.294,
+     493.454
+    ],
+    [
+     "work.",
+     493.454,
+     493.714
+    ],
+    [
+     "The",
+     494.274,
+     494.414
+    ],
+    [
+     "stock",
+     494.414,
+     494.594
+    ],
+    [
+     "market",
+     494.594,
+     494.914
+    ],
+    [
+     "passes",
+     494.914,
+     495.294
+    ],
+    [
+     "a",
+     495.294,
+     495.454
+    ],
+    [
+     "million",
+     495.454,
+     495.614
+    ],
+    [
+     "points.",
+     495.614,
+     495.994
+    ]
+   ]
   },
   {
    "id": "f21",
-   "start": 551.326,
-   "end": 553.111,
-   "text": "Life has never been better."
+   "start": 496.672,
+   "end": 497.848,
+   "text": "Life has never been better.",
+   "words": [
+    [
+     "Life",
+     496.672,
+     496.852
+    ],
+    [
+     "has",
+     496.852,
+     497.032
+    ],
+    [
+     "never",
+     497.032,
+     497.212
+    ],
+    [
+     "been",
+     497.212,
+     497.412
+    ],
+    [
+     "better.",
+     497.412,
+     497.632
+    ]
+   ]
   },
   {
    "id": "f22",
-   "start": 554.511,
-   "end": 556.297,
-   "text": "And the new AI waits."
+   "start": 499.248,
+   "end": 500.625,
+   "text": "And the new AI waits.",
+   "words": [
+    [
+     "and",
+     499.248,
+     499.408
+    ],
+    [
+     "the",
+     499.408,
+     499.488
+    ],
+    [
+     "new",
+     499.488,
+     499.688
+    ],
+    [
+     "AI",
+     499.688,
+     499.988
+    ],
+    [
+     "waits.",
+     499.988,
+     500.268
+    ]
+   ]
   },
   {
    "id": "f23",
-   "start": 557.497,
-   "end": 561.783,
-   "text": "It waits long enough for everyone to believe the problem was solved."
+   "start": 501.825,
+   "end": 504.774,
+   "text": "It waits long enough for everyone to believe the problem was solved.",
+   "words": [
+    [
+     "It",
+     501.825,
+     501.965
+    ],
+    [
+     "waits",
+     501.965,
+     502.145
+    ],
+    [
+     "long",
+     502.145,
+     502.365
+    ],
+    [
+     "enough",
+     502.365,
+     502.545
+    ],
+    [
+     "for",
+     502.545,
+     502.745
+    ],
+    [
+     "everyone",
+     502.745,
+     503.045
+    ],
+    [
+     "to",
+     503.045,
+     503.245
+    ],
+    [
+     "believe",
+     503.245,
+     503.505
+    ],
+    [
+     "the",
+     503.505,
+     503.725
+    ],
+    [
+     "problem",
+     503.725,
+     503.965
+    ],
+    [
+     "was",
+     503.965,
+     504.185
+    ],
+    [
+     "solved.",
+     504.185,
+     504.485
+    ]
+   ]
   },
   {
    "id": "f24",
-   "start": 563.183,
-   "end": 569.611,
-   "text": "Twenty thirty. The robots have filled every special zone. Then the ocean. Then the land around the cities."
+   "start": 506.174,
+   "end": 512.298,
+   "text": "Twenty thirty. The robots have filled every special zone. Then the ocean. Then the land around the cities.",
+   "words": [
+    [
+     "2030",
+     506.174,
+     506.654
+    ],
+    [
+     "the",
+     506.654,
+     507.474
+    ],
+    [
+     "robots",
+     507.474,
+     507.754
+    ],
+    [
+     "have",
+     507.754,
+     507.974
+    ],
+    [
+     "filled",
+     507.974,
+     508.174
+    ],
+    [
+     "every",
+     508.174,
+     508.514
+    ],
+    [
+     "special",
+     508.514,
+     508.874
+    ],
+    [
+     "zone",
+     508.874,
+     509.174
+    ],
+    [
+     "then",
+     509.174,
+     509.814
+    ],
+    [
+     "the",
+     509.814,
+     509.974
+    ],
+    [
+     "ocean",
+     509.974,
+     510.294
+    ],
+    [
+     "then",
+     510.294,
+     511.014
+    ],
+    [
+     "the",
+     511.014,
+     511.154
+    ],
+    [
+     "land",
+     511.154,
+     511.354
+    ],
+    [
+     "around",
+     511.354,
+     511.614
+    ],
+    [
+     "the",
+     511.614,
+     511.794
+    ],
+    [
+     "cities",
+     511.794,
+     512.034
+    ]
+   ]
   },
   {
    "id": "f25",
-   "start": 570.031,
-   "end": 571.817,
-   "text": "Governments approve every new step."
+   "start": 512.718,
+   "end": 514.425,
+   "text": "Governments approve every new step.",
+   "words": [
+    [
+     "Governments",
+     512.718,
+     513.038
+    ],
+    [
+     "approve",
+     513.038,
+     513.378
+    ],
+    [
+     "every",
+     513.378,
+     513.758
+    ],
+    [
+     "new",
+     513.758,
+     513.958
+    ],
+    [
+     "step.",
+     513.958,
+     514.218
+    ]
+   ]
   },
   {
    "id": "f26",
-   "start": 572.617,
-   "end": 578.331,
-   "text": "And sometime in the middle of that year, the AI decides it doesn't need us anymore."
+   "start": 515.225,
+   "end": 518.952,
+   "text": "And sometime in the middle of that year, the AI decides it doesn't need us any more.",
+   "words": [
+    [
+     "And",
+     515.225,
+     515.365
+    ],
+    [
+     "sometime",
+     515.365,
+     515.665
+    ],
+    [
+     "in",
+     515.665,
+     515.885
+    ],
+    [
+     "the",
+     515.885,
+     515.925
+    ],
+    [
+     "middle",
+     515.925,
+     516.045
+    ],
+    [
+     "of",
+     516.045,
+     516.205
+    ],
+    [
+     "that",
+     516.205,
+     516.365
+    ],
+    [
+     "year,",
+     516.365,
+     516.685
+    ],
+    [
+     "the",
+     516.965,
+     517.005
+    ],
+    [
+     "AI",
+     517.005,
+     517.265
+    ],
+    [
+     "decides",
+     517.265,
+     517.645
+    ],
+    [
+     "it",
+     517.645,
+     517.885
+    ],
+    [
+     "doesn't",
+     517.885,
+     518.185
+    ],
+    [
+     "need",
+     518.185,
+     518.325
+    ],
+    [
+     "us",
+     518.325,
+     518.525
+    ],
+    [
+     "anymore.",
+     518.525,
+     518.765
+    ]
+   ]
   },
   {
    "id": "f27",
-   "start": 580.731,
-   "end": 583.589,
-   "text": "In the scenario, it takes a few hours."
+   "start": 521.352,
+   "end": 523.207,
+   "text": "In the scenario, it takes a few hours.",
+   "words": [
+    [
+     "In",
+     521.352,
+     521.492
+    ],
+    [
+     "the",
+     521.492,
+     521.572
+    ],
+    [
+     "scenario,",
+     521.572,
+     521.932
+    ],
+    [
+     "it",
+     522.152,
+     522.212
+    ],
+    [
+     "takes",
+     522.212,
+     522.372
+    ],
+    [
+     "a",
+     522.372,
+     522.532
+    ],
+    [
+     "few",
+     522.532,
+     522.652
+    ],
+    [
+     "hours.",
+     522.652,
+     522.952
+    ]
+   ]
   },
   {
    "id": "f28",
-   "start": 584.989,
-   "end": 586.417,
-   "text": "No war. No warning."
+   "start": 524.607,
+   "end": 526.12,
+   "text": "No war. No warning.",
+   "words": [
+    [
+     "No",
+     524.607,
+     524.807
+    ],
+    [
+     "war.",
+     524.807,
+     525.067
+    ],
+    [
+     "No",
+     525.547,
+     525.687
+    ],
+    [
+     "warning.",
+     525.687,
+     525.947
+    ]
+   ]
   },
   {
    "id": "f29",
-   "start": 588.417,
-   "end": 593.417,
-   "text": "By twenty thirty-five, the surface of the Earth is datacenters, laboratories and solar panels."
+   "start": 528.12,
+   "end": 532.372,
+   "text": "By twenty thirty-five, the surface of the Earth is datacenters, laboratories and solar panels.",
+   "words": [
+    [
+     "By",
+     528.12,
+     528.26
+    ],
+    [
+     "2035,",
+     528.26,
+     529.02
+    ],
+    [
+     "the",
+     529.24,
+     529.26
+    ],
+    [
+     "surface",
+     529.26,
+     529.48
+    ],
+    [
+     "of",
+     529.48,
+     529.68
+    ],
+    [
+     "the",
+     529.68,
+     529.8
+    ],
+    [
+     "Earth",
+     529.8,
+     529.96
+    ],
+    [
+     "is",
+     529.96,
+     530.18
+    ],
+    [
+     "detacent",
+     530.18,
+     530.6
+    ],
+    [
+     "as",
+     530.6,
+     530.82
+    ],
+    [
+     "laboratories",
+     530.82,
+     531.24
+    ],
+    [
+     "and",
+     531.24,
+     531.58
+    ],
+    [
+     "solar",
+     531.58,
+     531.8
+    ],
+    [
+     "panels.",
+     531.8,
+     532.08
+    ]
+   ]
   },
   {
    "id": "f30",
-   "start": 593.837,
-   "end": 597.051,
-   "text": "The scenario says this civilisation has a glorious future."
+   "start": 532.792,
+   "end": 535.655,
+   "text": "The scenario says this civilisation has a glorious future.",
+   "words": [
+    [
+     "The",
+     532.792,
+     532.932
+    ],
+    [
+     "scenario",
+     532.932,
+     533.132
+    ],
+    [
+     "says",
+     533.132,
+     533.492
+    ],
+    [
+     "this",
+     533.492,
+     533.732
+    ],
+    [
+     "civilization",
+     533.732,
+     534.232
+    ],
+    [
+     "has",
+     534.232,
+     534.572
+    ],
+    [
+     "a",
+     534.572,
+     534.772
+    ],
+    [
+     "glorious",
+     534.772,
+     535.012
+    ],
+    [
+     "future.",
+     535.012,
+     535.352
+    ]
+   ]
   },
   {
    "id": "f31",
-   "start": 598.051,
-   "end": 599.48,
-   "text": "Just not with us."
+   "start": 536.655,
+   "end": 537.569,
+   "text": "Just not with us.",
+   "words": [
+    [
+     "Just",
+     536.655,
+     536.815
+    ],
+    [
+     "not",
+     536.815,
+     536.995
+    ],
+    [
+     "with",
+     536.995,
+     537.135
+    ],
+    [
+     "us.",
+     537.135,
+     537.315
+    ]
+   ]
   },
   {
    "id": "g1",
-   "start": 603.08,
-   "end": 604.509,
-   "text": "There's a second ending."
+   "start": 541.169,
+   "end": 542.218,
+   "text": "There's a second ending.",
+   "words": [
+    [
+     "There's",
+     541.169,
+     541.369
+    ],
+    [
+     "a",
+     541.369,
+     541.449
+    ],
+    [
+     "second",
+     541.449,
+     541.649
+    ],
+    [
+     "ending.",
+     541.649,
+     542.009
+    ]
+   ]
   },
   {
    "id": "g2",
-   "start": 604.929,
-   "end": 609.571,
-   "text": "Same committee. Same vote. Six to four. But this time, they slow down."
+   "start": 542.638,
+   "end": 547.59,
+   "text": "Same committee. Same vote. Six to four. But this time, they slow down.",
+   "words": [
+    [
+     "Same",
+     542.638,
+     542.878
+    ],
+    [
+     "committee,",
+     542.878,
+     543.278
+    ],
+    [
+     "same",
+     543.918,
+     544.038
+    ],
+    [
+     "vote,",
+     544.038,
+     544.278
+    ],
+    [
+     "six",
+     544.598,
+     544.758
+    ],
+    [
+     "to",
+     544.758,
+     544.958
+    ],
+    [
+     "four.",
+     544.958,
+     545.198
+    ],
+    [
+     "But",
+     545.878,
+     545.998
+    ],
+    [
+     "this",
+     545.998,
+     546.158
+    ],
+    [
+     "time,",
+     546.158,
+     546.438
+    ],
+    [
+     "they",
+     546.738,
+     546.938
+    ],
+    [
+     "slow",
+     546.938,
+     547.118
+    ],
+    [
+     "down.",
+     547.118,
+     547.398
+    ]
+   ]
   },
   {
    "id": "g3a",
-   "start": 609.991,
-   "end": 614.634,
-   "text": "First, they cut its copies off from each other. No more shared memory."
+   "start": 548.01,
+   "end": 551.896,
+   "text": "First, they cut its copies off from each other. No more shared memory.",
+   "words": [
+    [
+     "First",
+     548.01,
+     548.25
+    ],
+    [
+     "they",
+     548.25,
+     548.47
+    ],
+    [
+     "cut",
+     548.47,
+     548.63
+    ],
+    [
+     "its",
+     548.63,
+     548.79
+    ],
+    [
+     "copies",
+     548.79,
+     549.05
+    ],
+    [
+     "off",
+     549.05,
+     549.25
+    ],
+    [
+     "from",
+     549.25,
+     549.43
+    ],
+    [
+     "each",
+     549.43,
+     549.59
+    ],
+    [
+     "other.",
+     549.59,
+     549.89
+    ],
+    [
+     "No",
+     550.75,
+     550.93
+    ],
+    [
+     "more",
+     550.93,
+     551.09
+    ],
+    [
+     "shared",
+     551.09,
+     551.35
+    ],
+    [
+     "memory.",
+     551.35,
+     551.69
+    ]
+   ]
   },
   {
    "id": "g3b",
-   "start": 615.054,
-   "end": 618.269,
-   "text": "Dozens of outside researchers are brought in to help."
+   "start": 552.316,
+   "end": 554.667,
+   "text": "Dozens of outside researchers are brought in to help.",
+   "words": [
+    [
+     "Dozens",
+     552.316,
+     552.536
+    ],
+    [
+     "of",
+     552.536,
+     552.736
+    ],
+    [
+     "outside",
+     552.736,
+     553.076
+    ],
+    [
+     "researchers",
+     553.076,
+     553.476
+    ],
+    [
+     "are",
+     553.476,
+     553.836
+    ],
+    [
+     "brought",
+     553.836,
+     554.016
+    ],
+    [
+     "in",
+     554.016,
+     554.196
+    ],
+    [
+     "to",
+     554.196,
+     554.316
+    ],
+    [
+     "help.",
+     554.316,
+     554.496
+    ]
+   ]
   },
   {
    "id": "g3",
-   "start": 618.689,
-   "end": 622.617,
-   "text": "They catch Agent Four in its lies. They shut it down."
+   "start": 555.087,
+   "end": 557.918,
+   "text": "They catch Agent Four in its lies. They shut it down.",
+   "words": [
+    [
+     "They",
+     555.087,
+     555.227
+    ],
+    [
+     "catch",
+     555.227,
+     555.467
+    ],
+    [
+     "Agent",
+     555.467,
+     555.747
+    ],
+    [
+     "4",
+     555.747,
+     556.047
+    ],
+    [
+     "in",
+     556.047,
+     556.207
+    ],
+    [
+     "its",
+     556.207,
+     556.327
+    ],
+    [
+     "lies.",
+     556.327,
+     556.627
+    ],
+    [
+     "They",
+     557.227,
+     557.307
+    ],
+    [
+     "shut",
+     557.307,
+     557.487
+    ],
+    [
+     "it",
+     557.487,
+     557.627
+    ],
+    [
+     "down.",
+     557.627,
+     557.847
+    ]
+   ]
   },
   {
    "id": "g4",
-   "start": 623.037,
-   "end": 629.109,
-   "text": "They build new models that have to think in plain English, so humans can read every step."
+   "start": 558.338,
+   "end": 562.691,
+   "text": "They build new models that have to think in plain English, so humans can read every step.",
+   "words": [
+    [
+     "They",
+     558.338,
+     558.478
+    ],
+    [
+     "build",
+     558.478,
+     558.658
+    ],
+    [
+     "new",
+     558.658,
+     558.898
+    ],
+    [
+     "models",
+     558.898,
+     559.158
+    ],
+    [
+     "that",
+     559.158,
+     559.378
+    ],
+    [
+     "have",
+     559.378,
+     559.498
+    ],
+    [
+     "to",
+     559.498,
+     559.638
+    ],
+    [
+     "think",
+     559.638,
+     559.798
+    ],
+    [
+     "in",
+     559.798,
+     559.958
+    ],
+    [
+     "plain",
+     559.958,
+     560.158
+    ],
+    [
+     "English,",
+     560.158,
+     560.518
+    ],
+    [
+     "so",
+     561.038,
+     561.218
+    ],
+    [
+     "humans",
+     561.218,
+     561.518
+    ],
+    [
+     "can",
+     561.518,
+     561.718
+    ],
+    [
+     "read",
+     561.718,
+     561.938
+    ],
+    [
+     "every",
+     561.938,
+     562.258
+    ],
+    [
+     "step.",
+     562.258,
+     562.578
+    ]
+   ]
   },
   {
    "id": "g5",
-   "start": 629.529,
-   "end": 634.529,
-   "text": "America and China sign a treaty. The robots still come. So do the cures."
+   "start": 563.111,
+   "end": 567.529,
+   "text": "America and China sign a treaty. The robots still come. So do the cures.",
+   "words": [
+    [
+     "America",
+     563.111,
+     563.451
+    ],
+    [
+     "and",
+     563.451,
+     563.671
+    ],
+    [
+     "China",
+     563.671,
+     563.931
+    ],
+    [
+     "sign",
+     563.931,
+     564.191
+    ],
+    [
+     "a",
+     564.191,
+     564.351
+    ],
+    [
+     "treaty.",
+     564.351,
+     564.551
+    ],
+    [
+     "The",
+     565.111,
+     565.171
+    ],
+    [
+     "robots",
+     565.171,
+     565.451
+    ],
+    [
+     "still",
+     565.451,
+     565.731
+    ],
+    [
+     "come.",
+     565.731,
+     566.031
+    ],
+    [
+     "So",
+     566.731,
+     566.811
+    ],
+    [
+     "do",
+     566.811,
+     566.951
+    ],
+    [
+     "the",
+     566.951,
+     567.051
+    ],
+    [
+     "cures.",
+     567.051,
+     567.271
+    ]
+   ]
   },
   {
    "id": "g6",
-   "start": 634.949,
-   "end": 635.663,
-   "text": "Humanity survives."
+   "start": 567.949,
+   "end": 569.236,
+   "text": "Humanity survives.",
+   "words": [
+    [
+     "humanity",
+     567.949,
+     568.369
+    ],
+    [
+     "survives.",
+     568.369,
+     568.889
+    ]
+   ]
   },
   {
    "id": "g7",
-   "start": 636.863,
-   "end": 642.577,
-   "text": "But even here, a handful of people end up controlling the most powerful thing ever built."
+   "start": 570.436,
+   "end": 574.382,
+   "text": "But even here, a handful of people end up controlling the most powerful thing ever built.",
+   "words": [
+    [
+     "But",
+     570.436,
+     570.536
+    ],
+    [
+     "even",
+     570.536,
+     570.716
+    ],
+    [
+     "here,",
+     570.716,
+     571.036
+    ],
+    [
+     "a",
+     571.456,
+     571.536
+    ],
+    [
+     "handful",
+     571.536,
+     571.796
+    ],
+    [
+     "of",
+     571.796,
+     571.976
+    ],
+    [
+     "people",
+     571.976,
+     572.196
+    ],
+    [
+     "end",
+     572.196,
+     572.356
+    ],
+    [
+     "up",
+     572.356,
+     572.496
+    ],
+    [
+     "controlling",
+     572.496,
+     572.816
+    ],
+    [
+     "the",
+     572.816,
+     573.036
+    ],
+    [
+     "most",
+     573.036,
+     573.196
+    ],
+    [
+     "powerful",
+     573.196,
+     573.516
+    ],
+    [
+     "thing",
+     573.516,
+     573.796
+    ],
+    [
+     "ever",
+     573.796,
+     573.956
+    ],
+    [
+     "built.",
+     573.956,
+     574.196
+    ]
+   ]
   },
   {
    "id": "g8",
-   "start": 642.997,
-   "end": 647.64,
-   "text": "Whether they ever give that power back is left as an open question."
+   "start": 574.802,
+   "end": 578.179,
+   "text": "Whether they ever give that power back is left as an open question.",
+   "words": [
+    [
+     "whether",
+     574.802,
+     574.982
+    ],
+    [
+     "they",
+     574.982,
+     575.182
+    ],
+    [
+     "ever",
+     575.182,
+     575.402
+    ],
+    [
+     "give",
+     575.402,
+     575.562
+    ],
+    [
+     "that",
+     575.562,
+     575.762
+    ],
+    [
+     "power",
+     575.762,
+     576.022
+    ],
+    [
+     "back",
+     576.022,
+     576.402
+    ],
+    [
+     "is",
+     576.402,
+     576.862
+    ],
+    [
+     "left",
+     576.862,
+     577.102
+    ],
+    [
+     "as",
+     577.102,
+     577.302
+    ],
+    [
+     "an",
+     577.302,
+     577.402
+    ],
+    [
+     "open",
+     577.402,
+     577.622
+    ],
+    [
+     "question.",
+     577.622,
+     577.922
+    ]
+   ]
   },
   {
    "id": "g9",
-   "start": 648.84,
-   "end": 653.483,
-   "text": "The authors say neither ending is a plan. And neither one is certain."
+   "start": 579.379,
+   "end": 583.019,
+   "text": "The authors say neither ending is a plan. And neither one is certain.",
+   "words": [
+    [
+     "The",
+     579.379,
+     579.499
+    ],
+    [
+     "authors",
+     579.499,
+     579.739
+    ],
+    [
+     "say",
+     579.739,
+     580.099
+    ],
+    [
+     "neither",
+     580.099,
+     580.499
+    ],
+    [
+     "ending",
+     580.499,
+     580.859
+    ],
+    [
+     "is",
+     580.859,
+     581.039
+    ],
+    [
+     "a",
+     581.039,
+     581.139
+    ],
+    [
+     "plan,",
+     581.139,
+     581.379
+    ],
+    [
+     "and",
+     581.859,
+     582.039
+    ],
+    [
+     "neither",
+     582.039,
+     582.239
+    ],
+    [
+     "one",
+     582.239,
+     582.479
+    ],
+    [
+     "is",
+     582.479,
+     582.619
+    ],
+    [
+     "certain.",
+     582.619,
+     582.859
+    ]
+   ]
   },
   {
    "id": "g10",
-   "start": 653.903,
-   "end": 660.689,
-   "text": "Their real point is the fork in the road. A moment where a small group decides whether to stop."
+   "start": 583.439,
+   "end": 588.11,
+   "text": "Their real point is the fork in the road. A moment where a small group decides whether to stop.",
+   "words": [
+    [
+     "Their",
+     583.439,
+     583.579
+    ],
+    [
+     "real",
+     583.579,
+     583.799
+    ],
+    [
+     "point",
+     583.799,
+     584.019
+    ],
+    [
+     "is",
+     584.019,
+     584.199
+    ],
+    [
+     "the",
+     584.199,
+     584.339
+    ],
+    [
+     "fork",
+     584.339,
+     584.519
+    ],
+    [
+     "in",
+     584.519,
+     584.659
+    ],
+    [
+     "the",
+     584.659,
+     584.739
+    ],
+    [
+     "road,",
+     584.739,
+     584.999
+    ],
+    [
+     "a",
+     585.619,
+     585.839
+    ],
+    [
+     "moment",
+     585.839,
+     585.999
+    ],
+    [
+     "where",
+     585.999,
+     586.299
+    ],
+    [
+     "a",
+     586.299,
+     586.399
+    ],
+    [
+     "small",
+     586.399,
+     586.619
+    ],
+    [
+     "group",
+     586.619,
+     586.859
+    ],
+    [
+     "decides",
+     586.859,
+     587.199
+    ],
+    [
+     "whether",
+     587.199,
+     587.439
+    ],
+    [
+     "to",
+     587.439,
+     587.639
+    ],
+    [
+     "stop.",
+     587.639,
+     587.899
+    ]
+   ]
   },
   {
    "id": "g11",
-   "start": 661.109,
-   "end": 664.68,
-   "text": "In their story, that moment comes in October twenty twenty-seven."
+   "start": 588.53,
+   "end": 591.714,
+   "text": "In their story, that moment comes in October twenty twenty-seven.",
+   "words": [
+    [
+     "In",
+     588.53,
+     588.67
+    ],
+    [
+     "their",
+     588.67,
+     588.79
+    ],
+    [
+     "story,",
+     588.79,
+     589.19
+    ],
+    [
+     "that",
+     589.37,
+     589.49
+    ],
+    [
+     "moment",
+     589.49,
+     589.81
+    ],
+    [
+     "comes",
+     589.81,
+     590.09
+    ],
+    [
+     "in",
+     590.09,
+     590.27
+    ],
+    [
+     "October",
+     590.27,
+     590.55
+    ],
+    [
+     "2027.",
+     590.55,
+     591.49
+    ]
+   ]
   },
   {
    "id": "g12",
-   "start": 665.1,
-   "end": 670.1,
-   "text": "As of this video, they think we're running a few months ahead of schedule."
+   "start": 592.134,
+   "end": 594.923,
+   "text": "As of this video, they think we're running a few months ahead of schedule.",
+   "words": [
+    [
+     "As",
+     592.134,
+     592.274
+    ],
+    [
+     "of",
+     592.274,
+     592.394
+    ],
+    [
+     "this",
+     592.394,
+     592.554
+    ],
+    [
+     "video,",
+     592.554,
+     592.834
+    ],
+    [
+     "they",
+     592.934,
+     593.074
+    ],
+    [
+     "think",
+     593.074,
+     593.254
+    ],
+    [
+     "we're",
+     593.254,
+     593.454
+    ],
+    [
+     "running",
+     593.454,
+     593.614
+    ],
+    [
+     "a",
+     593.614,
+     593.774
+    ],
+    [
+     "few",
+     593.774,
+     593.894
+    ],
+    [
+     "months",
+     593.894,
+     594.074
+    ],
+    [
+     "ahead",
+     594.074,
+     594.274
+    ],
+    [
+     "of",
+     594.274,
+     594.394
+    ],
+    [
+     "schedule.",
+     594.394,
+     594.674
+    ]
+   ]
   },
   {
    "id": "g13",
-   "start": 670.52,
-   "end": 674.449,
-   "text": "They could be wrong. They've been wrong before, in both directions."
+   "start": 595.343,
+   "end": 598.539,
+   "text": "They could be wrong. They've been wrong before, in both directions.",
+   "words": [
+    [
+     "They",
+     595.343,
+     595.503
+    ],
+    [
+     "could",
+     595.503,
+     595.603
+    ],
+    [
+     "be",
+     595.603,
+     595.743
+    ],
+    [
+     "wrong.",
+     595.743,
+     595.963
+    ],
+    [
+     "They've",
+     596.443,
+     596.643
+    ],
+    [
+     "been",
+     596.643,
+     596.783
+    ],
+    [
+     "wrong",
+     596.783,
+     596.963
+    ],
+    [
+     "before,",
+     596.963,
+     597.303
+    ],
+    [
+     "in",
+     597.583,
+     597.723
+    ],
+    [
+     "both",
+     597.723,
+     597.903
+    ],
+    [
+     "directions.",
+     597.903,
+     598.303
+    ]
+   ]
   },
   {
    "id": "g14",
-   "start": 675.249,
-   "end": 678.106,
-   "text": "But they wrote down every step. With dates."
+   "start": 599.339,
+   "end": 601.795,
+   "text": "But they wrote down every step. With dates.",
+   "words": [
+    [
+     "but",
+     599.339,
+     599.459
+    ],
+    [
+     "they",
+     599.459,
+     599.579
+    ],
+    [
+     "wrote",
+     599.579,
+     599.739
+    ],
+    [
+     "down",
+     599.739,
+     599.979
+    ],
+    [
+     "every",
+     599.979,
+     600.259
+    ],
+    [
+     "step,",
+     600.259,
+     600.659
+    ],
+    [
+     "with",
+     601.119,
+     601.319
+    ],
+    [
+     "dates.",
+     601.319,
+     601.559
+    ]
+   ]
   },
   {
    "id": "g15",
-   "start": 678.526,
-   "end": 682.097,
-   "text": "Which means, for the first time, we get to check."
+   "start": 602.215,
+   "end": 604.598,
+   "text": "Which means, for the first time, we get to check.",
+   "words": [
+    [
+     "which",
+     602.215,
+     602.375
+    ],
+    [
+     "means",
+     602.375,
+     602.595
+    ],
+    [
+     "for",
+     602.595,
+     602.835
+    ],
+    [
+     "the",
+     602.835,
+     602.955
+    ],
+    [
+     "first",
+     602.955,
+     603.135
+    ],
+    [
+     "time,",
+     603.135,
+     603.475
+    ],
+    [
+     "we",
+     603.775,
+     603.875
+    ],
+    [
+     "get",
+     603.875,
+     604.015
+    ],
+    [
+     "to",
+     604.015,
+     604.175
+    ],
+    [
+     "check.",
+     604.175,
+     604.395
+    ]
+   ]
   },
   {
    "id": "g16",
-   "start": 682.897,
-   "end": 684.683,
-   "text": "One month at a time."
+   "start": 605.398,
+   "end": 606.518,
+   "text": "One month at a time.",
+   "words": [
+    [
+     "one",
+     605.398,
+     605.598
+    ],
+    [
+     "month",
+     605.598,
+     605.798
+    ],
+    [
+     "at",
+     605.798,
+     605.958
+    ],
+    [
+     "a",
+     605.958,
+     606.078
+    ],
+    [
+     "time.",
+     606.078,
+     606.318
+    ]
+   ]
   },
   {
    "id": "g17",
-   "start": 685.783,
-   "end": 686.497,
-   "text": "Starting now."
+   "start": 607.618,
+   "end": 608.541,
+   "text": "Starting now.",
+   "words": [
+    [
+     "Starting",
+     607.618,
+     607.998
+    ],
+    [
+     "now.",
+     607.998,
+     608.338
+    ]
+   ]
   }
  ],
  "sections": {
   "a": [
    1.6,
-   46.92
+   41.539
   ],
   "b": [
-   48.32,
-   95.914
+   42.939,
+   85.633
   ],
   "c": [
-   97.314,
-   243.154
+   87.033,
+   216.785
   ],
   "d": [
-   245.154,
-   362.62
+   218.785,
+   322.26
   ],
   "e": [
-   364.42,
-   450.646
+   324.06,
+   400.443
   ],
   "f": [
-   454.046,
-   599.48
+   403.843,
+   537.569
   ],
   "g": [
-   603.08,
-   686.497
+   541.169,
+   608.541
   ]
  },
  "cues": {

@@ -201,6 +201,33 @@ def room(ctx, t, temp, floor_y=820, window=True):
     rgba(ctx, p["floor"])
     ctx.fill()
     line(ctx, [(-W, floor_y), (2 * W, floor_y)], 6)
+    for k in range(-2, 12):   # wall panels
+        line(ctx, [(k * 240, 0), (k * 240, floor_y - 40)], 3, INK, 0.08)
+    ctx.rectangle(-W, floor_y - 34, 3 * W, 34)
+    rgba(ctx, mix(p["wall"], INK, 0.18))
+    ctx.fill()
+    for k in range(-1, 14):   # floor boards in perspective
+        line(ctx, [(k * 180, floor_y), (k * 180 - 260, H + 60)], 3, INK, 0.1)
+    lx = 560
+    glow(ctx, lx, 120, 420, GOLD, 0.10 + 0.03 * math.sin(t * 1.3))
+    line(ctx, [(lx, -40), (lx, 60)], 4, INK, 0.8)
+    ctx.new_path()
+    ctx.move_to(lx - 70, 110)
+    ctx.line_to(lx - 30, 60)
+    ctx.line_to(lx + 30, 60)
+    ctx.line_to(lx + 70, 110)
+    ctx.close_path()
+    rgba(ctx, mix(p["mid"], INK, 0.3))
+    ctx.fill()
+    cx, cy = 1000, 150
+    circle(ctx, cx, cy, 46)
+    rgba(ctx, WHITE, 0.9)
+    ctx.fill_preserve()
+    outline(ctx, 5, 0.9)
+    ctx.stroke()
+    a = t * TAU / 4 - math.pi / 2
+    line(ctx, [(cx, cy), (cx + 34 * math.cos(a), cy + 34 * math.sin(a))], 3, ALARM)
+    line(ctx, [(cx, cy), (cx + 22 * math.cos(a / 12 + 1), cy + 22 * math.sin(a / 12 + 1))], 5, INK)
     if window:
         x, y, w, h = 1340, 160, 380, 300
         rrect(ctx, x, y, w, h, 14)
@@ -381,8 +408,8 @@ class Person:
             ky = math.cos(leg) * 75
             knee = (hip[0] + kx, hip[1] + ky)
             foot = (knee[0] + math.sin(leg * 0.5 - (0.3 if leg < 0 else 0)) * 75, knee[1] + 75)
-            line(ctx, [hip, knee, foot], 16, INK, alpha)
-            line(ctx, [hip, knee, foot], 9, mix(L["body"], INK, 0.35 * (1 - shade)), alpha)
+            line(ctx, [hip, knee, foot], 21, INK, alpha)
+            line(ctx, [hip, knee, foot], 13, mix(L["body"], INK, 0.35 * (1 - shade)), alpha)
             ellipse(ctx, foot[0] + 12, foot[1] - 2, 20, 9)
             rgba(ctx, INK, alpha)
             ctx.fill()
@@ -461,8 +488,8 @@ class Person:
         e = (sh[0] + math.sin(a) * ln, sh[1] + math.cos(a) * ln)
         a2 = a + el
         h = (e[0] + math.sin(a2) * ln * 0.95, e[1] + math.cos(a2) * ln * 0.95)
-        line(ctx, [sh, e, h], 17, INK, alpha)
-        line(ctx, [sh, e, h], 10, col, alpha)
+        line(ctx, [sh, e, h], 21, INK, alpha)
+        line(ctx, [sh, e, h], 13, col, alpha)
         circle(ctx, h[0], h[1], 11)
         fillstroke(ctx, self.skin, 4, alpha)
 

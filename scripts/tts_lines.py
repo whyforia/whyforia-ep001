@@ -50,7 +50,13 @@ def check(wav, text):
     return ok, dur, hit, heard
 
 report = []
-for ln in json.load(open(lines_path)):
+ALL = json.load(open(lines_path))
+ONLY = [x for x in os.environ.get("ONLY", "").replace(",", " ").split() if x]
+if ONLY:
+    ALL = [l for l in ALL if l["id"] in ONLY]
+PARTS, PART = int(os.environ.get("PARTS", "1")), int(os.environ.get("PART", "0"))
+ALL = [l for i, l in enumerate(ALL) if i % PARTS == PART]
+for ln in ALL:
     text = ln["text"].strip()
     if not re.search(r"[.!?]$", text):
         text += "."
@@ -90,13 +96,13 @@ for ln in json.load(open(lines_path)):
             os.remove(os.path.join(out, f))
     report.append({"id": ln["id"], "text": text, "ok": any(t["ok"] for t in tries), "tries": tries})
 
-json.dump(report, open(os.path.join(out, "report.json"), "w"), indent=2)
+json.dump(report, open(os.path.join(out, f"report_{PART}.json"), "w"), indent=2)
 rows = ["| line | ok | seed | duration | words heard | transcript |", "|---|---|---|---|---|---|"]
 for r in report:
     t = r["tries"][-1]
     rows.append(f"| {r['id']} | {'yes' if r['ok'] else 'NO'} | {t['seed']} | {t.get('dur_s', 0)} s | "
                 f"{t.get('words_heard', 0):.0%} | {t.get('heard', t.get('error', ''))} |")
-open(os.path.join(out, "report.md"), "w").write("\n".join(rows) + "\n")
+open(os.path.join(out, f"report_{PART}.md"), "w").write("\n".join(rows) + "\n")
 print("\n".join(rows))
 bad = [r["id"] for r in report if not r["ok"]]
 print("FAILED LINES:", bad if bad else "none")

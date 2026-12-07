@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "id": "f11a",
+    "text": "Agent Five passes every safety test. It refuses every harmful request it's given.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 41,
+        "ok": true,
+        "dur_s": 5.07,
+        "words_heard": 0.923,
+        "heard": "Agent 5 passes every safety test. It refuses every harmful request it's given.",
+        "gen_s": 5.6
+      }
+    ]
+  }
+]

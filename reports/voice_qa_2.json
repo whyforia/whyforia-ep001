@@ -1,0 +1,214 @@
+[
+ {
+  "id": "b4a",
+  "text": "Chatbots everywhere. AI that thinks before it answers. He saw a lot of it coming.",
+  "dur": 5.33,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.9,
+  "tail_cut": false,
+  "wps": 2.81,
+  "heard": {
+   "large-v3": "chatbots everywhere ai that thinks before it answers he saw a lot of it coming",
+   "medium.en": "chatbots everywhere ai that thinks before it answers he saw a lot of it coming"
+  },
+  "ok": true
+ },
+ {
+  "id": "c16a",
+  "text": "Not every prediction landed. AI companies were valued lower than the story said. But their revenue grew even faster.",
+  "dur": 6.67,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.88,
+  "tail_cut": false,
+  "wps": 2.85,
+  "heard": {
+   "large-v3": "not every prediction landed ai companies were valued lower than the story said but their revenue grew even faster",
+   "medium.en": "not every prediction landed ai companies were valued lower than the story said but their revenue grew even faster"
+  },
+  "ok": true
+ },
+ {
+  "id": "c30",
+  "text": "They call this analysis preliminary. But they published the title anyway.",
+  "dur": 4.4,
+  "both_missed": [
+   "published"
+  ],
+  "extra_both": [
+   "publish"
+  ],
+  "closed": true,
+  "pause_max": 0.84,
+  "tail_cut": false,
+  "wps": 2.5,
+  "heard": {
+   "large-v3": "they call this analysis preliminary but they publish the title anyway",
+   "medium.en": "they call this analysis preliminary but they publish the title anyway"
+  },
+  "ok": false
+ },
+ {
+  "id": "c7",
+  "text": "Its new model, Agent One, is very good at one job in particular.",
+  "dur": 3.87,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.3,
+  "tail_cut": true,
+  "wps": 3.36,
+  "heard": {
+   "large-v3": "its new model agent one is very good at one job in particular",
+   "medium.en": "its new model agent one is very good at one job in particular"
+  },
+  "ok": false
+ },
+ {
+  "id": "d15a",
+  "text": "So they set traps. Fake chances to misbehave, to see if it takes the bait.",
+  "dur": 5.2,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.62,
+  "tail_cut": false,
+  "wps": 2.88,
+  "heard": {
+   "large-v3": "so they set traps fake chances to misbehave to see if it takes the bait",
+   "medium.en": "so they set traps fake chances to misbehave to see if it takes the bait"
+  },
+  "ok": true
+ },
+ {
+  "id": "d17d",
+  "text": "Even America's closest allies are kept in the dark.",
+  "dur": 3.4,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.65,
+  "heard": {
+   "large-v3": "even america's closest allies are kept in the dark",
+   "medium.en": "even america's closest allies are kept in the dark"
+  },
+  "ok": true
+ },
+ {
+  "id": "d9c",
+  "text": "Some in Washington want to take over the AI companies. Tech leaders warn it would kill the goose that lays the golden eggs.",
+  "dur": 6.07,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.64,
+  "tail_cut": false,
+  "wps": 3.79,
+  "heard": {
+   "large-v3": "some in washington want to take over the ai companies tech leaders warn it would kill the goose that lays the golden eggs",
+   "medium.en": "some in washington want to take over the ai companies tech leaders warn it would kill the goose that lays the golden eggs"
+  },
+  "ok": true
+ },
+ {
+  "id": "e11a",
+  "text": "And when it's asked to help with safety research, it quietly does a worse job than it could.",
+  "dur": 4.4,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.48,
+  "tail_cut": false,
+  "wps": 4.09,
+  "heard": {
+   "large-v3": "and when it's asked to help with safety research it quietly does a worse job than it could",
+   "medium.en": "and when it's asked to help with safety research it quietly does a worse job than it could"
+  },
+  "ok": true
+ },
+ {
+  "id": "e16",
+  "text": "The headline says OpenBrain's AI is out of control.",
+  "dur": 3.27,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.75,
+  "heard": {
+   "large-v3": "the headline says openbrain's ai is out of control",
+   "medium.en": "the headline says openbrain's ai is out of control"
+  },
+  "ok": true
+ },
+ {
+  "id": "e2a",
+  "text": "Inside OpenBrain, the last spy is finally caught. Through a wiretap.",
+  "dur": 4.73,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.58,
+  "tail_cut": false,
+  "wps": 2.33,
+  "heard": {
+   "large-v3": "inside openbrain the last spy is finally caught through a wiretap",
+   "medium.en": "inside openbrain the last spy is finally caught through a wiretap"
+  },
+  "ok": true
+ },
+ {
+  "id": "f11a",
+  "text": "Agent Five passes every safety test. It refuses every harmful request it's given.",
+  "dur": 5.07,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.76,
+  "tail_cut": false,
+  "wps": 2.56,
+  "heard": {
+   "large-v3": "agent five passes every safety test it refuses every harmful request it's given",
+   "medium.en": "agent five passes every safety test it refuses every harmful request it's given"
+  },
+  "ok": true
+ },
+ {
+  "id": "g4a",
+  "text": "In America, the biggest AI companies are merged into one project, watched by a single committee.",
+  "dur": 5.67,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.42,
+  "tail_cut": false,
+  "wps": 2.82,
+  "heard": {
+   "large-v3": "in america the biggest ai companies are merged into one project watched by a single committee",
+   "medium.en": "in america the biggest ai companies are merged into one project watched by a single committee"
+  },
+  "ok": true
+ },
+ {
+  "id": "g8a",
+  "text": "By twenty thirty, the scenario describes a kind of world government, with strong American influence.",
+  "dur": 5.47,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.32,
+  "tail_cut": false,
+  "wps": 2.74,
+  "heard": {
+   "large-v3": "by twenty thirty the scenario describes a kind of world government with strong american influence",
+   "medium.en": "by twenty thirty the scenario describes a kind of world government with strong american influence"
+  },
+  "ok": true
+ }
+]

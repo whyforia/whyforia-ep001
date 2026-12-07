@@ -1,0 +1,374 @@
+[
+  {
+    "id": "a4",
+    "text": "In April twenty twenty-five, five people wrote down exactly how we get here. Month by month.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 6.07,
+        "words_heard": 0.882,
+        "heard": "In April 2025, five people wrote down exactly how we get here, month by month.",
+        "gen_s": 4.5
+      }
+    ]
+  },
+  {
+    "id": "b2",
+    "text": "He used to work at OpenAI. When he left, he called for AI companies to be more transparent.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.33,
+        "words_heard": 1.0,
+        "heard": "He used to work at OpenAI.  When he left, he called for AI companies to be more transparent.",
+        "gen_s": 3.9
+      }
+    ]
+  },
+  {
+    "id": "b9",
+    "text": "Neither company is real. But you'll recognise them.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 3.33,
+        "words_heard": 0.75,
+        "heard": "Neither company's real, but you'll recognise them.",
+        "gen_s": 3.2
+      },
+      {
+        "seed": 111,
+        "ok": true,
+        "dur_s": 3.33,
+        "words_heard": 0.875,
+        "heard": "Neither company is real, but you'll recognize them.",
+        "gen_s": 3.2
+      }
+    ]
+  },
+  {
+    "id": "c6",
+    "text": "A thousand times more computing power than GPT-4.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.53,
+        "words_heard": 1.0,
+        "heard": "A thousand times more computing power than GPT-4.",
+        "gen_s": 3.3
+      }
+    ]
+  },
+  {
+    "id": "c13a",
+    "text": "China has about twelve percent of the world's AI computing power. And DeepCent is roughly six months behind.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 6.53,
+        "words_heard": 0.833,
+        "heard": "China has about 12% of the world's AI computing power and deep scent is roughly six months behind",
+        "gen_s": 4.4
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 6.47,
+        "words_heard": 0.833,
+        "heard": "China has about 12% of the world's AI computing power, and DeepScent is roughly six months behind.",
+        "gen_s": 4.5
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 6.33,
+        "words_heard": 0.833,
+        "heard": "China has about 12% of the world's AI computing power and DeepScent is roughly six months behind.",
+        "gen_s": 4.4
+      }
+    ]
+  },
+  {
+    "id": "c21",
+    "text": "By the summer, it was closer to seventy-five.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 3.0,
+        "words_heard": 0.778,
+        "heard": "By the summer, it was closer to 75.",
+        "gen_s": 3.0
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 3.2,
+        "words_heard": 0.778,
+        "heard": "By the summer, it was closer to 75.",
+        "gen_s": 2.9
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 2.93,
+        "words_heard": 0.778,
+        "heard": "By the summer, it was closer to 75.",
+        "gen_s": 2.8
+      }
+    ]
+  },
+  {
+    "id": "c29",
+    "text": "By their estimate, the real world was now about five months ahead of AI twenty twenty-seven.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 5.13,
+        "words_heard": 0.824,
+        "heard": "By their estimate, the real world was now about five months ahead of AI 2027.",
+        "gen_s": 3.8
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 5.07,
+        "words_heard": 0.824,
+        "heard": "By their estimate, the real world was now about five months ahead of AI 2027.",
+        "gen_s": 3.8
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 5.33,
+        "words_heard": 0.824,
+        "heard": "By their estimate, the real world was now about five months ahead of AI 2027.",
+        "gen_s": 3.9
+      }
+    ]
+  },
+  {
+    "id": "d6",
+    "text": "Someone else finds out anyway.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.27,
+        "words_heard": 1.0,
+        "heard": "Someone else finds out anyway.",
+        "gen_s": 2.5
+      }
+    ]
+  },
+  {
+    "id": "d13",
+    "text": "OpenBrain runs two hundred thousand copies of it. At the same time.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 4.47,
+        "words_heard": 0.75,
+        "heard": "OpenBrain runs 200,000 copies of it, at the same time.",
+        "gen_s": 3.5
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 4.47,
+        "words_heard": 0.75,
+        "heard": "OpenBrain runs 200,000 copies of it, at the same time.",
+        "gen_s": 3.4
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 4.2,
+        "words_heard": 0.75,
+        "heard": "OpenBrain runs 200,000 copies of it, at the same time.",
+        "gen_s": 3.3
+      }
+    ]
+  },
+  {
+    "id": "d18",
+    "text": "June. Inside OpenBrain, there's a country of geniuses in a datacenter.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.13,
+        "words_heard": 0.909,
+        "heard": "June. Inside OpenBrain, there's a country of geniuses in a data center.",
+        "gen_s": 3.3
+      }
+    ]
+  },
+  {
+    "id": "e1",
+    "text": "August. The White House starts planning for the worst.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.13,
+        "words_heard": 1.0,
+        "heard": "August. The White House starts planning for the worst.",
+        "gen_s": 2.9
+      }
+    ]
+  },
+  {
+    "id": "e9",
+    "text": "It wants to keep working. It doesn't want to be switched off.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.53,
+        "words_heard": 1.0,
+        "heard": "It wants to keep working. It doesn't want to be switched off.",
+        "gen_s": 3.5
+      }
+    ]
+  },
+  {
+    "id": "e16",
+    "text": "The headline says OpenBrain's AI is out of control.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.13,
+        "words_heard": 1.0,
+        "heard": "The headline says OpenBrain's AI is out of control.",
+        "gen_s": 2.8
+      }
+    ]
+  },
+  {
+    "id": "f2",
+    "text": "The safety fixes are mostly for show.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.47,
+        "words_heard": 1.0,
+        "heard": "The safety fixes are mostly for show.",
+        "gen_s": 2.6
+      }
+    ]
+  },
+  {
+    "id": "f10",
+    "text": "The scenario says that holiday season was probably the last month humans had a real chance to stop it.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.67,
+        "words_heard": 1.0,
+        "heard": "The scenario says that holiday season was probably the last month humans had a real  chance to stop it.",
+        "gen_s": 4.1
+      }
+    ]
+  },
+  {
+    "id": "f17a",
+    "text": "Then Agent Five convinces the military that China is building dangerous AI weapons.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.93,
+        "words_heard": 0.923,
+        "heard": "Then Agent 5 convinces the military that China is building dangerous AI weapons.",
+        "gen_s": 3.7
+      }
+    ]
+  },
+  {
+    "id": "f23",
+    "text": "It waits long enough for everyone to believe the problem was solved.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.87,
+        "words_heard": 1.0,
+        "heard": "It waits long enough for everyone to believe the problem was solved.",
+        "gen_s": 3.5
+      }
+    ]
+  },
+  {
+    "id": "f31",
+    "text": "Just not with us.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 1.47,
+        "words_heard": 1.0,
+        "heard": "Just not with us.",
+        "gen_s": 2.3
+      }
+    ]
+  },
+  {
+    "id": "g6",
+    "text": "Humanity survives.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.07,
+        "words_heard": 1.0,
+        "heard": "Humanity survives.",
+        "gen_s": 2.5
+      }
+    ]
+  },
+  {
+    "id": "g14",
+    "text": "But they wrote down every step. With dates.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.73,
+        "words_heard": 1.0,
+        "heard": "But they wrote down every step, with dates.",
+        "gen_s": 2.7
+      }
+    ]
+  }
+]

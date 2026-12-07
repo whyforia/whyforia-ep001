@@ -40,12 +40,12 @@ jobs:
         uses: actions/cache@v4
         with:
           path: zonos/servers/ggml/build
-          key: zonos3-cli-77a3bafdeb2eb2b99d1c15d2bf3339b6062bfc74-v2
+          key: zonos3-cli-77a3baf-portable-v3
       - if: steps.cbuild.outputs.cache-hit != 'true'
         shell: bash
         run: 'cd zonos/servers/ggml
 
-          cmake -B build -DCMAKE_BUILD_TYPE=Release > /dev/null
+          cmake -B build -DCMAKE_BUILD_TYPE=Release -DGGML_NATIVE=OFF -DGGML_AVX=ON -DGGML_AVX2=ON -DGGML_FMA=ON -DGGML_F16C=ON > /dev/null
 
           cmake --build build -j"$(nproc)" --target zonos3-cli spk-encoder-cli
 

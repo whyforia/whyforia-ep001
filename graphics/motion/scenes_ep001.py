@@ -635,8 +635,8 @@ def c18(ctx, t, d, alt):
         ctx.fill()
         circle(ctx, 810, 260, 36)
         fillstroke(ctx, hexc("4A5568"), 4)
-        mono_label(ctx, t, "slower than", 780, 390, 38, INK, at=0.3)
-        mono_label(ctx, t, "the scenario", 780, 440, 38, INK, at=0.9)
+        mono_label(ctx, t, "slower than", 780, 400, 50, INK, at=0.3)
+        mono_label(ctx, t, "the scenario.", 780, 470, 50, INK, at=0.9)
     calendar_page(ctx, t, 1500, 330, "Nov", 2025, scale=0.38, col=hexc("4A5568"))
 
 
@@ -806,10 +806,12 @@ def c29(ctx, t, d, alt):
         sky(ctx, t, 0.7)
         ground(ctx, 0.7, 860)
         # two runners: REALITY overtakes the SCENARIO (both run to the right, facing right)
-        RES.draw(ctx, t, 600 + 260 * clamp(t / d), 860, facing=1, action="run")
-        agent(ctx, t, 2, 300 + 900 * clamp(t / d), 650, 0.55, look=(1, 0))
-        text(ctx, "SCENARIO", 600 + 260 * clamp(t / d), 560, WHITE, align="center", face="Bebas Neue", size=50, bold=False)
-        text(ctx, "REALITY", 300 + 900 * clamp(t / d), 520, AI, align="center", face="Bebas Neue", size=50, bold=False)
+        rx = 500 + 300 * clamp(t / d)
+        ax = 200 + 1000 * clamp(t / d)
+        RES.draw(ctx, t, rx, 900, facing=1, action="run")
+        agent(ctx, t, 2, ax, 300, 0.5, look=(1, 0))
+        text(ctx, "SCENARIO", rx, 1010, WHITE, align="center", face="Bebas Neue", size=56, bold=False)
+        text(ctx, "REALITY", ax, 150, AI, align="center", face="Bebas Neue", size=56, bold=False)
     big_label(ctx, t, "+5 MONTHS", 1500, 240, 110, AI, at=1.2)
 
 

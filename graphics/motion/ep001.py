@@ -53,8 +53,14 @@ def cut(l, a, b):
 
 
 def wrap(fn, alt):
+    from kit27 import vignette
     if alt < 2:
-        return lambda ctx, t, d: fn(ctx, t, d, alt=bool(alt))
+        def plain(ctx, t, d):
+            fn(ctx, t, d, alt=bool(alt))
+            ctx.identity_matrix()
+            ctx.scale(engine.SCALE, engine.SCALE)
+            vignette(ctx)
+        return plain
 
     def reframed(ctx, t, d):
         ctx.save()
@@ -64,6 +70,9 @@ def wrap(fn, alt):
         ctx.translate(-engine.W / 2 - 120, -engine.H / 2 + 40)
         fn(ctx, t, d, alt=True)
         ctx.restore()
+        ctx.identity_matrix()
+        ctx.scale(engine.SCALE, engine.SCALE)
+        vignette(ctx)
     return reframed
 
 

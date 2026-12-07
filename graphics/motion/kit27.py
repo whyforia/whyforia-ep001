@@ -252,6 +252,17 @@ def datacenter_bg(ctx, t, temp, rows=5, seed=2, horizon=430):
             x += rack_w + gap
 
 
+def vignette(ctx, strength=0.45):
+    """Cinematic edge darkening, drawn in screen space over every shot."""
+    import cairo
+    g = cairo.RadialGradient(W / 2, H / 2, H * 0.35, W / 2, H / 2, H * 1.05)
+    g.add_color_stop_rgba(0, 0, 0, 0, 0)
+    g.add_color_stop_rgba(1, 0.03, 0.04, 0.08, strength)
+    ctx.set_source(g)
+    ctx.rectangle(0, 0, W, H)
+    ctx.fill()
+
+
 def void(ctx, t, temp=1.0, col=None, particles=True):
     """Dark field with drifting dust/particles (used for the AI's inner world and title-type shots)."""
     p = pal(temp)
@@ -317,7 +328,7 @@ class Person:
         """x, y = feet position. facing = +1 right / -1 left. action: idle, walk, run, type, point, arms_up,
         head_hands, shrug, talk, sit, cheer, hold, think, cower, vote."""
         L = self.L
-        s = self.scale * L["h"]
+        s = self.scale * L["h"] * 1.45   # base size: figures fill ~60% of the frame height
         ctx.save()
         ctx.translate(x, y)
         ctx.scale(s * facing, s)

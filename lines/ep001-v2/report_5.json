@@ -1,17 +1,1 @@
-[
-  {
-    "id": "e2a",
-    "text": "Inside OpenBrain, the last spy is finally caught. Through a wiretap.",
-    "ok": true,
-    "tries": [
-      {
-        "seed": 41,
-        "ok": true,
-        "dur_s": 4.73,
-        "words_heard": 0.909,
-        "heard": "Inside open brain, the last spy is finally caught.  Through a wiretap.",
-        "gen_s": 4.1
-      }
-    ]
-  }
-]
+[]

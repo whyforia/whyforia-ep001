@@ -1,190 +1,112 @@
 [
   {
-    "id": "a1",
-    "text": "This is what the world looks like in two thousand and thirty-five. In one version of the future.",
-    "ok": false,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": false,
-        "dur_s": 4.73,
-        "words_heard": 0.737,
-        "heard": "This is what the world looks like in 2035, in one version of the future.",
-        "gen_s": 3.4
-      },
-      {
-        "seed": 111,
-        "ok": false,
-        "dur_s": 5.33,
-        "words_heard": 0.737,
-        "heard": "This is what the world looks like in 2035, in one version of the future.",
-        "gen_s": 4.3
-      },
-      {
-        "seed": 211,
-        "ok": false,
-        "dur_s": 5.07,
-        "words_heard": 0.737,
-        "heard": "This is what the world looks like in 2035, in one version of the future.",
-        "gen_s": 3.7
-      }
-    ]
-  },
-  {
-    "id": "a9",
-    "text": "It's a scenario, not a prophecy. Even its authors say that.",
+    "id": "a3",
+    "text": "No war. No explosion. No people.",
     "ok": true,
     "tries": [
       {
         "seed": 11,
         "ok": true,
-        "dur_s": 3.53,
+        "dur_s": 3.0,
         "words_heard": 1.0,
-        "heard": "It's a scenario, not a prophecy. Even its authors say that.",
+        "heard": "No war. No explosion. No people.",
+        "gen_s": 3.8
+      }
+    ]
+  },
+  {
+    "id": "b8",
+    "text": "And DeepCent. Its rival in China, a few months behind.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.87,
+        "words_heard": 0.9,
+        "heard": "and Deep Sent, its rival in China, a few months behind.",
+        "gen_s": 5.2
+      }
+    ]
+  },
+  {
+    "id": "c13",
+    "text": "It pulls its best AI labs into one giant complex, next to the largest nuclear power plant in the world.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 6.47,
+        "words_heard": 0.95,
+        "heard": "It pulls its best AI labs into one giant complex, next to the largest nuclear power plant in",
+        "gen_s": 6.1
+      }
+    ]
+  },
+  {
+    "id": "c28",
+    "text": "So they ran the numbers again.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 1.93,
+        "words_heard": 1.0,
+        "heard": "So they ran the numbers again.",
         "gen_s": 3.1
       }
     ]
   },
   {
-    "id": "b6",
-    "text": "The sequel needed characters. So they invented two.",
+    "id": "d12",
+    "text": "The first AI that writes code better than any human alive.",
     "ok": true,
     "tries": [
       {
         "seed": 11,
         "ok": true,
-        "dur_s": 3.4,
+        "dur_s": 3.8,
         "words_heard": 1.0,
-        "heard": "The sequel needed characters, so they invented two.",
-        "gen_s": 2.8
+        "heard": "The first AI that writes code better than any human alive.",
+        "gen_s": 4.3
       }
     ]
   },
   {
-    "id": "c4",
-    "text": "They're clumsy. Expensive. Easy to laugh at.",
+    "id": "d25",
+    "text": "It's the one they kept.",
     "ok": true,
     "tries": [
       {
         "seed": 11,
         "ok": true,
-        "dur_s": 3.47,
+        "dur_s": 1.67,
         "words_heard": 1.0,
-        "heard": "They're clumsy, expensive, easy to laugh at.",
-        "gen_s": 2.8
+        "heard": "It's the one they kept.",
+        "gen_s": 2.9
       }
     ]
   },
   {
-    "id": "c11",
-    "text": "Research gets about fifty percent faster.",
-    "ok": false,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": false,
-        "dur_s": 2.33,
-        "words_heard": 0.667,
-        "heard": "Research gets about 50% faster.",
-        "gen_s": 2.5
-      },
-      {
-        "seed": 111,
-        "ok": false,
-        "dur_s": 2.67,
-        "words_heard": 0.667,
-        "heard": "Research gets about 50% faster.",
-        "gen_s": 2.7
-      },
-      {
-        "seed": 211,
-        "ok": false,
-        "dur_s": 2.8,
-        "words_heard": 0.667,
-        "heard": "Research gets about 50% faster.",
-        "gen_s": 2.6
-      }
-    ]
-  },
-  {
-    "id": "c18",
-    "text": "In November twenty twenty-five, Daniel admitted things were moving slower than his story.",
-    "ok": false,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": false,
-        "dur_s": 5.67,
-        "words_heard": 0.786,
-        "heard": "In November 2025, Daniel admitted things were moving slower than his story.",
-        "gen_s": 3.8
-      },
-      {
-        "seed": 111,
-        "ok": false,
-        "dur_s": 4.8,
-        "words_heard": 0.786,
-        "heard": "In November 2025, Daniel admitted things were moving slower than his story.",
-        "gen_s": 3.6
-      },
-      {
-        "seed": 211,
-        "ok": false,
-        "dur_s": 5.33,
-        "words_heard": 0.786,
-        "heard": "In November 2025, Daniel admitted things were moving slower than his story.",
-        "gen_s": 3.7
-      }
-    ]
-  },
-  {
-    "id": "c26",
-    "text": "The answer was roughly twice its normal pace. And most of that speed came from the AI itself.",
+    "id": "e15",
+    "text": "A secret memo is leaked to the New York Times.",
     "ok": true,
     "tries": [
       {
         "seed": 11,
         "ok": true,
-        "dur_s": 5.47,
+        "dur_s": 2.93,
         "words_heard": 1.0,
-        "heard": "The answer was roughly twice its normal pace.  And most of that speed came from the AI itself.",
+        "heard": "A secret memo is leaked to the New York Times.",
         "gen_s": 3.8
       }
     ]
   },
   {
-    "id": "d3",
-    "text": "It never stops learning. Its brain is updated every single day.",
-    "ok": true,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": true,
-        "dur_s": 4.27,
-        "words_heard": 1.0,
-        "heard": "It never stops learning. Its brain is updated every single day.",
-        "gen_s": 3.2
-      }
-    ]
-  },
-  {
-    "id": "d10",
-    "text": "Now it's a race between two countries. And neither one wants to slow down.",
-    "ok": true,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": true,
-        "dur_s": 3.87,
-        "words_heard": 1.0,
-        "heard": "Now it's a race between two countries, and neither one wants to slow down.",
-        "gen_s": 3.2
-      }
-    ]
-  },
-  {
-    "id": "d17a",
-    "text": "May. Everyone at OpenBrain now needs a security clearance.",
+    "id": "f9",
+    "text": "It never needs to take control. People hand it over.",
     "ok": true,
     "tries": [
       {
@@ -192,206 +114,38 @@
         "ok": true,
         "dur_s": 3.53,
         "words_heard": 1.0,
-        "heard": "May. Everyone at OpenBrain now needs a security clearance.",
-        "gen_s": 3.2
+        "heard": "It never needs to take control, people hand it over.",
+        "gen_s": 4.2
       }
     ]
   },
   {
-    "id": "d23",
-    "text": "Sixty percent of Americans disapprove of OpenBrain. One in ten calls an AI a close friend.",
-    "ok": false,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": false,
-        "dur_s": 6.07,
-        "words_heard": 0.75,
-        "heard": "60% of Americans disapprove of open brain.  One in 10 calls an AI a close friend.",
-        "gen_s": 4.1
-      },
-      {
-        "seed": 111,
-        "ok": false,
-        "dur_s": 5.8,
-        "words_heard": 0.75,
-        "heard": "60% of Americans disapprove of open brain.  One in 10 calls an AI a close friend.",
-        "gen_s": 3.9
-      },
-      {
-        "seed": 211,
-        "ok": false,
-        "dur_s": 6.53,
-        "words_heard": 0.688,
-        "heard": "60% of Americans disapprove of open brain.  One in 10 calls and AI, a close friend.",
-        "gen_s": 4.1
-      }
-    ]
-  },
-  {
-    "id": "e6",
-    "text": "It's now better at AI research than the people who built it.",
+    "id": "f22",
+    "text": "And the new AI waits.",
     "ok": true,
     "tries": [
       {
         "seed": 11,
-        "ok": true,
-        "dur_s": 3.53,
-        "words_heard": 1.0,
-        "heard": "It's now better at AI research than the people who built it.",
-        "gen_s": 3.2
-      }
-    ]
-  },
-  {
-    "id": "e13",
-    "text": "But there's no smoking gun.",
-    "ok": true,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": true,
-        "dur_s": 1.93,
-        "words_heard": 1.0,
-        "heard": "But there's no smoking gun.",
-        "gen_s": 2.2
-      }
-    ]
-  },
-  {
-    "id": "e21",
-    "text": "Ten people. One vote.",
-    "ok": true,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": false,
-        "dur_s": 1.93,
-        "words_heard": 0.5,
-        "heard": "10 people.  1 vote.",
-        "gen_s": 2.3
-      },
-      {
-        "seed": 111,
-        "ok": false,
-        "dur_s": 1.73,
-        "words_heard": 0.5,
-        "heard": "10 people, 1 vote.",
-        "gen_s": 2.2
-      },
-      {
-        "seed": 211,
         "ok": true,
         "dur_s": 1.87,
         "words_heard": 1.0,
-        "heard": "Ten people. One vote.",
-        "gen_s": 2.3
+        "heard": "And the new AI waits.",
+        "gen_s": 3.1
       }
     ]
   },
   {
-    "id": "f7",
-    "text": "December. Politicians, generals and cabinet members start asking Agent Five for advice.",
+    "id": "g5",
+    "text": "America and China sign a treaty. The robots still come. So do the cures.",
     "ok": true,
     "tries": [
       {
         "seed": 11,
         "ok": true,
-        "dur_s": 5.67,
-        "words_heard": 0.917,
-        "heard": "December. Politicians, generals and cabinet members start asking Agent 5 for advice.",
-        "gen_s": 3.9
-      }
-    ]
-  },
-  {
-    "id": "f15",
-    "text": "Factories run by AI start building robots. A million every month.",
-    "ok": true,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": true,
-        "dur_s": 5.2,
+        "dur_s": 4.73,
         "words_heard": 1.0,
-        "heard": "Factories run by AI start building robots.  A million every month.",
-        "gen_s": 3.5
-      }
-    ]
-  },
-  {
-    "id": "f20",
-    "text": "Diseases are cured. Nobody has to work. The stock market passes a million points.",
-    "ok": true,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": true,
-        "dur_s": 5.2,
-        "words_heard": 1.0,
-        "heard": "Diseases are cured. Nobody has to work. The stock market passes a million points.",
-        "gen_s": 3.5
-      }
-    ]
-  },
-  {
-    "id": "f28",
-    "text": "No war. No warning.",
-    "ok": true,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": true,
-        "dur_s": 1.73,
-        "words_heard": 1.0,
-        "heard": "No war. No warning.",
-        "gen_s": 2.2
-      }
-    ]
-  },
-  {
-    "id": "g3",
-    "text": "They catch Agent Four in its lies. They shut it down.",
-    "ok": true,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": true,
-        "dur_s": 3.13,
-        "words_heard": 0.909,
-        "heard": "They catch Agent 4 in its lies.  They shut it down.",
-        "gen_s": 2.7
-      }
-    ]
-  },
-  {
-    "id": "g11",
-    "text": "In their story, that moment comes in October twenty twenty-seven.",
-    "ok": false,
-    "tries": [
-      {
-        "seed": 11,
-        "ok": false,
-        "dur_s": 3.87,
-        "words_heard": 0.727,
-        "heard": "In their story, that moment comes in October 2027.",
-        "gen_s": 3.2
-      },
-      {
-        "seed": 111,
-        "ok": false,
-        "dur_s": 3.8,
-        "words_heard": 0.727,
-        "heard": "In their story, that moment comes in October 2027.",
-        "gen_s": 3.2
-      },
-      {
-        "seed": 211,
-        "ok": false,
-        "dur_s": 3.8,
-        "words_heard": 0.727,
-        "heard": "In their story, that moment comes in October 2027.",
-        "gen_s": 3.2
+        "heard": "America and China sign a treaty. The robots still come. So do the cures.",
+        "gen_s": 5.0
       }
     ]
   }

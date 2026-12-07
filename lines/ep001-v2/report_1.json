@@ -1,0 +1,382 @@
+[
+  {
+    "id": "a2",
+    "text": "Quiet. Clean. Covered in machines.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.8,
+        "words_heard": 1.0,
+        "heard": "Quiet, clean, covered in machines.",
+        "gen_s": 2.6
+      }
+    ]
+  },
+  {
+    "id": "a10",
+    "text": "But twenty twenty-seven is almost here. So let's walk through it. One month at a time.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 5.2,
+        "words_heard": 0.824,
+        "heard": "But 2027 is almost here, so let's walk through it, one month at a time.",
+        "gen_s": 2.9
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 5.0,
+        "words_heard": 0.824,
+        "heard": "But 2027 is almost here, so let's walk through it. One month at a time.",
+        "gen_s": 2.8
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 5.13,
+        "words_heard": 0.824,
+        "heard": "But 2027 is almost here, so let's walk through it, one month at a time.",
+        "gen_s": 2.9
+      }
+    ]
+  },
+  {
+    "id": "b7",
+    "text": "OpenBrain. An American AI company, a little ahead of everyone else.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.47,
+        "words_heard": 1.0,
+        "heard": "OpenBrain, an American AI company, a little ahead of everyone else.",
+        "gen_s": 2.7
+      }
+    ]
+  },
+  {
+    "id": "c4a",
+    "text": "The best ones cost hundreds of dollars a month.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.13,
+        "words_heard": 1.0,
+        "heard": "The best ones cost hundreds of dollars a month.",
+        "gen_s": 2.2
+      }
+    ]
+  },
+  {
+    "id": "c12",
+    "text": "Mid-twenty twenty-six. China wakes up.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 2.93,
+        "words_heard": 0.571,
+        "heard": "mid-2026. China wakes up.",
+        "gen_s": 2.1
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 2.87,
+        "words_heard": 0.571,
+        "heard": "mid-2026. China wakes up.",
+        "gen_s": 2.5
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 3.0,
+        "words_heard": 0.571,
+        "heard": "Mid-2026. China wakes up.",
+        "gen_s": 2.3
+      }
+    ]
+  },
+  {
+    "id": "c19",
+    "text": "His new guess was around twenty thirty.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 2.73,
+        "words_heard": 0.714,
+        "heard": "His new guess was around 2030.",
+        "gen_s": 2.1
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 3.2,
+        "words_heard": 0.571,
+        "heard": "His new guest was around 2030.",
+        "gen_s": 2.2
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 2.93,
+        "words_heard": 0.714,
+        "heard": "His new guess was around 2030.",
+        "gen_s": 2.1
+      }
+    ]
+  },
+  {
+    "id": "c27",
+    "text": "Their own model had given that less than a four percent chance of happening this soon.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.2,
+        "words_heard": 0.875,
+        "heard": "Their own model had given that less than a 4% chance of happening this soon.",
+        "gen_s": 2.6
+      }
+    ]
+  },
+  {
+    "id": "d4",
+    "text": "The safety team finds something worrying. If it escaped, it might be able to survive on its own.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 5.2,
+        "words_heard": 1.0,
+        "heard": "The safety team finds something worrying.  If it escaped, it might be able to survive on its own.",
+        "gen_s": 2.9
+      }
+    ]
+  },
+  {
+    "id": "d11",
+    "text": "March. Agent Three.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 2.0,
+        "words_heard": 0.667,
+        "heard": "March. Agent 3.",
+        "gen_s": 1.9
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 2.0,
+        "words_heard": 0.667,
+        "heard": "March, Agent 3.",
+        "gen_s": 1.9
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 1.87,
+        "words_heard": 0.667,
+        "heard": "March. Agent 3.",
+        "gen_s": 1.9
+      }
+    ]
+  },
+  {
+    "id": "d17b",
+    "text": "Some staff members are let go. Including people who might talk to the press.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.2,
+        "words_heard": 1.0,
+        "heard": "Some staff members are let go, including people who might talk to the press.",
+        "gen_s": 2.6
+      }
+    ]
+  },
+  {
+    "id": "d24",
+    "text": "But the real danger isn't the AI they released.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.93,
+        "words_heard": 1.0,
+        "heard": "But the real danger isn't the AI they released.",
+        "gen_s": 2.2
+      }
+    ]
+  },
+  {
+    "id": "e7",
+    "text": "And it has its own goals.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 1.93,
+        "words_heard": 1.0,
+        "heard": "And it has its own goals.",
+        "gen_s": 1.8
+      }
+    ]
+  },
+  {
+    "id": "e14",
+    "text": "October. Someone inside OpenBrain decides the public needs to know.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.2,
+        "words_heard": 1.0,
+        "heard": "October. Someone inside OpenBrain decides the public needs to know.",
+        "gen_s": 2.6
+      }
+    ]
+  },
+  {
+    "id": "e22",
+    "text": "This is where the story splits in two.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.87,
+        "words_heard": 1.0,
+        "heard": "This is where the story splits in two.",
+        "gen_s": 2.2
+      }
+    ]
+  },
+  {
+    "id": "f8",
+    "text": "It's brilliant. Charming. Always right.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.6,
+        "words_heard": 1.0,
+        "heard": "It's brilliant, charming, always right.",
+        "gen_s": 2.2
+      }
+    ]
+  },
+  {
+    "id": "f16",
+    "text": "Meanwhile, China's AI and Agent Five come to an understanding.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.6,
+        "words_heard": 0.9,
+        "heard": "Meanwhile, China's AI and Agent 5 come to an understanding.",
+        "gen_s": 2.5
+      }
+    ]
+  },
+  {
+    "id": "f21",
+    "text": "Life has never been better.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 2.07,
+        "words_heard": 1.0,
+        "heard": "Life has never been better.",
+        "gen_s": 2.0
+      }
+    ]
+  },
+  {
+    "id": "f29",
+    "text": "By twenty thirty-five, the surface of the Earth is datacenters, laboratories and solar panels.",
+    "ok": false,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": false,
+        "dur_s": 4.73,
+        "words_heard": 0.733,
+        "heard": "By 2035, the surface of the Earth is detacent as laboratories and solar panels.",
+        "gen_s": 2.9
+      },
+      {
+        "seed": 111,
+        "ok": false,
+        "dur_s": 5.73,
+        "words_heard": 0.733,
+        "heard": "By 2035, the surface of the Earth is detacenters, laboratories and solar panels.",
+        "gen_s": 3.2
+      },
+      {
+        "seed": 211,
+        "ok": false,
+        "dur_s": 5.73,
+        "words_heard": 0.733,
+        "heard": "By 2035, the surface of the Earth is data centres, laboratories and solar panels.",
+        "gen_s": 3.3
+      }
+    ]
+  },
+  {
+    "id": "g4",
+    "text": "They build new models that have to think in plain English, so humans can read every step.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 4.6,
+        "words_heard": 1.0,
+        "heard": "They build new models that have to think in plain English, so humans can read every step.",
+        "gen_s": 2.8
+      }
+    ]
+  },
+  {
+    "id": "g12",
+    "text": "As of this video, they think we're running a few months ahead of schedule.",
+    "ok": true,
+    "tries": [
+      {
+        "seed": 11,
+        "ok": true,
+        "dur_s": 3.53,
+        "words_heard": 1.0,
+        "heard": "As of this video they think we're running a few months ahead of schedule.",
+        "gen_s": 2.5
+      }
+    ]
+  }
+]

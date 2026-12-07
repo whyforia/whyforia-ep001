@@ -219,7 +219,7 @@ def room(ctx, t, temp, floor_y=820, window=True):
     ctx.close_path()
     rgba(ctx, mix(p["mid"], INK, 0.3))
     ctx.fill()
-    cx, cy = 1000, 150
+    cx, cy = 1790, 110
     circle(ctx, cx, cy, 46)
     rgba(ctx, WHITE, 0.9)
     ctx.fill_preserve()

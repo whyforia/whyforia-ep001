@@ -1036,8 +1036,8 @@ def d14(ctx, t, d, alt):
         # a crowd of coders typing at blur speed
         for r in range(3):
             for c in range(7):
-                p = COD if (r + c) % 2 else RES
-                p.draw(ctx, t * 4 + r + c, 160 + c * 260 + (r % 2) * 120, 620 + r * 150, facing=1, action="type")
+                p = Person("coder" if (r + c) % 2 else "researcher", seed=200 + r * 7 + c, scale=0.42)
+                p.draw(ctx, t * 4 + r + c, 160 + c * 260 + (r % 2) * 120, 560 + r * 190, facing=1, action="type")
     big_label(ctx, t, "x30 SPEED", 1400, 200, 110, AI, at=0.7)
 
 
@@ -1532,11 +1532,16 @@ def e20(ctx, t, d, alt):
         CEO.draw(ctx, t, 1200, 960, facing=-1, action="shrug")
         GEN.draw(ctx, t, 1440, 960, facing=-1, action="talk")
         if alt:
-            # a race finish line with China's car closing in (moving right, facing right)
-            x = 300 + 500 * clamp(t / d)
-            rrect(ctx, x - 90, 640, 180, 60, 18)
+            # China's car closing in from the left (moving right, facing right), speed lines behind it
+            x = 200 + 600 * clamp(t / d)
+            rrect(ctx, x - 110, 660, 220, 70, 20)
             fillstroke(ctx, CN, 6)
-    big_label(ctx, t, "UNCLEAR" if not alt else "CHINA WINS?", 1200, 220, 110, WHITE, at=0.4)
+            for kx in (-60, 70):
+                circle(ctx, x + kx, 735, 24)
+                fillstroke(ctx, INK, 3)
+            for j in range(3):
+                line(ctx, [(x - 150 - j * 30, 680 + j * 18), (x - 230 - j * 30, 680 + j * 18)], 5, WHITE, 0.6)
+    big_label(ctx, t, "UNCLEAR" if not alt else "CHINA WINS?", 700 if alt else 1200, 300, 110, WHITE, at=0.4)
 
 
 @shot("e21")
@@ -2153,15 +2158,15 @@ def g7(ctx, t, d, alt):
     with cam(ctx, t, d, 1.0, 1.2, (960, 540), (960, 500)) if not alt else cam(ctx, t, d, 1.2, 1.0, (960, 600)):
         room(ctx, t, 0.75, window=False)
         # a small table, a handful of people, an enormous glowing control panel behind them
-        rrect(ctx, 260, 160, 1400, 420, 20)
+        rrect(ctx, 160, 60, 1600, 330, 20)
         fillstroke(ctx, hexc("1E2A46"), 8)
-        for k in range(14):
+        for k in range(16):
             on = math.sin(t * 3 + k) > 0
-            circle(ctx, 340 + k * 95, 370, 24)
+            circle(ctx, 240 + k * 96, 225, 24)
             rgba(ctx, AI if on else AI_DIM)
             ctx.fill()
-        for k, p in enumerate((CEO, POL, GEN, RES)):
-            p.draw(ctx, t, 560 + k * 270, 1000, facing=1 if k < 2 else -1, action="idle", look=(0, -1))
+        for k, kind in enumerate(("ceo", "politician", "general", "researcher")):
+            Person(kind, seed=210 + k, scale=0.62).draw(ctx, t, 600 + k * 240, 1000, facing=1 if k < 2 else -1, action="idle", look=(0, -1))
 
 
 @shot("g8")

@@ -37,59 +37,21 @@ GAPS = {
 LEAD_IN = 1.6     # music alone before the first word
 TAIL = 6.0        # after the last word
 
-# ------------------------------------------------------------------ cue plan: line id -> layer targets (0..1)
-# layers: hum, pulse, tick, eye2, eye3, data, warm, toy ; "bpm" and "rate" set the pulse tempo / data speed
-CUES = {
-    "a1": dict(hum=.75, eye2=.7, pulse=0, tick=0, data=0, warm=0, toy=0, eye3=0),
-    "a4": dict(hum=.5, pulse=.5, bpm=66, tick=.3, eye2=.3, boom=1),
-    "a8": dict(eye2=.6, hum=.7),
-    "a10": dict(pulse=.55, bpm=70, tick=.35),
-    "b1": dict(hum=.4, pulse=.4, bpm=70, tick=.25, eye2=.15),
-    "b10": dict(eye2=.55, hum=.55),
-    "c1": dict(toy=.75, hum=.15, pulse=0, tick=0, eye2=0, whoosh=1),
-    "c5": dict(toy=0, hum=.5, pulse=.5, bpm=76, data=.25, rate=3, eye2=.2, whoosh=1),
-    "c12": dict(hum=.6, pulse=.55, bpm=80, eye2=.3),
-    "c14": dict(data=.3, rate=4),
-    "c17": dict(pulse=.25, tick=.45, data=0, hum=.35, eye2=0),
-    "c24": dict(pulse=.6, bpm=84, hum=.6, tick=.3, data=.35, rate=6, eye2=.35),
-    "c29": dict(pulse=.7, bpm=88),
-    "c31": dict(boom=1, cut_after=1),
-    "d1": dict(hum=.6, pulse=.65, bpm=92, tick=.35, data=.45, rate=8, eye2=.35, whoosh=1),
-    "d7": dict(pulse=.75, bpm=96, data=.5, rate=10),
-    "d11": dict(eye2=0, eye3=.5, whoosh=1),
-    "d15": dict(data=.3, rate=6, pulse=.55),
-    "d18": dict(data=.55, rate=14, pulse=.7, bpm=98),
-    "d21": dict(data=.35, rate=9),
-    "d25": dict(boom=1, cut_before=1),
-    "e1": dict(hum=.7, pulse=.75, bpm=100, tick=.4, eye3=.55, data=.3, rate=10, whoosh=1),
-    "e3": dict(eye3=.75, pulse=.8, bpm=104, boom=1),
-    "e14": dict(pulse=.7, bpm=108, data=.45, rate=12),
-    "e21": dict(pulse=.85, bpm=112, tick=.6),
-    "e22": dict(riser=1, cut_after=1),
-    "f1": dict(boom=1, hum=.7, pulse=.7, bpm=106, eye3=.5, tick=.35, data=0),
-    "f3": dict(eye3=.7, hum=.8),
-    "f7": dict(pulse=.55, bpm=100, eye3=.4),
-    "f10": dict(pulse=.4, tick=.55, eye3=.3),
-    "f12": dict(warm=.6, pulse=.3, bpm=96, tick=.15, eye3=.15, hum=.3, whoosh=1),
-    "f16": dict(warm=.2, eye3=.45),
-    "f17a": dict(warm=0, pulse=.75, bpm=112, hum=.7, tick=.4),
-    "f18": dict(pulse=.5, bpm=100),
-    "f20": dict(warm=.7, pulse=.25, eye3=.1, hum=.25, tick=0),
-    "f22": dict(warm=0, pulse=0, tick=.65, hum=.3, eye3=.35),
-    "f24": dict(pulse=.85, bpm=118, hum=.85, eye3=.55, tick=.4),
-    "f26": dict(cut_after=1),
-    "f27": dict(boom=1),
-    "f29": dict(hum=.5, eye3=.7, pulse=0, tick=0),
-    "f31": dict(cut_after=1),
-    "g1": dict(hum=.3, warm=.35, pulse=.3, bpm=72, tick=0, eye3=0, eye2=0, whoosh=1),
-    "g7": dict(warm=0, eye2=.45, hum=.4),
-    "g9": dict(pulse=.5, bpm=80, tick=.5, hum=.5, eye2=.3),
-    "g14": dict(pulse=.6, bpm=84, tick=.6),
-    "g17": dict(boom=1, end=1),
-}
-LAYERS = ("hum", "pulse", "tick", "eye2", "eye3", "data", "warm", "toy")
-RAMP = 1.6
-CUT_RAMP = 0.12
+# ------------------------------------------------------------------ music: only a few short, quiet moments
+# Owner, 8 Dec 2026: no music under the whole video, no bell motif, never two pieces at once.
+# Each moment = (first line, last line, layers {name: level}); fades in ~3 s, fades out ~4.5 s,
+# ends exactly with its last line. Moments never overlap (checked below). Everything else: voice only.
+MOMENTS = [
+    ("a1", "a3", dict(hum=.55)),                 # the quiet world of 2035
+    ("e3", "e7", dict(hum=.5, pulse=.35)),       # Agent-4 arrives, a slow heartbeat
+    ("f12", "f14", dict(warm=.45)),              # "life has never been better" (ironic warmth)
+    ("f26", "f28", dict(hum=.6)),                # the ending
+    ("g16", "g17", dict(warm=.35)),              # out
+]
+BOOMS = ["e22", "f27"]                           # two low hits, nothing else
+LAYERS = ("hum", "pulse", "warm")
+FADE_IN, FADE_OUT = 3.0, 4.5
+PULSE_BPM = 64
 
 # ------------------------------------------------------------------ place the voice
 def load(path):
@@ -115,103 +77,43 @@ for l, st, a in placed:
     i = int(st * SR)
     voice[i:i + len(a)] += a
 
-# ------------------------------------------------------------------ automation from cues
+# ------------------------------------------------------------------ gains from the moments
 start_of = {l["id"]: st for l, st, _ in placed}
 end_of = {l["id"]: st + len(a) / SR for l, st, a in placed}
-events = {k: [(0.0, 0.0)] for k in LAYERS}
-bpm_pts, rate_pts = [(0.0, 66.0)], [(0.0, 0.0)]
-shots = []
-for lid, c in CUES.items():
-    st = start_of[lid] - (0.5 if lid != "a1" else LEAD_IN)
-    for k in LAYERS:
-        if k in c:
-            events[k].append((max(0.0, st), float(c[k])))
-    if "bpm" in c:
-        bpm_pts.append((st, float(c["bpm"])))
-    if "rate" in c:
-        rate_pts.append((st, float(c["rate"])))
-    if c.get("boom"):
-        shots.append((start_of[lid] - 0.05, "boom"))
-    if c.get("whoosh"):
-        shots.append((start_of[lid] - 0.35, "whoosh"))
-    if c.get("riser"):
-        shots.append((end_of[lid] + 0.2, "riser"))
-    if c.get("cut_after"):
-        for k in LAYERS:
-            events[k].append((end_of[lid] + 0.05, ("cut", 0.0)))
-    if c.get("cut_before"):
-        for k in LAYERS:
-            events[k].append((start_of[lid] - 1.0, ("cut", 0.0)))
-    if c.get("end"):
-        for k in LAYERS:
-            events[k].append((end_of[lid] + 1.0, ("fade", 0.0)))
-
 tt = np.arange(N) / SR
-
-
-def curve(ev):
-    ev = sorted(ev, key=lambda e: e[0])
-    g = np.zeros(N, np.float32)
-    cur = 0.0
-    for j, (st, v) in enumerate(ev):
-        ramp, val = RAMP, v
-        if isinstance(v, tuple):
-            ramp = CUT_RAMP if v[0] == "cut" else 4.5
-            val = v[1]
-        i0 = int(st * SR)
-        i1 = min(N, i0 + int(ramp * SR))
-        i2 = int(ev[j + 1][0] * SR) if j + 1 < len(ev) else N
-        if i0 >= N:
-            break
-        g[i0:i1] = np.linspace(cur, val, i1 - i0, dtype=np.float32) if i1 > i0 else val
-        g[i1:max(i1, i2)] = val
-        cur = val
-    return g
-
-
-gains = {k: curve(events[k]) for k in LAYERS}
-
-
-def step_fn(pts):
-    pts = sorted(pts)
-    ts = np.array([p[0] for p in pts])
-    vs = np.array([p[1] for p in pts])
-    return lambda x: float(vs[max(0, np.searchsorted(ts, x, side="right") - 1)])
-
-
-bpm_at, rate_at = step_fn(bpm_pts), step_fn(rate_pts)
-beats = S.beat_times(total, bpm_at)
-layers = {
-    "hum": S.hum(total),
-    "pulse": S.heartbeat(total, beats),
-    "tick": S.tick(total, beats),
-    "eye2": S.eye(total, octave=2),
-    "eye3": S.eye(total, every=1.8, octave=3),
-    "data": S.data(total, rate_at),
-    "warm": S.warm(total),
-    "toy": S.toy(total),
-}
+gains = {k: np.zeros(N, np.float32) for k in LAYERS}
+spans = []
+for first, last, lv in MOMENTS:
+    t0 = max(0.0, start_of[first] - (LEAD_IN if first == "a1" else 1.0))
+    t1 = end_of[last] + 0.6
+    spans.append((t0, t1 + FADE_OUT))
+    shape = np.clip((tt - t0) / FADE_IN, 0, 1) * np.clip((t1 + FADE_OUT - tt) / FADE_OUT, 0, 1)
+    shape = (np.sin(shape * np.pi / 2) ** 2).astype(np.float32)
+    for k, v in lv.items():
+        gains[k] = np.maximum(gains[k], shape * v)
+spans.sort()
+for (a0, a1_), (b0, b1) in zip(spans, spans[1:]):
+    assert b0 >= a1_ + 2.0, f"music moments overlap: {a0:.1f}-{a1_:.1f} and {b0:.1f}-{b1:.1f}"
+beats = S.beat_times(total, lambda x: PULSE_BPM)
+layers = {"hum": S.hum(total), "pulse": S.heartbeat(total, beats), "warm": S.warm(total)}
 music = np.zeros(N, np.float32)
 for k in LAYERS:
     x = layers[k][:N]
     music[:len(x)] += x * gains[k][:len(x)]
-for ts, kind in shots:
-    if kind == "riser":
-        nxt = min([v for v in start_of.values() if v > ts] or [ts + 4.0])
-        s = S.riser(max(1.0, nxt - ts - 0.05))
-    else:
-        s = {"boom": S.boom, "whoosh": S.whoosh}[kind]()
-    i = max(0, int(ts * SR))
-    m = min(len(s), N - i)
-    music[i:i + m] += s[:m] * (0.9 if kind == "boom" else 0.6)
+for lid in BOOMS:
+    sh = S.boom()
+    i = max(0, int((start_of[lid] - 0.05) * SR))
+    m = min(len(sh), N - i)
+    music[i:i + m] += sh[:m] * 0.6
+print("music moments:", ", ".join(f"{a:.0f}-{b:.0f}s" for a, b in spans), f"= {sum(b - a for a, b in spans):.0f} s of {total:.0f} s")
 
 # ------------------------------------------------------------------ duck the music under the voice
 env = np.abs(voice)
 win = int(0.08 * SR)
 env = np.convolve(env, np.ones(win) / win, mode="same")
 env = np.convolve((env > 0.01).astype(np.float32), np.ones(int(0.25 * SR)) / int(0.25 * SR), mode="same")
-duck = 1.0 - 0.55 * np.clip(env, 0, 1)            # ~ -7 dB while he speaks
-music_level = 10 ** (-9 / 20)                      # music bus sits ~9 dB under the voice before ducking
+duck = 1.0 - 0.5 * np.clip(env, 0, 1)             # ~ -6 dB while he speaks
+music_level = 10 ** (-17 / 20)                     # discreet: ~-23 dB under the voice while he speaks
 mix = voice + music * duck * music_level
 
 # stereo: voice centre, music slightly wide (Haas on the eye/data layers is overkill; a tiny delay is enough)
@@ -251,6 +153,6 @@ for l, st, a in placed:
     sec = l["id"][0]
     s0 = tl["sections"].setdefault(sec, [item["start"], item["end"]])
     s0[1] = item["end"]
-tl["cues"] = {k: {kk: vv for kk, vv in v.items()} for k, v in CUES.items()}
+tl["cues"] = {f: {"to": l, **lv} for f, l, lv in MOMENTS}
 json.dump(tl, open(tl_path, "w"), indent=1)
 print(f"total {total:.1f} s ({total/60:.2f} min), {len(placed)} lines")

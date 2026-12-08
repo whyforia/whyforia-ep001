@@ -380,8 +380,8 @@ class Person:
         elif action == "point":
             aF, elbowF = 1.75 + 0.05 * math.sin(t * 3), 0.05
         elif action == "arms_up" or action == "cheer":
-            w = 0.2 * math.sin(t * (6 if action == "cheer" else 2))
-            aF, aB, elbowF, elbowB = 2.9 + w, 2.8 - w, 0.1, 0.1
+            w = 0.18 * math.sin(t * (6 if action == "cheer" else 2))
+            aF, aB, elbowF, elbowB = 2.45 + w, -2.45 - w, 0.25, -0.25   # a V over the head, not hands on head
         elif action == "head_hands":
             aF, aB, elbowF, elbowB = 2.5, 2.4, 2.2, 2.2
         elif action == "shrug":

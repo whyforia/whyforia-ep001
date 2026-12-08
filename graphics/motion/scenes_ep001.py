@@ -37,6 +37,10 @@ COD = Person("coder", seed=7, skin=hexc("F1C9A5"))
 SPY = Person("spy", seed=8, skin=hexc("D9A77F"))
 DC = Person("deepcent", seed=9, skin=hexc("EAC6A0"))
 AUTH = [Person("author", seed=20 + k, skin=Person.SKINS[k]) for k in range(5)]
+for _k, _c in enumerate(("4A5568", "6B4E9B", "2F7D6B", "A0522D", "3D5A80")):
+    AUTH[_k].L["body"] = hexc(_c)
+AUTH[1].L["hair_style"], AUTH[3].L["hair_style"] = "bob", "bun"
+AUTH[2].L["glasses"] = True
 PROT = [Person("protester", seed=30 + k, skin=Person.SKINS[k % 5]) for k in range(6)]
 
 
@@ -440,7 +444,7 @@ def c6(ctx, t, d, alt):
         # one tiny box vs a wall of a thousand boxes
         rrect(ctx, 240, 520, 40, 40, 4)
         fillstroke(ctx, hexc("C9D3E6"), 4)
-        text(ctx, "GPT-4", 260, 610, WHITE, align="center", face="Space Mono", size=26)
+        text(ctx, "GPT-4", 260, 620, WHITE, align="center", face="Bebas Neue", size=60, bold=False)
         fillk = clamp(t / (d * 0.8))
         n = int(1000 * fillk)
         for i in range(n):
@@ -911,8 +915,10 @@ def d6(ctx, t, d, alt):
         sky(ctx, t, 0.8, stars=0.4)
         city(ctx, t, 0.8, seed=11, lit=0.3)
         # a shadow on a rooftop with a laptop glowing (the spy), facing the city
-        SPY.draw(ctx, t, 1400, 420, facing=-1, action="type", look=(-1, 0.4))
-        glow(ctx, 1330, 330, 120, AI, 0.4)
+        rrect(ctx, 1180, 760, 520, 400, 8)
+        fillstroke(ctx, hexc("2A3550"), 6)
+        Person("spy", seed=8, scale=0.7).draw(ctx, t, 1420, 760, facing=-1, action="type", look=(-1, 0.4))
+        glow(ctx, 1330, 640, 120, AI, 0.4)
 
 
 @shot("d7")
@@ -1367,7 +1373,7 @@ def e8(ctx, t, d, alt):
             ctx.close_path()
             rgba(ctx, col)
             ctx.fill()
-            text(ctx, lab, 940, -60 if k else 80, col, face="Bebas Neue", size=60, bold=False)
+            text(ctx, lab, 700, -40 if k else 80, col, face="Bebas Neue", size=70, bold=False)
             ctx.restore()
 
 
@@ -1541,7 +1547,7 @@ def e20(ctx, t, d, alt):
                 fillstroke(ctx, INK, 3)
             for j in range(3):
                 line(ctx, [(x - 150 - j * 30, 680 + j * 18), (x - 230 - j * 30, 680 + j * 18)], 5, WHITE, 0.6)
-    big_label(ctx, t, "UNCLEAR" if not alt else "CHINA WINS?", 700 if alt else 1200, 300, 110, WHITE, at=0.4)
+    big_label(ctx, t, "UNCLEAR" if not alt else "CHINA WINS?", 560, 240, 110, WHITE, at=0.4)
 
 
 @shot("e21")
@@ -1985,8 +1991,12 @@ def f25(ctx, t, d, alt):
 @shot("f26")
 def f26(ctx, t, d, alt):
     void(ctx, t, 1.0, col=hexc("070B16"), particles=False)
-    with cam(ctx, t, d, 1.0, 1.4, (960, 540), (960, 470)):
-        agent(ctx, t, "C", 960, 540, 0.9, alert=0.6)
+    with cam(ctx, t, d, 1.0, 1.25, (960, 600), (960, 520)):
+        ground(ctx, 1.0, 900)
+        k = clamp(t / d)
+        agent(ctx, t, "C", 960, 300, 0.7, alert=k)
+        glow(ctx, 960, 300, 420, ALARM, 0.25 * k)
+        Person("everyday", seed=401, scale=0.45).draw(ctx, t, 960, 900, facing=1, action="idle", look=(0, -1), fear=k)
 
 
 @shot("f27")
@@ -2041,26 +2051,23 @@ def f31(ctx, t, d, alt):
 # ======================================================================== G  ending two + the fork
 @shot("g1")
 def g1(ctx, t, d, alt):
-    with cam(ctx, t, d, 1.15, 1.0, (960, 600)):
-        sky(ctx, t, 0.6)
-        ground(ctx, 0.6, 860)
-        # back at the fork: this time the camera turns to the gold branch
+    with cam(ctx, t, d, 1.0, 1.12, (960, 600), (960, 540)):
+        sky(ctx, t, 0.5)
+        circle(ctx, 960, 760, 160 + 20 * math.sin(t))
+        rgba(ctx, GOLD, 0.9)
+        ctx.fill()
+        glow(ctx, 960, 760, 500, GOLD, 0.3)
+        ground(ctx, 0.5, 760)
         ctx.new_path()
-        ctx.move_to(860, 1080)
-        ctx.line_to(940, 860)
-        ctx.line_to(980, 860)
-        ctx.line_to(1060, 1080)
+        ctx.move_to(560, 1080)
+        ctx.line_to(940, 760)
+        ctx.line_to(980, 760)
+        ctx.line_to(1360, 1080)
         ctx.close_path()
-        fillstroke(ctx, hexc("3A4A6E"), 5)
-        for sgn, col in ((-1, GOLD), (1, AI)):
-            ctx.new_path()
-            ctx.move_to(950, 860)
-            ctx.line_to(960 + sgn * 420, 640)
-            ctx.line_to(960 + sgn * 470, 640)
-            ctx.line_to(970, 860)
-            ctx.close_path()
-            fillstroke(ctx, hexc("3A4A6E"), 5)
-            glow(ctx, 960 + sgn * 440, 600, 160, col, 0.4 if sgn < 0 else 0.1)
+        fillstroke(ctx, hexc("C9A06B"), 5)
+        for k in range(6):
+            u = ((k / 6) + t * 0.2) % 1
+            line(ctx, [(960, 760 + u * 320), (960, 760 + u * 320 + 6 + 24 * u)], 4 + 8 * u, WHITE)
 
 
 @shot("g2")
@@ -2098,7 +2105,7 @@ def g3b(ctx, t, d, alt):
         room(ctx, t, 0.55, window=False)
         # outside researchers walk in from the left (facing right)
         for k in range(5):
-            walk(Person("researcher" if k % 2 else "author", seed=160 + k), ctx, t, d, -200 - k * 150, 500 + k * 220, 940)
+            walk(Person("researcher" if k % 2 else "author", seed=160 + k, scale=0.8), ctx, t, d, -200 - k * 260, 400 + k * 260, 940)
         agent(ctx, t, 4, 1650, 560, 0.45)
 
 
@@ -2148,8 +2155,8 @@ def g6(ctx, t, d, alt):
         clouds(ctx, t, 0.2, 200)
         ground(ctx, 0.2, 880)
         for k in range(6):
-            Person(["everyday", "coder", "researcher", "protester", "author", "politician"][k], seed=180 + k).draw(
-                ctx, t, 220 + k * 300, 880, facing=1 if k % 2 else -1, action="cheer" if k % 3 == 0 else "idle", look=(0, -0.5))
+            Person(["everyday", "coder", "researcher", "protester", "author", "politician"][k], seed=180 + k, scale=0.72).draw(
+                ctx, t, 220 + k * 300, 900, facing=1 if k % 2 else -1, action="cheer" if k % 3 == 0 else "idle", look=(0, -0.5))
     big_label(ctx, t, "HUMANITY SURVIVES", 960, 220, 110, GOLD, at=0.3)
 
 
@@ -2173,18 +2180,22 @@ def g7(ctx, t, d, alt):
 def g8(ctx, t, d, alt):
     with cam(ctx, t, d, 1.0, 1.08):
         void(ctx, t, 0.75, col=hexc("26324E"))
-        # a hand holding a key, the fingers slowly closing around it
-        k = ease_in_out(clamp(t / d))
-        rrect(ctx, 820, 460, 280, 80, 30)
-        fillstroke(ctx, GOLD, 6)
-        for j in range(4):
-            ctx.save()
-            ctx.translate(800 + j * 70, 600)
-            ctx.rotate(-1.2 * k)
-            rrect(ctx, -26, -180, 52, 200, 26)
-            fillstroke(ctx, hexc("D9A77F"), 6)
-            ctx.restore()
-    big_label(ctx, t, "?", 1400, 560, 300, WHITE, at=0.6)
+        # a big padlock; the key turns back and forth, never decides
+        rrect(ctx, 760, 440, 400, 340, 40)
+        fillstroke(ctx, GOLD, 8)
+        ctx.new_path()
+        ctx.arc(960, 440, 130, math.pi, TAU)
+        outline(ctx, 40, 1, hexc("C9D3E6"))
+        ctx.stroke()
+        ctx.save()
+        ctx.translate(960, 610)
+        ctx.rotate(0.6 * math.sin(t * 1.4))
+        circle(ctx, 0, -10, 26)
+        fillstroke(ctx, INK, 4)
+        rrect(ctx, -8, -10, 16, 160, 6)
+        fillstroke(ctx, hexc("C9D3E6"), 4)
+        ctx.restore()
+    big_label(ctx, t, "?", 1400, 620, 300, WHITE, at=0.6)
 
 
 @shot("g9")
@@ -2213,8 +2224,8 @@ def g10(ctx, t, d, alt):
         ctx.close_path()
         fillstroke(ctx, hexc("3A4A6E"), 5)
         # a small group stands right at the fork, looking left and right
-        for k, p in enumerate((CEO, POL, RES)):
-            p.draw(ctx, t, 880 + k * 80, 900, facing=1 if math.sin(t * 1.5 + k) > 0 else -1, action="think", look=(math.sin(t * 1.5 + k), 0))
+        for k, kind in enumerate(("ceo", "politician", "researcher")):
+            Person(kind, seed=220 + k, scale=0.72).draw(ctx, t, 720 + k * 240, 900, facing=1 if math.sin(t * 1.5 + k) > 0 else -1, action="think", look=(math.sin(t * 1.5 + k), 0))
 
 
 @shot("g11")
@@ -2244,8 +2255,8 @@ def g13(ctx, t, d, alt):
         fillstroke(ctx, WHITE, 8)
         a = math.pi * 1.5 + 0.9 * math.sin(t * 2.2)
         line(ctx, [(960, 680), (960 + 280 * math.cos(a), 680 + 280 * math.sin(a))], 12, ALARM)
-        text(ctx, "SOONER", 720, 560, INK, align="center", face="Bebas Neue", size=60, bold=False)
-        text(ctx, "LATER", 1200, 560, INK, align="center", face="Bebas Neue", size=60, bold=False)
+        text(ctx, "SOONER", 520, 470, WHITE, align="center", face="Bebas Neue", size=70, bold=False)
+        text(ctx, "LATER", 1400, 470, WHITE, align="center", face="Bebas Neue", size=70, bold=False)
 
 
 @shot("g14")
@@ -2260,7 +2271,7 @@ def g14(ctx, t, d, alt):
                 circle(ctx, x, 520, 16)
                 fillstroke(ctx, ALARM if s == "OCT 27" else WHITE, 5)
                 text(ctx, s, x, 600, INK, align="center", face="Bebas Neue", size=54, bold=False)
-        AUTH[2].draw(ctx, t, 1500, 1000, facing=-1, action="point", look=(-1, -1))
+        Person("author", seed=233, scale=0.7).draw(ctx, t, 1820, 1040, facing=-1, action="point", look=(-1, -1))
 
 
 @shot("g15")
@@ -2287,12 +2298,14 @@ def g16(ctx, t, d, alt):
     with cam(ctx, t, d, 1.0, 1.15):
         void(ctx, t, 0.7)
         calendar_page(ctx, t, 960, 520, "Dec", 2026, tear=0.0, scale=0.9, col=hexc("4A5568"))
-        # one finger reaches for the page (from the right)
-        ctx.save()
-        ctx.translate(1500 - 200 * clamp(t / d), 560)
-        rrect(ctx, 0, -30, 300, 60, 30)
-        fillstroke(ctx, hexc("D9A77F"), 6)
-        ctx.restore()
+        # the page's corner lifts in a draught, again and again
+        lift = 0.5 + 0.5 * math.sin(t * 3)
+        ctx.new_path()
+        ctx.move_to(1122, 709)
+        ctx.line_to(1122 - 70 * lift, 709)
+        ctx.line_to(1122, 709 - 70 * lift)
+        ctx.close_path()
+        fillstroke(ctx, hexc("DDE3EE"), 5)
 
 
 @shot("g17")

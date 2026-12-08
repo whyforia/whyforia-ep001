@@ -54,20 +54,23 @@ def cut(l, a, b):
 
 def wrap(fn, alt):
     from kit27 import vignette
-    if alt < 2:
+    if alt == 0:
         def plain(ctx, t, d):
-            fn(ctx, t, d, alt=bool(alt))
+            fn(ctx, t, d, alt=False)
             ctx.identity_matrix()
             ctx.scale(engine.SCALE, engine.SCALE)
             vignette(ctx)
         return plain
 
+    # every second framing is a real re-frame: a tighter shot on a different part of the picture
+    off = {1: (-220, 60), 2: (240, -40)}.get(alt, (0, 0))
+
     def reframed(ctx, t, d):
         ctx.save()
         ctx.translate(engine.W / 2, engine.H / 2)
-        z = 1.18 + 0.04 * t / max(d, 0.1)
+        z = 1.28 + 0.05 * t / max(d, 0.1)
         ctx.scale(z, z)
-        ctx.translate(-engine.W / 2 - 120, -engine.H / 2 + 40)
+        ctx.translate(-engine.W / 2 + off[0], -engine.H / 2 + off[1])
         fn(ctx, t, d, alt=True)
         ctx.restore()
         ctx.identity_matrix()

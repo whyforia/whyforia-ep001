@@ -115,7 +115,7 @@ for k in range(10):
     kind = ["politician", "ceo", "researcher", "author", "politician"][k % 5]
     up = k < 6
     Person(kind, seed=60 + k, scale=0.5).draw(c, T, 160 + k * 178, 1060, facing=1 if k < 5 else -1,
-                                              action="vote" if up else "shrug", look=(0, -1), fear=0.0 if up else 0.7)
+                                              action="vote" if up else "head_hands", look=(0, -1) if up else (0, 1), fear=0.0 if up else 0.9)
 stroke_text(c, "6 TO 4", 960, 680, 260, ALARM, align="center")
 stroke_text(c, "IT'S ALMOST 2027", 960, 160, 120, WHITE, align="center")
 vignette(c, 0.4)
@@ -127,7 +127,7 @@ sky(c, T, 0.25)
 solar_field(c, T, 0.25, y0=620, rows=6)
 dome_building(c, T, 1450, 640, s=1.4)
 for k in range(4):
-    drone(c, T + k, 300 + k * 380, 200 + 40 * (k % 2), s=0.9, facing=1)
+    drone(c, T + k, 260 + k * 420, 330 + 40 * (k % 2), s=0.8, facing=1)
 Person("everyday", seed=401, scale=0.85).draw(c, T, 330, 1060, facing=1, action="idle", look=(1, -0.5), fear=0.6)
 stroke_text(c, "2035. NO PEOPLE.", 1100, 1010, 150, WHITE, align="center")
 stroke_text(c, "IT'S ALMOST 2027", 1100, 170, 110, GOLD, align="center")
@@ -138,8 +138,8 @@ s, c = canvas()
 bg(c, hexc("07101F"), hexc("020409"))
 agent_swarm(c, T, 4, 9, 4, 260, 170, 175, 0.42, seed=4)
 glow(c, 960, 520, 700, AI, 0.3)
-Person("researcher", seed=3, scale=0.85).draw(c, T, 960, 1060, facing=1, action="head_hands", look=(0, -1), fear=1.0)
-stroke_text(c, "IT'S ALMOST 2027", 960, 960, 150, WHITE, align="center")
+Person("researcher", seed=3, scale=0.62).draw(c, T, 960, 860, facing=1, action="head_hands", look=(0, -1), fear=1.0)
+stroke_text(c, "IT'S ALMOST 2027", 960, 1030, 150, WHITE, align="center")
 vignette(c, 0.5)
 pg = save(s, "ep001_thumb_G.png")
 

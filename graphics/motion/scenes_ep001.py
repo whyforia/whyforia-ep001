@@ -1547,7 +1547,7 @@ def e20(ctx, t, d, alt):
                 fillstroke(ctx, INK, 3)
             for j in range(3):
                 line(ctx, [(x - 150 - j * 30, 680 + j * 18), (x - 230 - j * 30, 680 + j * 18)], 5, WHITE, 0.6)
-    big_label(ctx, t, "UNCLEAR" if not alt else "CHINA WINS?", 560, 240, 110, WHITE, at=0.4)
+    big_label(ctx, t, "UNCLEAR" if not alt else "CHINA WINS?", 720, 240, 110, WHITE, at=0.4)
 
 
 @shot("e21")
@@ -2081,7 +2081,7 @@ def g2(ctx, t, d, alt):
             col = GOLD if k < 6 else ALARM
             circle(ctx, 640 + (k % 5) * 160, 400 + (k // 5) * 180, 50)
             fillstroke(ctx, col if on else hexc("3A4A6E"), 6)
-    big_label(ctx, t, "6 - 4" if not alt else "SLOW DOWN", 960, 900, 150, GOLD, at=0.8 if not alt else 0.2)
+    big_label(ctx, t, "6 - 4" if not alt else "SLOW DOWN", 960, 820, 150, GOLD, at=0.8 if not alt else 0.2)
 
 
 @shot("g3a")
@@ -2157,7 +2157,7 @@ def g6(ctx, t, d, alt):
         for k in range(6):
             Person(["everyday", "coder", "researcher", "protester", "author", "politician"][k], seed=180 + k, scale=0.72).draw(
                 ctx, t, 220 + k * 300, 900, facing=1 if k % 2 else -1, action="cheer" if k % 3 == 0 else "idle", look=(0, -0.5))
-    big_label(ctx, t, "HUMANITY SURVIVES", 960, 220, 110, GOLD, at=0.3)
+    big_label(ctx, t, "HUMANITY SURVIVES", 960, 300, 110, INK, at=0.3)
 
 
 @shot("g7")

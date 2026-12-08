@@ -9,6 +9,9 @@ on:
         default: sound/ep001/ep001_lines.json
       only:
         default: ""
+      mix:
+        description: "true = check the lines as heard in the final mix (renders:audio/ep001_audio.m4a)"
+        default: "false"
 permissions:
   contents: write
 jobs:
@@ -29,9 +32,25 @@ jobs:
         with:
           path: ~/.cache/huggingface
           key: whisper-large-v3-medium-en-v1
-      - run: |
+      - if: inputs.mix != 'true'
+        run: |
           git fetch -q --depth 1 origin voice-tests
           mkdir -p vo && git archive FETCH_HEAD "${{ inputs.dir }}" | tar -x -C vo
+      - if: inputs.mix == 'true'
+        run: |
+          (for i in 1 2 3; do timeout 240 sudo apt-get update -qq && timeout 240 sudo apt-get install -y -qq ffmpeg > /dev/null && break; sleep 10; done)
+          git fetch -q --depth 1 origin renders
+          git show FETCH_HEAD:audio/ep001_audio.m4a > /tmp/mix.m4a
+          git show FETCH_HEAD:audio/ep001_full.timeline.json > /tmp/tl.json
+          mkdir -p "vo/${{ inputs.dir }}"
+          python3 - <<'PY'
+          import json, subprocess
+          tl = json.load(open("/tmp/tl.json"))
+          for l in tl["lines"]:
+              s = max(0, l["start"] - 0.12); d = l["end"] - l["start"] + 0.24
+              subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{s:.3f}", "-t", f"{d:.3f}", "-i", "/tmp/mix.m4a",
+                              "-ac", "1", "-ar", "16000", f"vo/${{ inputs.dir }}/{l['id']}.wav"], check=True)
+          PY
       - env:
           PARTS: "6"
           PART: ${{ matrix.part }}

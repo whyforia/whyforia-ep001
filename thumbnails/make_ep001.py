@@ -6,7 +6,7 @@ os.environ.setdefault("WHY_SCALE", "1")
 import cairo
 import engine
 from engine import text
-from kit27 import (INK, WHITE, AI, ALARM, GOLD, hexc, glow, circle, fillstroke, line, Person, agent,
+from kit27 import (INK, WHITE, AI, ALARM, GOLD, hexc, glow, circle, fillstroke, line, Person, agent, sky,
                    calendar_page, datacenter_bg, void, city, vignette, rrect)
 
 OUT = os.path.join(os.path.dirname(__file__), "ep001")
@@ -90,6 +90,69 @@ Person("everyday", seed=401, scale=0.8).draw(c, T, 960, 1050, facing=1, action="
 stroke_text(c, "ONLY 2 ENDINGS", 960, 200, 170, WHITE, align="center")
 vignette(c, 0.45)
 pc = save(s, "ep001_thumb_C.png")
+
+
+# ---- round 2 (owner, 8 Dec 09:58): more options, same story, different hooks
+from kit27 import room, newspaper, solar_field, dome_building, drone, server_rack, agent_swarm
+
+# D: the 2026 page tears off and the AI eye is behind it
+s, c = canvas()
+bg(c, hexc("0E1730"), hexc("04070E"))
+glow(c, 1180, 500, 700, AI, 0.6)
+agent(c, T, 4, 1180, 560, size=1.7, look=(-1, 0.2), alert=0.3)
+calendar_page(c, T, 560, 520, "Dec", 2026, tear=0.35, scale=1.15, col=ALARM)
+Person("everyday", seed=31, scale=0.7).draw(c, T, 300, 1050, facing=1, action="cower", look=(1, -1), fear=1.0)
+stroke_text(c, "IT'S ALMOST 2027", 960, 190, 170, WHITE, align="center")
+vignette(c, 0.45)
+pd = save(s, "ep001_thumb_D.png")
+
+# E: the vote - ten hands, 6 to 4, a red "KEEP GOING"
+s, c = canvas()
+bg(c, hexc("1D1530"), hexc("080611"))
+glow(c, 960, 340, 600, ALARM, 0.35)
+agent(c, T, 4, 960, 300, size=1.0, look=(0, 1), alert=0.6)
+for k in range(10):
+    kind = ["politician", "ceo", "researcher", "author", "politician"][k % 5]
+    up = k < 6
+    Person(kind, seed=60 + k, scale=0.5).draw(c, T, 160 + k * 178, 1060, facing=1 if k < 5 else -1,
+                                              action="vote" if up else "shrug", look=(0, -1), fear=0.0 if up else 0.7)
+stroke_text(c, "6 TO 4", 960, 680, 260, ALARM, align="center")
+stroke_text(c, "IT'S ALMOST 2027", 960, 160, 120, WHITE, align="center")
+vignette(c, 0.4)
+pe = save(s, "ep001_thumb_E.png")
+
+# F: the quiet world of 2035 - solar fields, domes, no people; one last human looks at it
+s, c = canvas()
+sky(c, T, 0.25)
+solar_field(c, T, 0.25, y0=620, rows=6)
+dome_building(c, T, 1450, 640, s=1.4)
+for k in range(4):
+    drone(c, T + k, 300 + k * 380, 200 + 40 * (k % 2), s=0.9, facing=1)
+Person("everyday", seed=401, scale=0.85).draw(c, T, 330, 1060, facing=1, action="idle", look=(1, -0.5), fear=0.6)
+stroke_text(c, "2035. NO PEOPLE.", 1100, 1010, 150, WHITE, align="center")
+stroke_text(c, "IT'S ALMOST 2027", 1100, 170, 110, GOLD, align="center")
+pf = save(s, "ep001_thumb_F.png")
+
+# G: a wall of copies - 300,000 eyes, one small researcher in front
+s, c = canvas()
+bg(c, hexc("07101F"), hexc("020409"))
+agent_swarm(c, T, 4, 9, 4, 260, 170, 175, 0.42, seed=4)
+glow(c, 960, 520, 700, AI, 0.3)
+Person("researcher", seed=3, scale=0.85).draw(c, T, 960, 1060, facing=1, action="head_hands", look=(0, -1), fear=1.0)
+stroke_text(c, "IT'S ALMOST 2027", 960, 960, 150, WHITE, align="center")
+vignette(c, 0.5)
+pg = save(s, "ep001_thumb_G.png")
+
+prev2 = cairo.ImageSurface(cairo.FORMAT_RGB24, 2 * 640 + 30, 2 * 360 + 30)
+p2 = cairo.Context(prev2)
+p2.set_source_rgb(0.95, 0.95, 0.95); p2.paint()
+for i, p in enumerate((pd, pe, pf, pg)):
+    im = cairo.ImageSurface.create_from_png(p)
+    p2.save(); p2.translate(10 + (i % 2) * 650, 10 + (i // 2) * 370); p2.scale(0.5, 0.5)
+    p2.set_source_surface(im, 0, 0); p2.paint(); p2.restore()
+    p2.set_source_rgb(1, 0.85, 0.2); p2.select_font_face("Sans", 0, 1); p2.set_font_size(30)
+    p2.move_to(20 + (i % 2) * 650, 45 + (i // 2) * 370); p2.show_text("DEFG"[i])
+prev2.write_to_png(os.path.join(OUT, "ep001_thumbs_preview_2.png"))
 
 # side-by-side preview at phone size
 prev = cairo.ImageSurface(cairo.FORMAT_RGB24, 3 * 420 + 40, 236 + 20)

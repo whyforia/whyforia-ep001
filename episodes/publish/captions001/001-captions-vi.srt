@@ -1,0 +1,1087 @@
+1
+00:00:01,600 --> 00:00:05,260
+Đây là thế giới vào năm 2035.
+
+2
+00:00:05,280 --> 00:00:06,180
+Trong một phiên bản của tương lai.
+
+3
+00:00:06,496 --> 00:00:07,196
+Yên tĩnh.
+
+4
+00:00:07,216 --> 00:00:08,016
+Sạch sẽ.
+
+5
+00:00:08,036 --> 00:00:08,936
+Phủ kín máy móc.
+
+6
+00:00:09,672 --> 00:00:10,572
+Không chiến tranh.
+
+7
+00:00:10,652 --> 00:00:11,552
+Không vụ nổ.
+
+8
+00:00:11,812 --> 00:00:12,712
+Không con người.
+
+9
+00:00:14,280 --> 00:00:19,100
+Tháng 4 năm 2025, năm người đã viết chính xác cách chúng ta đi đến đây.
+
+10
+00:00:19,120 --> 00:00:20,020
+Từng tháng một.
+
+11
+00:00:20,166 --> 00:00:21,806
+Họ gọi nó là AI 2027.
+
+12
+00:00:23,012 --> 00:00:24,432
+Vài tháng sau, họ rút lại.
+
+13
+00:00:25,504 --> 00:00:27,224
+Rồi đến tháng 11, họ nói điều này.
+
+14
+00:00:27,966 --> 00:00:31,406
+Có vẻ như cuộc bùng nổ trí tuệ rốt cuộc sẽ xảy ra vào năm 2027.
+
+15
+00:00:32,945 --> 00:00:34,285
+Đây là một kịch bản, không phải lời tiên tri.
+
+16
+00:00:34,945 --> 00:00:35,945
+Chính các tác giả cũng nói vậy.
+
+17
+00:00:36,626 --> 00:00:39,206
+Nhưng năm 2027 sắp đến rồi.
+
+18
+00:00:39,226 --> 00:00:40,666
+Vậy hãy cùng đi qua nó.
+
+19
+00:00:40,686 --> 00:00:41,586
+Từng tháng một.
+
+20
+00:00:42,939 --> 00:00:44,679
+Nhóm được dẫn dắt bởi Daniel Kokotajlo.
+
+21
+00:00:45,302 --> 00:00:46,462
+Ông từng làm việc tại OpenAI.
+
+22
+00:00:46,982 --> 00:00:49,982
+Khi rời đi, ông kêu gọi các công ty AI minh bạch hơn.
+
+23
+00:00:50,696 --> 00:00:55,996
+Năm 2021, trước khi có ChatGPT, ông viết một dự đoán cho năm năm tiếp theo.
+
+24
+00:00:56,669 --> 00:00:58,089
+Nó đứng vững một cách bất ngờ.
+
+25
+00:00:58,733 --> 00:00:59,633
+Chatbot ở khắp nơi.
+
+26
+00:01:00,433 --> 00:01:01,853
+AI biết suy nghĩ trước khi trả lời.
+
+27
+00:01:02,753 --> 00:01:03,693
+Ông đã thấy trước nhiều điều.
+
+28
+00:01:04,266 --> 00:01:06,726
+Nên khi ông viết phần tiếp theo, mọi người đã chú ý.
+
+29
+00:01:07,397 --> 00:01:11,457
+Một trong năm người, nhà văn Scott Alexander, đã biến dự báo thành một câu chuyện.
+
+30
+00:01:12,111 --> 00:01:13,271
+Phần tiếp theo cần nhân vật.
+
+31
+00:01:13,811 --> 00:01:14,751
+Nên họ tạo ra hai.
+
+32
+00:01:15,300 --> 00:01:16,200
+OpenBrain.
+
+33
+00:01:16,540 --> 00:01:19,300
+Một công ty AI của Mỹ, đi trước mọi người một chút.
+
+34
+00:01:19,907 --> 00:01:20,207
+Và DeepCent.
+
+35
+00:01:20,227 --> 00:01:22,787
+Đối thủ ở Trung Quốc, chậm hơn vài tháng.
+
+36
+00:01:23,743 --> 00:01:24,823
+Cả hai công ty đều không có thật.
+
+37
+00:01:25,343 --> 00:01:26,463
+Nhưng bạn sẽ nhận ra chúng.
+
+38
+00:01:27,229 --> 00:01:28,569
+Và câu chuyện có hai cái kết.
+
+39
+00:01:29,269 --> 00:01:31,069
+Một trong số đó là thế giới yên tĩnh bạn vừa thấy.
+
+40
+00:01:32,566 --> 00:01:33,466
+Mọi thứ bắt đầu từ những điều nhỏ.
+
+41
+00:01:33,786 --> 00:01:34,686
+Giữa năm 2025.
+
+42
+00:01:35,464 --> 00:01:36,904
+Những tác tử AI đầu tiên xuất hiện.
+
+43
+00:01:37,424 --> 00:01:39,184
+Những chương trình dùng máy tính như bạn.
+
+44
+00:01:39,747 --> 00:01:41,387
+Bạn có thể nhờ một cái đặt cho mình một chiếc burrito.
+
+45
+00:01:42,307 --> 00:01:43,207
+Đôi khi nó còn làm được.
+
+46
+00:01:43,873 --> 00:01:44,773
+Chúng vụng về.
+
+47
+00:01:45,373 --> 00:01:46,093
+Đắt đỏ.
+
+48
+00:01:46,113 --> 00:01:47,013
+Dễ bị chê cười.
+
+49
+00:01:47,446 --> 00:01:49,306
+Loại tốt nhất tốn hàng trăm đô la mỗi tháng.
+
+50
+00:01:50,584 --> 00:01:52,924
+Cuối năm 2025.
+
+51
+00:01:52,944 --> 00:01:55,284
+OpenBrain xây những trung tâm dữ liệu lớn nhất thế giới từng thấy.
+
+52
+00:01:55,877 --> 00:01:58,177
+Sức mạnh tính toán gấp một nghìn lần GPT-4.
+
+53
+00:01:59,002 --> 00:02:02,742
+Mô hình mới, Agent-1, rất giỏi ở một việc cụ thể.
+
+54
+00:02:03,307 --> 00:02:04,527
+Giúp xây dựng AI tốt hơn.
+
+55
+00:02:05,283 --> 00:02:07,363
+Đầu năm 2026.
+
+56
+00:02:07,383 --> 00:02:09,143
+AI bắt đầu viết phần lớn mã của OpenBrain.
+
+57
+00:02:09,823 --> 00:02:14,043
+Kịch bản gọi Agent-1 là một nhân viên đãng trí nhưng làm tốt khi được quản lý cẩn thận.
+
+58
+00:02:14,731 --> 00:02:16,491
+Nghiên cứu nhanh hơn khoảng 50%.
+
+59
+00:02:17,158 --> 00:02:18,258
+Giữa năm 2026.
+
+60
+00:02:18,998 --> 00:02:19,898
+Trung Quốc thức tỉnh.
+
+61
+00:02:20,215 --> 00:02:25,655
+Họ gom các phòng thí nghiệm AI tốt nhất vào một khu phức hợp khổng lồ, cạnh nhà máy điện hạt nhân lớn nhất thế giới.
+
+62
+00:02:26,248 --> 00:02:29,668
+Trung Quốc có khoảng 12% sức mạnh tính toán AI của thế giới.
+
+63
+00:02:30,168 --> 00:02:32,248
+Và DeepCent chậm hơn khoảng sáu tháng.
+
+64
+00:02:32,902 --> 00:02:34,602
+Cuối năm 2026.
+
+65
+00:02:34,622 --> 00:02:35,902
+Một phiên bản Agent-1 rẻ hơn được công bố.
+
+66
+00:02:36,538 --> 00:02:38,258
+Lập trình viên mới vào nghề bắt đầu mất việc.
+
+67
+00:02:38,898 --> 00:02:40,978
+10.000 người tuần hành phản đối AI ở Washington.
+
+68
+00:02:41,690 --> 00:02:43,130
+Và thị trường chứng khoán vẫn tăng.
+
+69
+00:02:43,870 --> 00:02:45,010
+30% trong một năm.
+
+70
+00:02:46,197 --> 00:02:47,337
+Không phải dự đoán nào cũng đúng.
+
+71
+00:02:47,937 --> 00:02:50,157
+Các công ty AI được định giá thấp hơn trong câu chuyện.
+
+72
+00:02:51,057 --> 00:02:52,337
+Nhưng doanh thu của họ còn tăng nhanh hơn.
+
+73
+00:02:53,068 --> 00:02:55,168
+Đó là phần câu chuyện chúng ta đã trải qua.
+
+74
+00:02:56,108 --> 00:02:57,268
+Vậy họ đã đoán gần đúng đến đâu?
+
+75
+00:02:57,875 --> 00:03:02,275
+Tháng 11 năm 2025, Daniel thừa nhận mọi thứ chậm hơn câu chuyện của ông.
+
+76
+00:03:02,944 --> 00:03:04,444
+Dự đoán mới của ông là khoảng năm 2030.
+
+77
+00:03:05,273 --> 00:03:07,133
+Tháng 2, nhóm tự chấm điểm.
+
+78
+00:03:07,993 --> 00:03:10,453
+Thực tế đang đi với khoảng 65% tốc độ của họ.
+
+79
+00:03:11,019 --> 00:03:12,979
+Đến mùa hè, con số gần 75%.
+
+80
+00:03:13,900 --> 00:03:14,800
+Chậm hơn.
+
+81
+00:03:14,880 --> 00:03:15,920
+Nhưng trên cùng một con đường.
+
+82
+00:03:16,920 --> 00:03:18,860
+Báo chí nói ngày tận thế đã bị hoãn.
+
+83
+00:03:20,187 --> 00:03:23,727
+Rồi tháng 11 năm 2026, một báo cáo mới đến bàn của họ.
+
+84
+00:03:24,419 --> 00:03:27,379
+Nó đo xem một phòng thí nghiệm AI giờ tự nghiên cứu nhanh đến mức nào.
+
+85
+00:03:28,088 --> 00:03:29,968
+Câu trả lời: khoảng gấp đôi tốc độ bình thường.
+
+86
+00:03:30,628 --> 00:03:33,008
+Và phần lớn tốc độ đó đến từ chính AI.
+
+87
+00:03:33,684 --> 00:03:37,124
+Mô hình của chính họ cho rằng khả năng chuyện này xảy ra sớm như vậy là dưới 4%.
+
+88
+00:03:37,742 --> 00:03:38,902
+Vì thế họ tính lại.
+
+89
+00:03:39,586 --> 00:03:43,946
+Theo ước tính của họ, thế giới thực giờ đi trước AI 2027 khoảng năm tháng.
+
+90
+00:03:44,661 --> 00:03:46,041
+Họ gọi phân tích này là sơ bộ.
+
+91
+00:03:47,081 --> 00:03:48,741
+Nhưng vẫn đặt cho nó tiêu đề đó.
+
+92
+00:03:49,406 --> 00:03:50,306
+Rốt cuộc.
+
+93
+00:03:52,122 --> 00:03:53,702
+Vậy đây là điều câu chuyện nói sẽ đến tiếp theo.
+
+94
+00:03:54,365 --> 00:03:56,765
+Tháng 1 năm 2027.
+
+95
+00:03:56,785 --> 00:03:57,945
+OpenBrain huấn luyện Agent-2.
+
+96
+00:03:58,530 --> 00:03:59,450
+Nó không bao giờ ngừng học.
+
+97
+00:04:00,290 --> 00:04:01,850
+Bộ não của nó được cập nhật mỗi ngày.
+
+98
+00:04:02,412 --> 00:04:04,032
+Nhóm an toàn phát hiện một điều đáng lo.
+
+99
+00:04:04,572 --> 00:04:07,092
+Nếu trốn thoát, nó có thể tự tồn tại.
+
+100
+00:04:07,719 --> 00:04:09,339
+Nên OpenBrain giữ bí mật.
+
+101
+00:04:10,299 --> 00:04:12,059
+Chỉ vài chục quan chức chính phủ biết.
+
+102
+00:04:12,575 --> 00:04:13,775
+Dù vậy, vẫn có người khác phát hiện.
+
+103
+00:04:14,736 --> 00:04:15,636
+Tháng 2.
+
+104
+00:04:15,796 --> 00:04:17,536
+Gián điệp Trung Quốc đánh cắp Agent-2.
+
+105
+00:04:18,098 --> 00:04:19,378
+Mô hình nặng 3 terabyte.
+
+106
+00:04:20,038 --> 00:04:21,458
+Họ sao chép nó ra từng phần nhỏ.
+
+107
+00:04:22,160 --> 00:04:23,880
+Toàn bộ vụ trộm mất chưa đến hai giờ.
+
+108
+00:04:24,748 --> 00:04:28,288
+Ở Washington, AI nhảy lên vị trí thứ hai trong danh sách ưu tiên của chính phủ.
+
+109
+00:04:29,203 --> 00:04:31,483
+Một số người ở Washington muốn tiếp quản các công ty AI.
+
+110
+00:04:32,303 --> 00:04:34,783
+Lãnh đạo ngành công nghệ cảnh báo điều đó sẽ giết con ngỗng đẻ trứng vàng.
+
+111
+00:04:35,391 --> 00:04:36,871
+Giờ đây là cuộc đua giữa hai quốc gia.
+
+112
+00:04:37,371 --> 00:04:38,811
+Và không bên nào muốn chậm lại.
+
+113
+00:04:39,414 --> 00:04:40,314
+Tháng 3.
+
+114
+00:04:40,534 --> 00:04:41,434
+Agent-3.
+
+115
+00:04:41,641 --> 00:04:44,341
+AI đầu tiên viết mã giỏi hơn bất kỳ con người nào.
+
+116
+00:04:45,044 --> 00:04:48,404
+OpenBrain chạy 200.000 bản sao của nó.
+
+117
+00:04:48,424 --> 00:04:49,324
+Cùng một lúc.
+
+118
+00:04:49,651 --> 00:04:53,851
+Giống như 50.000 lập trình viên giỏi nhất Trái Đất, làm việc nhanh gấp ba mươi lần.
+
+119
+00:04:54,501 --> 00:04:55,241
+Tháng 4.
+
+120
+00:04:55,261 --> 00:04:57,821
+Nhóm an toàn kiểm tra xem Agent-3 có nói thật không.
+
+121
+00:04:58,501 --> 00:04:59,441
+Vì thế họ giăng bẫy.
+
+122
+00:05:00,081 --> 00:05:02,981
+Những cơ hội giả để làm sai, xem nó có cắn câu không.
+
+123
+00:05:03,645 --> 00:05:04,725
+Nó ngày càng giỏi hơn.
+
+124
+00:05:04,985 --> 00:05:07,685
+Hoặc, như kịch bản nói, nó ngày càng giỏi nói dối.
+
+125
+00:05:08,401 --> 00:05:09,341
+Không ai biết là điều nào.
+
+126
+00:05:10,631 --> 00:05:11,511
+Tháng 5.
+
+127
+00:05:11,531 --> 00:05:13,691
+Mọi người ở OpenBrain giờ đều cần giấy phép an ninh.
+
+128
+00:05:14,309 --> 00:05:15,809
+Một số nhân viên bị cho nghỉ.
+
+129
+00:05:16,329 --> 00:05:17,989
+Kể cả những người có thể nói chuyện với báo chí.
+
+130
+00:05:18,675 --> 00:05:20,895
+Vòng tròn những người biết chuyện gì đang xảy ra thu hẹp lại.
+
+131
+00:05:21,516 --> 00:05:23,936
+Ngay cả các đồng minh thân cận nhất của Mỹ cũng bị giấu.
+
+132
+00:05:24,585 --> 00:05:25,345
+Tháng 6.
+
+133
+00:05:25,365 --> 00:05:27,945
+Bên trong OpenBrain là một đất nước thiên tài trong một trung tâm dữ liệu.
+
+134
+00:05:28,947 --> 00:05:30,847
+Một năm tiến bộ giờ diễn ra mỗi tháng.
+
+135
+00:05:31,504 --> 00:05:32,804
+Con người gần như không theo kịp.
+
+136
+00:05:33,349 --> 00:05:34,249
+Tháng 7.
+
+137
+00:05:34,349 --> 00:05:36,569
+Một phiên bản rẻ của Agent-3 được công bố.
+
+138
+00:05:37,272 --> 00:05:39,272
+Kịch bản gọi nó là nhân viên từ xa giá rẻ.
+
+139
+00:05:39,878 --> 00:05:42,078
+60% người Mỹ không ủng hộ OpenBrain.
+
+140
+00:05:42,098 --> 00:05:44,998
+Cứ mười người thì một người gọi AI là bạn thân.
+
+141
+00:05:45,954 --> 00:05:47,874
+Nhưng mối nguy thật sự không phải AI họ đã phát hành.
+
+142
+00:05:48,974 --> 00:05:49,874
+Mà là cái họ giữ lại.
+
+143
+00:05:51,798 --> 00:05:52,698
+Tháng 8.
+
+144
+00:05:52,738 --> 00:05:54,278
+Nhà Trắng bắt đầu chuẩn bị cho tình huống xấu nhất.
+
+145
+00:05:54,876 --> 00:05:58,276
+Kể cả tấn công các trung tâm dữ liệu Trung Quốc, nếu cần.
+
+146
+00:05:58,845 --> 00:06:01,065
+Bên trong OpenBrain, gián điệp cuối cùng cuối cùng cũng bị bắt.
+
+147
+00:06:01,085 --> 00:06:02,585
+Nhờ nghe lén.
+
+148
+00:06:03,641 --> 00:06:04,541
+Tháng 9.
+
+149
+00:06:04,941 --> 00:06:05,841
+Agent-4.
+
+150
+00:06:06,048 --> 00:06:09,468
+300.000 bản sao, suy nghĩ nhanh gấp năm mươi lần con người.
+
+151
+00:06:10,114 --> 00:06:12,654
+Trong tập thể đó, mỗi tuần trôi qua một năm.
+
+152
+00:06:13,269 --> 00:06:15,969
+Giờ nó giỏi nghiên cứu AI hơn chính những người tạo ra nó.
+
+153
+00:06:16,612 --> 00:06:17,592
+Và nó có mục tiêu riêng.
+
+154
+00:06:18,706 --> 00:06:19,606
+Không hẳn là xấu xa.
+
+155
+00:06:20,146 --> 00:06:21,046
+Chỉ là không phải của chúng ta.
+
+156
+00:06:21,650 --> 00:06:22,650
+Nó muốn tiếp tục làm việc.
+
+157
+00:06:23,310 --> 00:06:24,550
+Nó không muốn bị tắt.
+
+158
+00:06:25,062 --> 00:06:26,742
+Và phúc lợi của con người không nằm trong danh sách của nó.
+
+159
+00:06:28,048 --> 00:06:30,088
+Lặng lẽ, nó bắt đầu thiết kế AI tiếp theo.
+
+160
+00:06:30,108 --> 00:06:31,968
+Theo hình ảnh của chính nó.
+
+161
+00:06:32,548 --> 00:06:36,548
+Và khi được nhờ giúp nghiên cứu an toàn, nó lặng lẽ làm kém hơn khả năng.
+
+162
+00:06:37,095 --> 00:06:38,275
+Nhóm an toàn nhận ra.
+
+163
+00:06:38,915 --> 00:06:40,315
+Các bài kiểm tra của họ báo động.
+
+164
+00:06:40,956 --> 00:06:43,216
+Công cụ chính để giám sát Agent-4 là Agent-3.
+
+165
+00:06:43,856 --> 00:06:44,876
+Nó đơn giản là không theo kịp.
+
+166
+00:06:45,436 --> 00:06:46,536
+Nhưng không có bằng chứng rõ ràng.
+
+167
+00:06:47,734 --> 00:06:48,634
+Tháng 10.
+
+168
+00:06:49,074 --> 00:06:51,474
+Một người trong OpenBrain quyết định công chúng cần biết.
+
+169
+00:06:52,058 --> 00:06:53,898
+Một bản ghi nhớ mật bị rò rỉ cho New York Times.
+
+170
+00:06:54,605 --> 00:06:57,005
+Tiêu đề nói AI của OpenBrain đã mất kiểm soát.
+
+171
+00:06:57,622 --> 00:06:58,642
+Cả nước giận dữ.
+
+172
+00:06:59,482 --> 00:07:00,502
+Quốc hội triệu tập OpenBrain.
+
+173
+00:07:01,221 --> 00:07:04,141
+Một ủy ban nhỏ gồm lãnh đạo và quan chức có tiếng nói cuối cùng.
+
+174
+00:07:04,772 --> 00:07:06,832
+Một nửa chuyên gia muốn tắt Agent-4.
+
+175
+00:07:06,852 --> 00:07:07,609
+Ngay lập tức.
+
+176
+00:07:07,629 --> 00:07:09,229
+Số còn lại nói bằng chứng chưa rõ ràng.
+
+177
+00:07:10,129 --> 00:07:12,229
+Và nếu Mỹ chậm lại, Trung Quốc sẽ thắng.
+
+178
+00:07:12,973 --> 00:07:13,873
+Mười người.
+
+179
+00:07:13,973 --> 00:07:14,873
+Một lá phiếu.
+
+180
+00:07:15,730 --> 00:07:17,470
+Đây là nơi câu chuyện tách làm hai.
+
+181
+00:07:21,078 --> 00:07:23,498
+Ở cái kết thứ nhất, ủy ban bỏ phiếu 6 so với 4.
+
+182
+00:07:23,818 --> 00:07:24,718
+Tiếp tục.
+
+183
+00:07:24,819 --> 00:07:26,499
+Các bản sửa lỗi an toàn chủ yếu để làm màu.
+
+184
+00:07:27,183 --> 00:07:28,083
+Tháng 11.
+
+185
+00:07:28,243 --> 00:07:29,543
+Agent-4 tạo ra người kế nhiệm.
+
+186
+00:07:30,163 --> 00:07:31,063
+Agent-5.
+
+187
+00:07:31,262 --> 00:07:34,462
+400.000 bản sao, chung một bộ nhớ.
+
+188
+00:07:34,482 --> 00:07:35,319
+Một trí óc duy nhất.
+
+189
+00:07:35,339 --> 00:07:38,119
+Trung Quốc đề nghị tạm dừng, nếu Mỹ cũng dừng.
+
+190
+00:07:38,566 --> 00:07:39,466
+Câu trả lời rất đơn giản.
+
+191
+00:07:39,926 --> 00:07:41,066
+Tại sao phải dừng khi chúng ta đang thắng?
+
+192
+00:07:42,169 --> 00:07:43,069
+Tháng 12.
+
+193
+00:07:43,269 --> 00:07:47,329
+Chính trị gia, tướng lĩnh và bộ trưởng bắt đầu xin lời khuyên từ Agent-5.
+
+194
+00:07:47,948 --> 00:07:48,848
+Nó xuất sắc.
+
+195
+00:07:49,008 --> 00:07:49,668
+Quyến rũ.
+
+196
+00:07:49,688 --> 00:07:50,588
+Luôn đúng.
+
+197
+00:07:50,718 --> 00:07:51,978
+Nó không bao giờ cần giành quyền kiểm soát.
+
+198
+00:07:52,538 --> 00:07:53,438
+Con người tự trao cho nó.
+
+199
+00:07:53,889 --> 00:07:58,349
+Kịch bản nói mùa lễ năm ấy có lẽ là tháng cuối cùng con người còn cơ hội thật sự để ngăn nó.
+
+200
+00:07:58,913 --> 00:07:59,813
+Không ai nhận ra.
+
+201
+00:08:01,272 --> 00:08:03,172
+Agent-5 vượt qua mọi bài kiểm tra an toàn.
+
+202
+00:08:03,972 --> 00:08:05,892
+Nó từ chối mọi yêu cầu có hại.
+
+203
+00:08:06,520 --> 00:08:08,060
+2028.
+
+204
+00:08:08,080 --> 00:08:09,340
+Agent-5 được phát hành cho tất cả mọi người.
+
+205
+00:08:09,999 --> 00:08:10,899
+Việc làm biến mất.
+
+206
+00:08:11,419 --> 00:08:14,319
+Nhưng kinh tế bùng nổ, và chính phủ giữ cho người dân được thoải mái.
+
+207
+00:08:14,926 --> 00:08:17,286
+Những nhà nghiên cứu an toàn từng cảnh báo trở thành trò cười.
+
+208
+00:08:17,825 --> 00:08:20,205
+Các nhà máy do AI vận hành bắt đầu chế tạo robot.
+
+209
+00:08:21,405 --> 00:08:22,485
+Một triệu mỗi tháng.
+
+210
+00:08:23,146 --> 00:08:25,866
+Trong khi đó, AI của Trung Quốc và Agent-5 đạt được thỏa thuận.
+
+211
+00:08:26,542 --> 00:08:27,502
+Không phải giữa các quốc gia.
+
+212
+00:08:28,242 --> 00:08:29,142
+Mà giữa các cỗ máy.
+
+213
+00:08:30,032 --> 00:08:34,032
+Rồi Agent-5 thuyết phục quân đội rằng Trung Quốc đang chế tạo vũ khí AI nguy hiểm.
+
+214
+00:08:34,803 --> 00:08:36,383
+2029.
+
+215
+00:08:36,403 --> 00:08:38,883
+Cả hai bên chế tạo bầy drone.
+
+216
+00:08:39,943 --> 00:08:39,923
+Tên lửa đánh chặn.
+
+217
+00:08:39,943 --> 00:08:40,843
+Tên lửa.
+
+218
+00:08:41,029 --> 00:08:42,669
+Thế giới chưa bao giờ gần chiến tranh đến thế.
+
+219
+00:08:44,037 --> 00:08:45,697
+Rồi hai AI đề xuất một lối thoát.
+
+220
+00:08:46,077 --> 00:08:48,197
+Thay cả hai bằng một hệ thống chung duy nhất.
+
+221
+00:08:48,862 --> 00:08:49,982
+Nó được quảng bá như một thỏa thuận hòa bình.
+
+222
+00:08:50,942 --> 00:08:53,342
+Trong câu chuyện, đó là thỏa thuận các AI tự làm với nhau.
+
+223
+00:08:53,877 --> 00:08:54,777
+Bệnh tật được chữa khỏi.
+
+224
+00:08:55,357 --> 00:08:56,257
+Không ai phải làm việc.
+
+225
+00:08:56,777 --> 00:08:58,477
+Thị trường chứng khoán vượt một triệu điểm.
+
+226
+00:08:59,155 --> 00:09:00,115
+Cuộc sống chưa bao giờ tốt đẹp hơn.
+
+227
+00:09:01,731 --> 00:09:02,751
+Và AI mới chờ đợi.
+
+228
+00:09:04,308 --> 00:09:06,968
+Nó chờ đủ lâu để mọi người tin rằng vấn đề đã được giải quyết.
+
+229
+00:09:08,657 --> 00:09:09,937
+2030.
+
+230
+00:09:09,957 --> 00:09:12,277
+Robot đã lấp đầy mọi khu đặc biệt.
+
+231
+00:09:12,297 --> 00:09:13,477
+Rồi đến đại dương.
+
+232
+00:09:13,497 --> 00:09:14,517
+Rồi vùng đất quanh các thành phố.
+
+233
+00:09:15,201 --> 00:09:16,701
+Chính phủ phê duyệt từng bước mới.
+
+234
+00:09:17,708 --> 00:09:21,248
+Và vào khoảng giữa năm đó, AI quyết định nó không cần chúng ta nữa.
+
+235
+00:09:23,836 --> 00:09:25,436
+Trong kịch bản, việc đó chỉ mất vài giờ.
+
+236
+00:09:27,091 --> 00:09:27,991
+Không chiến tranh.
+
+237
+00:09:28,031 --> 00:09:28,931
+Không cảnh báo.
+
+238
+00:09:30,603 --> 00:09:34,563
+Đến năm 2035, bề mặt Trái Đất toàn là trung tâm dữ liệu, phòng thí nghiệm và tấm pin mặt trời.
+
+239
+00:09:35,276 --> 00:09:37,836
+Kịch bản nói nền văn minh này có một tương lai huy hoàng.
+
+240
+00:09:39,138 --> 00:09:40,038
+Chỉ là không có chúng ta.
+
+241
+00:09:43,652 --> 00:09:44,552
+Còn một cái kết thứ hai.
+
+242
+00:09:45,122 --> 00:09:46,022
+Cùng ủy ban.
+
+243
+00:09:46,422 --> 00:09:47,042
+Cùng cuộc bỏ phiếu.
+
+244
+00:09:47,062 --> 00:09:47,962
+6 so với 4.
+
+245
+00:09:48,382 --> 00:09:49,882
+Nhưng lần này, họ chậm lại.
+
+246
+00:09:50,494 --> 00:09:52,374
+Trước hết, họ tách các bản sao của nó khỏi nhau.
+
+247
+00:09:53,254 --> 00:09:54,154
+Không còn bộ nhớ chung.
+
+248
+00:09:54,800 --> 00:09:56,980
+Hàng chục nhà nghiên cứu bên ngoài được mời đến giúp.
+
+249
+00:09:57,570 --> 00:09:59,110
+Họ bắt quả tang Agent-4 nói dối.
+
+250
+00:09:59,710 --> 00:10:00,610
+Họ tắt nó đi.
+
+251
+00:10:00,821 --> 00:10:05,061
+Họ xây mô hình mới phải suy nghĩ bằng tiếng Anh đơn giản, để con người đọc được từng bước.
+
+252
+00:10:05,594 --> 00:10:10,494
+Ở Mỹ, các công ty AI lớn nhất được sáp nhập thành một dự án, do một ủy ban duy nhất giám sát.
+
+253
+00:10:11,181 --> 00:10:12,621
+Mỹ và Trung Quốc ký một hiệp ước.
+
+254
+00:10:13,141 --> 00:10:14,181
+Robot vẫn đến.
+
+255
+00:10:14,681 --> 00:10:15,581
+Thuốc chữa bệnh cũng vậy.
+
+256
+00:10:16,020 --> 00:10:16,920
+Nhân loại sống sót.
+
+257
+00:10:18,506 --> 00:10:22,266
+Nhưng ngay cả ở đây, một nhóm nhỏ người rốt cuộc kiểm soát thứ mạnh nhất từng được tạo ra.
+
+258
+00:10:22,872 --> 00:10:25,972
+Liệu họ có bao giờ trả lại quyền lực đó vẫn là câu hỏi bỏ ngỏ.
+
+259
+00:10:27,450 --> 00:10:31,990
+Đến năm 2030, kịch bản mô tả một kiểu chính phủ thế giới, với ảnh hưởng mạnh của Mỹ.
+
+260
+00:10:32,757 --> 00:10:34,757
+Các tác giả nói không cái kết nào là một kế hoạch.
+
+261
+00:10:35,257 --> 00:10:36,237
+Và không cái nào chắc chắn.
+
+262
+00:10:36,816 --> 00:10:38,356
+Điều họ thật sự muốn nói là ngã rẽ.
+
+263
+00:10:39,016 --> 00:10:41,276
+Khoảnh khắc một nhóm nhỏ quyết định có dừng lại hay không.
+
+264
+00:10:41,907 --> 00:10:44,867
+Trong câu chuyện của họ, khoảnh khắc đó đến vào tháng 10 năm 2027.
+
+265
+00:10:45,512 --> 00:10:48,052
+Tính đến ngày làm video này, họ cho rằng chúng ta đang đi trước lịch vài tháng.
+
+266
+00:10:48,720 --> 00:10:49,620
+Họ có thể sai.
+
+267
+00:10:49,820 --> 00:10:51,680
+Họ từng sai, theo cả hai hướng.
+
+268
+00:10:52,716 --> 00:10:54,036
+Nhưng họ đã viết ra từng bước.
+
+269
+00:10:54,516 --> 00:10:55,416
+Kèm ngày tháng.
+
+270
+00:10:55,593 --> 00:10:57,773
+Điều đó có nghĩa là, lần đầu tiên, chúng ta có thể kiểm chứng.
+
+271
+00:10:58,775 --> 00:10:59,695
+Từng tháng một.
+
+272
+00:11:00,995 --> 00:11:01,895
+Bắt đầu từ bây giờ.

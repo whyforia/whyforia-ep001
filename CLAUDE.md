@@ -18,3 +18,7 @@ Regulile generale, vocea, uneltele și istoricul: `whyforia/whyforia-core`, `CLA
 | Data | Ce |
 |---|---|
 | 2026-12-08 | Repo pornit din `whyforia-core`; fișa de fapte; scriptul v1 (159 de replici, ~1.650 de cuvinte) |
+| 2026-12-08 | Voce 169 replici (QA pe două modele), muzică originală (`sound/ep001/score.py`), mix 11:08 la -14 LUFS |
+| 2026-12-08 | Grafică: 208 cadre, kit `kit27`; verificat pe foi de contact, corecturi în 3 runde; randarea finală 1080p: Release `ep001-render-6` |
+| 2026-12-08 | Thumbnail-uri A/B/C în `thumbnails/ep001/` (de ales de proprietar); capitole în `episodes/publish/001-youtube.md`; subtitrare EN `episodes/publish/001-captions-en.srt` |
+| 2026-12-08 | Canalul @whyforia creat și configurat; upload-ul așteaptă alegerea thumbnail-ului și data de publicare |

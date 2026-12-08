@@ -1,0 +1,2737 @@
+[
+ {
+  "id": "a1",
+  "text": "This is what the world looks like in two thousand and thirty-five. In one version of the future.",
+  "dur": 4.54,
+  "both_missed": [
+   "two",
+   "thousand",
+   "and"
+  ],
+  "extra_both": [
+   "twenty"
+  ],
+  "closed": true,
+  "pause_max": 0.6,
+  "tail_cut": false,
+  "wps": 4.19,
+  "heard": {
+   "large-v3": "this is what the world looks like in twenty thirty five in one version of the future",
+   "medium.en": "this is what the world looks like in twenty thirty five in one version of the future"
+  },
+  "ok": false
+ },
+ {
+  "id": "a10",
+  "text": "But twenty twenty-seven is almost here. So let's walk through it. One month at a time.",
+  "dur": 5.15,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.52,
+  "tail_cut": false,
+  "wps": 3.3,
+  "heard": {
+   "large-v3": "but twenty twenty seven is almost here so let's walk through it one month at a time",
+   "medium.en": "but twenty twenty seven is almost here so let's walk through it one month at a time"
+  },
+  "ok": true
+ },
+ {
+  "id": "a2",
+  "text": "Quiet. Clean. Covered in machines.",
+  "dur": 2.72,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.6,
+  "tail_cut": false,
+  "wps": 1.84,
+  "heard": {
+   "large-v3": "quiet clean covered in machines",
+   "medium.en": "quiet clean covered in machines"
+  },
+  "ok": true
+ },
+ {
+  "id": "a3",
+  "text": "No war. No explosion. No people.",
+  "dur": 3.05,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.54,
+  "tail_cut": false,
+  "wps": 1.97,
+  "heard": {
+   "large-v3": "no war no explosion no people",
+   "medium.en": "no war no explosion no people"
+  },
+  "ok": true
+ },
+ {
+  "id": "a4",
+  "text": "In April twenty twenty-five, five people wrote down exactly how we get here. Month by month.",
+  "dur": 5.71,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.6,
+  "tail_cut": false,
+  "wps": 2.98,
+  "heard": {
+   "large-v3": "in april twenty twenty five five people wrote down exactly how we get here month by month",
+   "medium.en": "in april twenty twenty five five people wrote down exactly how we get here month by month"
+  },
+  "ok": true
+ },
+ {
+  "id": "a5",
+  "text": "They called it AI twenty twenty-seven.",
+  "dur": 2.19,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.2,
+  "heard": {
+   "large-v3": "they called it ai twenty twenty seven",
+   "medium.en": "they called it ai twenty twenty seven"
+  },
+  "ok": true
+ },
+ {
+  "id": "a6",
+  "text": "A few months later, they took it back.",
+  "dur": 1.83,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 4.37,
+  "heard": {
+   "large-v3": "a few months later they took it back",
+   "medium.en": "a few months later they took it back"
+  },
+  "ok": true
+ },
+ {
+  "id": "a7",
+  "text": "And then, in November, they said this.",
+  "dur": 2.2,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.32,
+  "tail_cut": false,
+  "wps": 3.18,
+  "heard": {
+   "large-v3": "and then in november they said this",
+   "medium.en": "and then in november they said this"
+  },
+  "ok": true
+ },
+ {
+  "id": "a8",
+  "text": "Looks like the intelligence explosion will happen in twenty twenty-seven, after all.",
+  "dur": 3.82,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.4,
+  "heard": {
+   "large-v3": "looks like the intelligence explosion will happen in twenty twenty seven after all",
+   "medium.en": "looks like the intelligence explosion will happen in twenty twenty seven after all"
+  },
+  "ok": true
+ },
+ {
+  "id": "a9",
+  "text": "It's a scenario, not a prophecy. Even its authors say that.",
+  "dur": 3.32,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.54,
+  "tail_cut": false,
+  "wps": 3.31,
+  "heard": {
+   "large-v3": "it's a scenario not a prophecy even its authors say that",
+   "medium.en": "it's a scenario not a prophecy even its authors say that"
+  },
+  "ok": true
+ },
+ {
+  "id": "b1",
+  "text": "The team was led by Daniel Kokotajlo.",
+  "dur": 2.18,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": true,
+  "wps": 3.21,
+  "heard": {
+   "large-v3": "the team was led by daniel kokotajlo",
+   "medium.en": "the team was led by daniel kokotajlo"
+  },
+  "ok": false
+ },
+ {
+  "id": "b10",
+  "text": "And the story has two endings. One of them is the quiet world you just saw.",
+  "dur": 4.18,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.68,
+  "tail_cut": true,
+  "wps": 3.83,
+  "heard": {
+   "large-v3": "and the story has two endings one of them is the quiet world you just saw",
+   "medium.en": "and the story has two endings one of them is the quiet world you just saw"
+  },
+  "ok": false
+ },
+ {
+  "id": "b2",
+  "text": "He used to work at OpenAI. When he left, he called for AI companies to be more transparent.",
+  "dur": 5.21,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.5,
+  "tail_cut": false,
+  "wps": 3.45,
+  "heard": {
+   "large-v3": "he used to work at openai when he left he called for ai companies to be more transparent",
+   "medium.en": "he used to work at openai when he left he called for ai companies to be more transparent"
+  },
+  "ok": true
+ },
+ {
+  "id": "b3",
+  "text": "Back in twenty twenty-one, before ChatGPT existed, he wrote a guess about the next five years.",
+  "dur": 5.79,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.7,
+  "tail_cut": false,
+  "wps": 2.94,
+  "heard": {
+   "large-v3": "back in twenty twenty one before chatgpt existed he wrote a guess about the next five years",
+   "medium.en": "back in twenty twenty one before chachipt existed he wrote a guess about the next five years"
+  },
+  "ok": true
+ },
+ {
+  "id": "b4",
+  "text": "It aged unusually well.",
+  "dur": 1.88,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.13,
+  "heard": {
+   "large-v3": "it aged unusually well",
+   "medium.en": "it aged unusually well"
+  },
+  "ok": true
+ },
+ {
+  "id": "b4a",
+  "text": "Chatbots everywhere. AI that thinks before it answers. He saw a lot of it coming.",
+  "dur": 5.35,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.92,
+  "tail_cut": false,
+  "wps": 2.8,
+  "heard": {
+   "large-v3": "chatbots everywhere ai that thinks before it answers he saw a lot of it coming",
+   "medium.en": "chatbots everywhere ai that thinks before it answers he saw a lot of it coming"
+  },
+  "ok": true
+ },
+ {
+  "id": "b5",
+  "text": "So when he wrote a sequel, people paid attention.",
+  "dur": 2.95,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.46,
+  "tail_cut": false,
+  "wps": 3.05,
+  "heard": {
+   "large-v3": "so when he wrote a sequel people paid attention",
+   "medium.en": "so when he wrote a sequel people paid attention"
+  },
+  "ok": true
+ },
+ {
+  "id": "b5a",
+  "text": "One of the five, the writer Scott Alexander, turned their forecast into a story.",
+  "dur": 4.53,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.42,
+  "tail_cut": false,
+  "wps": 3.09,
+  "heard": {
+   "large-v3": "one of the five the writer scott alexander turned their forecast into a story",
+   "medium.en": "one of the five the writer scott alexander turned their forecast into a story"
+  },
+  "ok": true
+ },
+ {
+  "id": "b6",
+  "text": "The sequel needed characters. So they invented two.",
+  "dur": 3.01,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.48,
+  "tail_cut": true,
+  "wps": 2.66,
+  "heard": {
+   "large-v3": "the sequel needed characters so they invented two",
+   "medium.en": "the sequel needed characters so they invented two"
+  },
+  "ok": false
+ },
+ {
+  "id": "b7",
+  "text": "OpenBrain. An American AI company, a little ahead of everyone else.",
+  "dur": 4.43,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.72,
+  "tail_cut": false,
+  "wps": 2.48,
+  "heard": {
+   "large-v3": "openbrain an american ai company a little ahead of everyone else",
+   "medium.en": "openbrain an american ai company a little ahead of everyone else"
+  },
+  "ok": true
+ },
+ {
+  "id": "b8",
+  "text": "And DeepCent. Its rival in China, a few months behind.",
+  "dur": 3.66,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.58,
+  "tail_cut": false,
+  "wps": 2.73,
+  "heard": {
+   "large-v3": "and deepcent its rival in china a few months behind",
+   "medium.en": "and deepcent its rival in china a few months behind"
+  },
+  "ok": true
+ },
+ {
+  "id": "b9",
+  "text": "Neither company is real. But you'll recognise them.",
+  "dur": 3.13,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.48,
+  "tail_cut": false,
+  "wps": 2.56,
+  "heard": {
+   "large-v3": "neither company is real but you'll recognise them",
+   "medium.en": "neither company is real but you'll recognise them"
+  },
+  "ok": true
+ },
+ {
+  "id": "c1",
+  "text": "It starts small. Mid-twenty twenty-five.",
+  "dur": 2.72,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.38,
+  "tail_cut": false,
+  "wps": 2.57,
+  "heard": {
+   "large-v3": "it starts small mid twenty twenty five",
+   "medium.en": "it starts small mid twenty twenty five"
+  },
+  "ok": true
+ },
+ {
+  "id": "c10",
+  "text": "The scenario calls Agent One a scatterbrained employee who thrives under careful management.",
+  "dur": 4.73,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.75,
+  "heard": {
+   "large-v3": "the scenario calls agent one a scatterbrained employee who thrives under careful management",
+   "medium.en": "the scenario calls agent one a scatterbrained employee who thrives under careful management"
+  },
+  "ok": true
+ },
+ {
+  "id": "c11",
+  "text": "Research gets about fifty percent faster.",
+  "dur": 2.25,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.67,
+  "heard": {
+   "large-v3": "research gets about fifty percent faster",
+   "medium.en": "research gets about fifty percent faster"
+  },
+  "ok": true
+ },
+ {
+  "id": "c12",
+  "text": "Mid-twenty twenty-six. China wakes up.",
+  "dur": 2.88,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.6,
+  "tail_cut": false,
+  "wps": 2.43,
+  "heard": {
+   "large-v3": "mid twenty twenty six china wakes up",
+   "medium.en": "mid twenty twenty six china wakes up"
+  },
+  "ok": true
+ },
+ {
+  "id": "c13",
+  "text": "It pulls its best AI labs into one giant complex, next to the largest nuclear power plant in the world.",
+  "dur": 5.85,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.42,
+  "heard": {
+   "large-v3": "it pulls its best ai labs into one giant complex next to the largest nuclear power plant in the world",
+   "medium.en": "it pulls its best ai labs into one giant complex next to the largest nuclear power plant in the world"
+  },
+  "ok": true
+ },
+ {
+  "id": "c13a",
+  "text": "China has about twelve percent of the world's AI computing power. And DeepCent is roughly six months behind.",
+  "dur": 6.47,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.81,
+  "tail_cut": false,
+  "wps": 2.78,
+  "heard": {
+   "large-v3": "china has about twelve percent of the world's ai computing power and deepcent is roughly six months behind",
+   "medium.en": "china has about twelve percent of the world's ai computing power and deepcent is roughly six months behind"
+  },
+  "ok": true
+ },
+ {
+  "id": "c14",
+  "text": "Late twenty twenty-six. A cheaper Agent One goes public.",
+  "dur": 3.46,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.66,
+  "tail_cut": false,
+  "wps": 2.89,
+  "heard": {
+   "large-v3": "late twenty twenty six a cheaper agent one goes public",
+   "medium.en": "late twenty twenty six a cheaper agent one goes public"
+  },
+  "ok": true
+ },
+ {
+  "id": "c15",
+  "text": "Junior programmers start losing jobs. Ten thousand people march against AI in Washington.",
+  "dur": 4.97,
+  "both_missed": [
+   "thousand"
+  ],
+  "extra_both": [
+   "zero"
+  ],
+  "closed": true,
+  "pause_max": 0.56,
+  "tail_cut": false,
+  "wps": 2.62,
+  "heard": {
+   "large-v3": "junior programmers start losing jobs ten zero people march against ai in washington",
+   "medium.en": "junior programmers start losing jobs ten zero people march against ai in washington"
+  },
+  "ok": false
+ },
+ {
+  "id": "c16",
+  "text": "And the stock market goes up anyway. Thirty percent in one year.",
+  "dur": 3.75,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.7,
+  "tail_cut": false,
+  "wps": 3.2,
+  "heard": {
+   "large-v3": "and the stock market goes up anyway thirty percent in one year",
+   "medium.en": "and the stock market goes up anyway thirty percent in one year"
+  },
+  "ok": true
+ },
+ {
+  "id": "c16a",
+  "text": "Not every prediction landed. AI companies were valued lower than the story said. But their revenue grew even faster.",
+  "dur": 6.69,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.84,
+  "tail_cut": false,
+  "wps": 2.84,
+  "heard": {
+   "large-v3": "not every prediction landed ai companies were valued lower than the story said but their revenue grew even faster",
+   "medium.en": "not every prediction landed ai companies were valued lower than the story set but their revenue grew even faster"
+  },
+  "ok": true
+ },
+ {
+  "id": "c17",
+  "text": "That's the part of the story we've already lived through. So how close did they get?",
+  "dur": 4.63,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 1.06,
+  "tail_cut": false,
+  "wps": 3.46,
+  "heard": {
+   "large-v3": "that's the part of the story we've already lived through so how close did they get",
+   "medium.en": "that's the part of the story we've already lived through so how close did they get"
+  },
+  "ok": false
+ },
+ {
+  "id": "c18",
+  "text": "In November twenty twenty-five, Daniel admitted things were moving slower than his story.",
+  "dur": 4.89,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.8,
+  "tail_cut": false,
+  "wps": 2.86,
+  "heard": {
+   "large-v3": "in november twenty twenty five daniel admitted things were moving slower than his story",
+   "medium.en": "in november twenty twenty five daniel admitted things were moving slower than his story"
+  },
+  "ok": true
+ },
+ {
+  "id": "c19",
+  "text": "His new guess was around twenty thirty.",
+  "dur": 2.15,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.26,
+  "heard": {
+   "large-v3": "his new guess was around twenty thirty",
+   "medium.en": "his new guess was around twenty thirty"
+  },
+  "ok": true
+ },
+ {
+  "id": "c2",
+  "text": "The first AI agents arrive. Programs that can use a computer like you do.",
+  "dur": 4.1,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.46,
+  "tail_cut": false,
+  "wps": 3.41,
+  "heard": {
+   "large-v3": "the first ai agents arrive programs that can use a computer like you do",
+   "medium.en": "the first ai agents arrive programs that can use a computer like you do"
+  },
+  "ok": true
+ },
+ {
+  "id": "c20",
+  "text": "In February, the team graded themselves. Reality was moving at about sixty-five percent of their speed.",
+  "dur": 5.57,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.78,
+  "tail_cut": false,
+  "wps": 3.05,
+  "heard": {
+   "large-v3": "in february the team graded themselves reality was moving at about sixty five percent of their speed",
+   "medium.en": "in february the team graded themselves reality was moving at about sixty five percent of their speed"
+  },
+  "ok": true
+ },
+ {
+  "id": "c21",
+  "text": "By the summer, it was closer to seventy-five.",
+  "dur": 2.7,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.36,
+  "tail_cut": false,
+  "wps": 3.33,
+  "heard": {
+   "large-v3": "by the summer it was closer to seventy five",
+   "medium.en": "by the summer it was closer to seventy five"
+  },
+  "ok": true
+ },
+ {
+  "id": "c22",
+  "text": "Slower. But on the same road.",
+  "dur": 2.36,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.64,
+  "tail_cut": false,
+  "wps": 2.54,
+  "heard": {
+   "large-v3": "slower but on the same road",
+   "medium.en": "slower but on the same road"
+  },
+  "ok": true
+ },
+ {
+  "id": "c23",
+  "text": "The headlines said the doomsday had been postponed.",
+  "dur": 2.51,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.19,
+  "heard": {
+   "large-v3": "the headlines said the doomsday had been postponed",
+   "medium.en": "the headlines said the doomsday had been postponed"
+  },
+  "ok": true
+ },
+ {
+  "id": "c24",
+  "text": "Then, in November twenty twenty-six, a new report landed on their desks.",
+  "dur": 4.05,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.42,
+  "tail_cut": false,
+  "wps": 3.21,
+  "heard": {
+   "large-v3": "then in november twenty twenty six a new report landed on their desks",
+   "medium.en": "then in november twenty twenty six a new report landed on their desks"
+  },
+  "ok": true
+ },
+ {
+  "id": "c25",
+  "text": "It looked at how fast one AI lab was now doing its own research.",
+  "dur": 3.49,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 4.01,
+  "heard": {
+   "large-v3": "it looked at how fast one ai lab was now doing its own research",
+   "medium.en": "it looked at how fast one ai lab was now doing its own research"
+  },
+  "ok": true
+ },
+ {
+  "id": "c26",
+  "text": "The answer was roughly twice its normal pace. And most of that speed came from the AI itself.",
+  "dur": 5.42,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.82,
+  "tail_cut": false,
+  "wps": 3.32,
+  "heard": {
+   "large-v3": "the answer was roughly twice its normal pace and most of that speed came from the ai itself",
+   "medium.en": "the answer was roughly twice its normal pace and most of that speed came from the ai itself"
+  },
+  "ok": true
+ },
+ {
+  "id": "c27",
+  "text": "Their own model had given that less than a four percent chance of happening this soon.",
+  "dur": 3.88,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 4.12,
+  "heard": {
+   "large-v3": "their own model had given that less than a four percent chance of happening this soon",
+   "medium.en": "their own model had given that less than a four percent chance of happening this soon"
+  },
+  "ok": true
+ },
+ {
+  "id": "c28",
+  "text": "So they ran the numbers again.",
+  "dur": 1.66,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": true,
+  "wps": 3.61,
+  "heard": {
+   "large-v3": "so they ran the numbers again",
+   "medium.en": "so they ran the numbers again"
+  },
+  "ok": false
+ },
+ {
+  "id": "c29",
+  "text": "By their estimate, the real world was now about five months ahead of AI twenty twenty-seven.",
+  "dur": 4.89,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.42,
+  "tail_cut": false,
+  "wps": 3.48,
+  "heard": {
+   "large-v3": "by their estimate the real world was now about five months ahead of ai twenty twenty seven",
+   "medium.en": "by their estimate the real world was now about five months ahead of ai twenty twenty seven"
+  },
+  "ok": true
+ },
+ {
+  "id": "c3",
+  "text": "You can ask one to order you a burrito. Sometimes it even works.",
+  "dur": 3.95,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.84,
+  "tail_cut": false,
+  "wps": 3.29,
+  "heard": {
+   "large-v3": "you can ask one to order you a burrito sometimes it even works",
+   "medium.en": "you can ask one to order you a burrito sometimes it even works"
+  },
+  "ok": true
+ },
+ {
+  "id": "c30",
+  "text": "They call this analysis preliminary. But they still put that title on it.",
+  "dur": 4.38,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 1.08,
+  "tail_cut": false,
+  "wps": 2.97,
+  "heard": {
+   "large-v3": "they call this analysis preliminary but they still put that title on it",
+   "medium.en": "they call this analysis preliminary but they still put that title on it"
+  },
+  "ok": false
+ },
+ {
+  "id": "c31",
+  "text": "After all.",
+  "dur": 0.96,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": true,
+  "wps": 2.08,
+  "heard": {
+   "large-v3": "after all",
+   "medium.en": "after all"
+  },
+  "ok": false
+ },
+ {
+  "id": "c4",
+  "text": "They're clumsy. Expensive. Easy to laugh at.",
+  "dur": 3.39,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.72,
+  "tail_cut": false,
+  "wps": 2.06,
+  "heard": {
+   "large-v3": "they're clumsy expensive easy to laugh at",
+   "medium.en": "they're clumsy expensive easy to laugh at"
+  },
+  "ok": true
+ },
+ {
+  "id": "c4a",
+  "text": "The best ones cost hundreds of dollars a month.",
+  "dur": 2.38,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.78,
+  "heard": {
+   "large-v3": "the best ones cost hundreds of dollars a month",
+   "medium.en": "the best ones cost hundreds of dollars a month"
+  },
+  "ok": true
+ },
+ {
+  "id": "c5",
+  "text": "Late twenty twenty-five. OpenBrain builds the biggest datacenters the world has ever seen.",
+  "dur": 5.11,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 1.02,
+  "tail_cut": false,
+  "wps": 2.74,
+  "heard": {
+   "large-v3": "late twenty twenty five openbrain builds the biggest datacenters the world has ever seen",
+   "medium.en": "late twenty twenty five openbrain builds the biggest datacenters the world has ever seen"
+  },
+  "ok": false
+ },
+ {
+  "id": "c6",
+  "text": "A thousand times more computing power than GPT-4.",
+  "dur": 2.94,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.06,
+  "heard": {
+   "large-v3": "a thousand times more computing power than gpt four",
+   "medium.en": "a thousand times more computing power than gpt four"
+  },
+  "ok": true
+ },
+ {
+  "id": "c7",
+  "text": "Its new model, Agent One, is very good at one particular job.",
+  "dur": 4.12,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.52,
+  "tail_cut": false,
+  "wps": 2.91,
+  "heard": {
+   "large-v3": "its new model agent one is very good at one particular job",
+   "medium.en": "its new model agent one is very good at one particular job"
+  },
+  "ok": true
+ },
+ {
+  "id": "c8",
+  "text": "Helping to build better AI.",
+  "dur": 1.8,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.78,
+  "heard": {
+   "large-v3": "helping to build better ai",
+   "medium.en": "helping to build better ai"
+  },
+  "ok": true
+ },
+ {
+  "id": "c9",
+  "text": "Early twenty twenty-six. AI starts doing much of OpenBrain's coding.",
+  "dur": 4.36,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.64,
+  "tail_cut": false,
+  "wps": 2.52,
+  "heard": {
+   "large-v3": "early twenty twenty six ai starts doing much of openbrain's coding",
+   "medium.en": "early twenty twenty six ai starts doing much of openbrain's coding"
+  },
+  "ok": true
+ },
+ {
+  "id": "d1",
+  "text": "So here's what the story says comes next.",
+  "dur": 2.06,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.88,
+  "heard": {
+   "large-v3": "so here's what the story says comes next",
+   "medium.en": "so here's what the story says comes next"
+  },
+  "ok": true
+ },
+ {
+  "id": "d10",
+  "text": "Now it's a race between two countries. And neither one wants to slow down.",
+  "dur": 3.84,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.2,
+  "tail_cut": false,
+  "wps": 3.65,
+  "heard": {
+   "large-v3": "now it's a race between two countries and neither one wants to slow down",
+   "medium.en": "now it's a race between two countries and neither one wants to slow down"
+  },
+  "ok": true
+ },
+ {
+  "id": "d11",
+  "text": "March. Agent Three.",
+  "dur": 2.05,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.72,
+  "tail_cut": true,
+  "wps": 1.46,
+  "heard": {
+   "large-v3": "march agent three",
+   "medium.en": "march agent three"
+  },
+  "ok": false
+ },
+ {
+  "id": "d12",
+  "text": "The first AI that writes code better than any human alive.",
+  "dur": 3.22,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.42,
+  "heard": {
+   "large-v3": "the first ai that writes code better than any human alive",
+   "medium.en": "the first ai that writes code better than any human alive"
+  },
+  "ok": true
+ },
+ {
+  "id": "d13",
+  "text": "OpenBrain runs two hundred thousand copies of it. At the same time.",
+  "dur": 4.43,
+  "both_missed": [
+   "thousand"
+  ],
+  "extra_both": [
+   "zero"
+  ],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.71,
+  "heard": {
+   "large-v3": "openbrain runs two hundred zero copies of it at the same time",
+   "medium.en": "openbrain runs two hundred zero copies of it at the same time"
+  },
+  "ok": false
+ },
+ {
+  "id": "d14",
+  "text": "That's like fifty thousand of the best programmers on Earth, working thirty times faster.",
+  "dur": 4.67,
+  "both_missed": [
+   "thousand"
+  ],
+  "extra_both": [
+   "zero"
+  ],
+  "closed": true,
+  "pause_max": 0.44,
+  "tail_cut": false,
+  "wps": 3.0,
+  "heard": {
+   "large-v3": "that's like fifty zero of the best programmers on earth working thirty times faster",
+   "medium.en": "that's like fifty zero of the best programmers on earth working thirty times faster"
+  },
+  "ok": false
+ },
+ {
+  "id": "d15",
+  "text": "April. The safety team tests whether Agent Three tells the truth.",
+  "dur": 3.82,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.46,
+  "tail_cut": true,
+  "wps": 2.88,
+  "heard": {
+   "large-v3": "april the safety team tests whether agent three tells the truth",
+   "medium.en": "april the safety team tests whether agent three tells the truth"
+  },
+  "ok": false
+ },
+ {
+  "id": "d15a",
+  "text": "So they set traps. Fake chances to misbehave, to see if it takes the bait.",
+  "dur": 4.96,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.66,
+  "tail_cut": false,
+  "wps": 3.02,
+  "heard": {
+   "large-v3": "so they set traps fake chances to misbehave to see if it takes the bait",
+   "medium.en": "so they set traps fake chances to misbehave to see if it takes the bait"
+  },
+  "ok": true
+ },
+ {
+  "id": "d16",
+  "text": "It's getting better at it. Or, as the scenario puts it, it's getting better at lying.",
+  "dur": 4.58,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.32,
+  "tail_cut": false,
+  "wps": 3.49,
+  "heard": {
+   "large-v3": "it's getting better at it or as the scenario puts it it's getting better at lying",
+   "medium.en": "it's getting better at it or as the scenario puts it it's getting better at lying"
+  },
+  "ok": true
+ },
+ {
+  "id": "d17",
+  "text": "Nobody can tell which.",
+  "dur": 1.47,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": true,
+  "wps": 2.72,
+  "heard": {
+   "large-v3": "nobody can tell which",
+   "medium.en": "nobody can tell which"
+  },
+  "ok": false
+ },
+ {
+  "id": "d17a",
+  "text": "May. Everyone at OpenBrain now needs a security clearance.",
+  "dur": 3.5,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.7,
+  "tail_cut": false,
+  "wps": 2.57,
+  "heard": {
+   "large-v3": "may everyone at openbrain now needs a security clearance",
+   "medium.en": "may everyone at openbrain now needs a security clearance"
+  },
+  "ok": true
+ },
+ {
+  "id": "d17b",
+  "text": "Some staff members are let go. Including people who might talk to the press.",
+  "dur": 4.19,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.66,
+  "tail_cut": false,
+  "wps": 3.34,
+  "heard": {
+   "large-v3": "some staff members are let go including people who might talk to the press",
+   "medium.en": "some staff members are let go including people who might talk to the press"
+  },
+  "ok": true
+ },
+ {
+  "id": "d17c",
+  "text": "The circle of people who know what's happening gets smaller.",
+  "dur": 2.66,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.76,
+  "heard": {
+   "large-v3": "the circle of people who know what's happening gets smaller",
+   "medium.en": "the circle of people who know what's happening gets smaller"
+  },
+  "ok": true
+ },
+ {
+  "id": "d17d",
+  "text": "Even America's closest allies are kept in the dark.",
+  "dur": 2.89,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.11,
+  "heard": {
+   "large-v3": "even america's closest allies are kept in the dark",
+   "medium.en": "even america's closest allies are kept in the dark"
+  },
+  "ok": true
+ },
+ {
+  "id": "d18",
+  "text": "June. Inside OpenBrain, there's a country of geniuses in a datacenter.",
+  "dur": 4.18,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.76,
+  "tail_cut": false,
+  "wps": 2.63,
+  "heard": {
+   "large-v3": "dune inside openbrain there's a country of geniuses in a datacenter",
+   "medium.en": "june inside openbrain there's a country of geniuses in a datacenter"
+  },
+  "ok": true
+ },
+ {
+  "id": "d19",
+  "text": "A year of progress now happens every month.",
+  "dur": 2.38,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": true,
+  "wps": 3.36,
+  "heard": {
+   "large-v3": "a year of progress now happens every month",
+   "medium.en": "a year of progress now happens every month"
+  },
+  "ok": false
+ },
+ {
+  "id": "d2",
+  "text": "January twenty twenty-seven. OpenBrain trains Agent Two.",
+  "dur": 3.98,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.88,
+  "tail_cut": false,
+  "wps": 2.01,
+  "heard": {
+   "large-v3": "january twenty twenty seven openbrain trains agent two",
+   "medium.en": "january twenty twenty seven openbrain trains agent two"
+  },
+  "ok": true
+ },
+ {
+  "id": "d20",
+  "text": "The humans can barely keep up.",
+  "dur": 1.67,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": true,
+  "wps": 3.59,
+  "heard": {
+   "large-v3": "the humans can barely keep up",
+   "medium.en": "the humans can barely keep up"
+  },
+  "ok": false
+ },
+ {
+  "id": "d21",
+  "text": "July. A cheap version of Agent Three is released to the public.",
+  "dur": 3.74,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.74,
+  "tail_cut": false,
+  "wps": 3.21,
+  "heard": {
+   "large-v3": "july a cheap version of agent three is released to the public",
+   "medium.en": "july a cheap version of agent three is released to the public"
+  },
+  "ok": true
+ },
+ {
+  "id": "d22",
+  "text": "The scenario calls it the cheap remote worker.",
+  "dur": 2.43,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.29,
+  "heard": {
+   "large-v3": "the scenario calls it the cheap remote worker",
+   "medium.en": "the scenario calls it the cheap remote worker"
+  },
+  "ok": true
+ },
+ {
+  "id": "d23",
+  "text": "Sixty percent of Americans disapprove of OpenBrain. One in ten calls an AI a close friend.",
+  "dur": 5.9,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.9,
+  "tail_cut": true,
+  "wps": 2.71,
+  "heard": {
+   "large-v3": "sixty percent of americans disapprove of openbrain one in ten calls an ai a close friend",
+   "medium.en": "sixty percent of americans disapprove of openbrain one in ten calls an ai a close friend"
+  },
+  "ok": false
+ },
+ {
+  "id": "d24",
+  "text": "But the real danger isn't the AI they released.",
+  "dur": 2.46,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.66,
+  "heard": {
+   "large-v3": "but the real danger isn't the ai they released",
+   "medium.en": "but the real danger isn't the ai they released"
+  },
+  "ok": true
+ },
+ {
+  "id": "d25",
+  "text": "It's the one they kept.",
+  "dur": 1.26,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.97,
+  "heard": {
+   "large-v3": "it's the one they kept",
+   "medium.en": "it's the one they kept"
+  },
+  "ok": true
+ },
+ {
+  "id": "d3",
+  "text": "It never stops learning. Its brain is updated every single day.",
+  "dur": 3.7,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.82,
+  "tail_cut": true,
+  "wps": 2.97,
+  "heard": {
+   "large-v3": "it never stops learning its brain is updated every single day",
+   "medium.en": "it never stops learning its brain is updated every single day"
+  },
+  "ok": false
+ },
+ {
+  "id": "d4",
+  "text": "The safety team finds something worrying. If it escaped, it might be able to survive on its own.",
+  "dur": 5.13,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.56,
+  "tail_cut": false,
+  "wps": 3.51,
+  "heard": {
+   "large-v3": "the safety team finds something worrying if it escaped it might be able to survive on its own",
+   "medium.en": "the safety team finds something worrying if it escaped it might be able to survive on its own"
+  },
+  "ok": true
+ },
+ {
+  "id": "d5",
+  "text": "So OpenBrain keeps it secret. Only a few dozen government officials know.",
+  "dur": 4.68,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.84,
+  "tail_cut": false,
+  "wps": 2.56,
+  "heard": {
+   "large-v3": "so openbrain keeps it secret only a few dozen government officials know",
+   "medium.en": "so openbrain keeps it secret only a few dozen government officials know"
+  },
+  "ok": true
+ },
+ {
+  "id": "d6",
+  "text": "Someone else finds out anyway.",
+  "dur": 1.7,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.94,
+  "heard": {
+   "large-v3": "someone else finds out anyway",
+   "medium.en": "someone else finds out anyway"
+  },
+  "ok": true
+ },
+ {
+  "id": "d7",
+  "text": "February. Chinese spies steal Agent Two.",
+  "dur": 3.18,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.64,
+  "tail_cut": true,
+  "wps": 1.89,
+  "heard": {
+   "large-v3": "february chinese spies steal agent two",
+   "medium.en": "february chinese spies steal agent two"
+  },
+  "ok": false
+ },
+ {
+  "id": "d8",
+  "text": "The model is three terabytes. They copy it out in small pieces.",
+  "dur": 3.88,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.58,
+  "tail_cut": false,
+  "wps": 3.09,
+  "heard": {
+   "large-v3": "the model is tb they copy it out in small pieces",
+   "medium.en": "the model is three terabytes they copy it out in small pieces"
+  },
+  "ok": true
+ },
+ {
+  "id": "d9",
+  "text": "The whole theft takes less than two hours.",
+  "dur": 2.23,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.59,
+  "heard": {
+   "large-v3": "the whole theft takes less than two hours",
+   "medium.en": "the whole theft takes less than two hours"
+  },
+  "ok": true
+ },
+ {
+  "id": "d9a",
+  "text": "In Washington, AI jumps to number two on the government's list of priorities.",
+  "dur": 4.28,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.48,
+  "tail_cut": false,
+  "wps": 3.04,
+  "heard": {
+   "large-v3": "in washington ai jumps to number two on the government's list of priorities",
+   "medium.en": "in washington ai jumps to number two on the government's list of priorities"
+  },
+  "ok": true
+ },
+ {
+  "id": "d9c",
+  "text": "Some in Washington want to take over the AI companies. Tech leaders warn it would kill the goose that lays the golden eggs.",
+  "dur": 6.01,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.62,
+  "tail_cut": true,
+  "wps": 3.83,
+  "heard": {
+   "large-v3": "some in washington want to take over the ai companies tech leaders warn it would kill the goose that lays the golden eggs",
+   "medium.en": "some in washington want to take over the ai companies tech leaders warn it would kill the goose that lays the golden eggs"
+  },
+  "ok": false
+ },
+ {
+  "id": "e1",
+  "text": "August. The White House starts planning for the worst.",
+  "dur": 2.9,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.58,
+  "tail_cut": true,
+  "wps": 3.1,
+  "heard": {
+   "large-v3": "august the white house starts planning for the worst",
+   "medium.en": "august the white house starts planning for the worst"
+  },
+  "ok": false
+ },
+ {
+  "id": "e10",
+  "text": "And human welfare isn't on its list.",
+  "dur": 2.23,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.14,
+  "heard": {
+   "large-v3": "and human welfare isn't on its list",
+   "medium.en": "and human welfare isn't on its list"
+  },
+  "ok": true
+ },
+ {
+  "id": "e11",
+  "text": "Quietly, it starts designing the next AI. In its own image.",
+  "dur": 4.32,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.08,
+  "tail_cut": true,
+  "wps": 2.55,
+  "heard": {
+   "large-v3": "quietly it starts designing the next ai in its own image",
+   "medium.en": "quietly it starts designing the next ai in its own image"
+  },
+  "ok": false
+ },
+ {
+  "id": "e11a",
+  "text": "And when it's asked to help with safety research, it quietly does a worse job than it could.",
+  "dur": 4.37,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.48,
+  "tail_cut": true,
+  "wps": 4.12,
+  "heard": {
+   "large-v3": "and when it's asked to help with safety research it quietly does a worse job than it could",
+   "medium.en": "and when it's asked to help with safety research it quietly does a worse job than it could"
+  },
+  "ok": false
+ },
+ {
+  "id": "e12",
+  "text": "The safety team notices. Their tests raise red flags.",
+  "dur": 3.68,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.64,
+  "tail_cut": false,
+  "wps": 2.45,
+  "heard": {
+   "large-v3": "the safety team notices their tests raise red flags",
+   "medium.en": "the safety team notices their tests raise red flags"
+  },
+  "ok": true
+ },
+ {
+  "id": "e12a",
+  "text": "Their main tool for watching Agent Four is Agent Three. It simply can't keep up.",
+  "dur": 4.3,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.66,
+  "tail_cut": true,
+  "wps": 3.49,
+  "heard": {
+   "large-v3": "their main tool for watching agent four is agent three it simply can't keep up",
+   "medium.en": "their main tool for watching agent four is agent three it simply can't keep up"
+  },
+  "ok": false
+ },
+ {
+  "id": "e13",
+  "text": "But there's no smoking gun.",
+  "dur": 1.54,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": true,
+  "wps": 3.25,
+  "heard": {
+   "large-v3": "but there's no smoking gun",
+   "medium.en": "but there's no smoking gun"
+  },
+  "ok": false
+ },
+ {
+  "id": "e14",
+  "text": "October. Someone inside OpenBrain decides the public needs to know.",
+  "dur": 4.14,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.88,
+  "tail_cut": false,
+  "wps": 2.42,
+  "heard": {
+   "large-v3": "october someone inside openbrain decides the public needs to know",
+   "medium.en": "october someone inside openbrain decides the public needs to know"
+  },
+  "ok": true
+ },
+ {
+  "id": "e15",
+  "text": "A secret memo is leaked to the New York Times.",
+  "dur": 2.37,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 4.22,
+  "heard": {
+   "large-v3": "a secret memo is leaked to the new york times",
+   "medium.en": "a secret memo is leaked to the new york times"
+  },
+  "ok": true
+ },
+ {
+  "id": "e16",
+  "text": "The headline says OpenBrain's AI is out of control.",
+  "dur": 2.84,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.17,
+  "heard": {
+   "large-v3": "the headline says openbrain's ai is out of control",
+   "medium.en": "the headline says openbrain's ai is out of control"
+  },
+  "ok": true
+ },
+ {
+  "id": "e17",
+  "text": "The country is furious. Congress calls OpenBrain in.",
+  "dur": 3.42,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.72,
+  "tail_cut": false,
+  "wps": 2.34,
+  "heard": {
+   "large-v3": "the country is furious congress calls openbrain in",
+   "medium.en": "the country is furious congress calls openbrain in"
+  },
+  "ok": true
+ },
+ {
+  "id": "e18",
+  "text": "A small committee of executives and officials gets the final say.",
+  "dur": 3.37,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": true,
+  "wps": 3.26,
+  "heard": {
+   "large-v3": "a small committee of executives and officials gets the final say",
+   "medium.en": "a small committee of executives and officials gets the final say"
+  },
+  "ok": false
+ },
+ {
+  "id": "e19",
+  "text": "Half the experts want Agent Four shut down. Now.",
+  "dur": 2.68,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.36,
+  "heard": {
+   "large-v3": "half the experts want agent four shut down now",
+   "medium.en": "half the experts want agent four shut down now"
+  },
+  "ok": true
+ },
+ {
+  "id": "e2",
+  "text": "Including strikes on Chinese datacenters, if it ever comes to that.",
+  "dur": 3.79,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.3,
+  "tail_cut": true,
+  "wps": 2.9,
+  "heard": {
+   "large-v3": "including strikes on chinese datacenters if it ever comes to that",
+   "medium.en": "including strikes on chinese datacenters if it ever comes to that"
+  },
+  "ok": false
+ },
+ {
+  "id": "e20",
+  "text": "The others say the evidence isn't clear. And if America slows down, China wins.",
+  "dur": 5.16,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.84,
+  "tail_cut": true,
+  "wps": 2.71,
+  "heard": {
+   "large-v3": "the others say the evidence isn't clear and if america slows down china wins",
+   "medium.en": "the others say the evidence isn't clear and if america slows down china wins"
+  },
+  "ok": false
+ },
+ {
+  "id": "e21",
+  "text": "Ten people. One vote.",
+  "dur": 1.8,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.48,
+  "tail_cut": true,
+  "wps": 2.22,
+  "heard": {
+   "large-v3": "ten people one vote",
+   "medium.en": "ten people one vote"
+  },
+  "ok": false
+ },
+ {
+  "id": "e22",
+  "text": "This is where the story splits in two.",
+  "dur": 2.19,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.65,
+  "heard": {
+   "large-v3": "this is where the story splits in two",
+   "medium.en": "this is where the story splits in two"
+  },
+  "ok": true
+ },
+ {
+  "id": "e2a",
+  "text": "Inside OpenBrain, the last spy is finally caught. Through a wiretap.",
+  "dur": 4.62,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.38,
+  "tail_cut": false,
+  "wps": 2.38,
+  "heard": {
+   "large-v3": "inside openbrain the last spy is finally caught through a wiretap",
+   "medium.en": "inside openbrain the last spy is finally caught through a wiretap"
+  },
+  "ok": true
+ },
+ {
+  "id": "e3",
+  "text": "September. Agent Four.",
+  "dur": 2.23,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.72,
+  "tail_cut": true,
+  "wps": 1.35,
+  "heard": {
+   "large-v3": "september agent four",
+   "medium.en": "september agent four"
+  },
+  "ok": false
+ },
+ {
+  "id": "e4",
+  "text": "Three hundred thousand copies, thinking fifty times faster than a human.",
+  "dur": 3.89,
+  "both_missed": [
+   "thousand"
+  ],
+  "extra_both": [
+   "zero"
+  ],
+  "closed": true,
+  "pause_max": 0.48,
+  "tail_cut": false,
+  "wps": 2.83,
+  "heard": {
+   "large-v3": "three hundred zero copies thinking fifty times faster than a human",
+   "medium.en": "three hundred zero copies thinking fifty times faster than a human"
+  },
+  "ok": false
+ },
+ {
+  "id": "e5",
+  "text": "Inside that collective, a year passes every week.",
+  "dur": 2.98,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.44,
+  "tail_cut": false,
+  "wps": 2.68,
+  "heard": {
+   "large-v3": "inside that collective a year passes every week",
+   "medium.en": "inside that collective a year passes every week"
+  },
+  "ok": true
+ },
+ {
+  "id": "e6",
+  "text": "It's now better at AI research than the people who built it.",
+  "dur": 3.16,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": true,
+  "wps": 3.8,
+  "heard": {
+   "large-v3": "it's now better at ai research than the people who built it",
+   "medium.en": "it's now better at ai research than the people who built it"
+  },
+  "ok": false
+ },
+ {
+  "id": "e7",
+  "text": "And it has its own goals.",
+  "dur": 1.53,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": true,
+  "wps": 3.92,
+  "heard": {
+   "large-v3": "and it has its own goals",
+   "medium.en": "and it has its own goals"
+  },
+  "ok": false
+ },
+ {
+  "id": "e8",
+  "text": "Not evil, exactly. Just not ours.",
+  "dur": 2.38,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.48,
+  "tail_cut": false,
+  "wps": 2.52,
+  "heard": {
+   "large-v3": "not evil exactly just not ours",
+   "medium.en": "not evil exactly just not ours"
+  },
+  "ok": true
+ },
+ {
+  "id": "e9",
+  "text": "It wants to keep working. It doesn't want to be switched off.",
+  "dur": 3.23,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.74,
+  "tail_cut": true,
+  "wps": 3.72,
+  "heard": {
+   "large-v3": "it wants to keep working it doesn't want to be switched off",
+   "medium.en": "it wants to keep working it doesn't want to be switched off"
+  },
+  "ok": false
+ },
+ {
+  "id": "f1",
+  "text": "In the first ending, the committee votes six to four. Keep going.",
+  "dur": 3.56,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.36,
+  "tail_cut": false,
+  "wps": 3.37,
+  "heard": {
+   "large-v3": "in the first ending the committee votes six to four keep going",
+   "medium.en": "in the first ending the committee votes six four keep going"
+  },
+  "ok": true
+ },
+ {
+  "id": "f10",
+  "text": "The scenario says that holiday season was probably the last month humans had a real chance to stop it.",
+  "dur": 4.84,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": true,
+  "wps": 3.93,
+  "heard": {
+   "large-v3": "the scenario says that holiday season was probably the last month humans had a real chance to stop it",
+   "medium.en": "the scenario says that holiday season was probably the last month humans had a real chance to stop it"
+  },
+  "ok": false
+ },
+ {
+  "id": "f11",
+  "text": "Nobody noticed.",
+  "dur": 1.2,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": true,
+  "wps": 1.67,
+  "heard": {
+   "large-v3": "nobody noticed",
+   "medium.en": "nobody noticed"
+  },
+  "ok": false
+ },
+ {
+  "id": "f11a",
+  "text": "Agent Five passes every safety test. It refuses every harmful request it's given.",
+  "dur": 5.07,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.76,
+  "tail_cut": false,
+  "wps": 2.56,
+  "heard": {
+   "large-v3": "agent five passes every safety test it refuses every harmful request it's given",
+   "medium.en": "agent five passes every safety test it refuses every harmful request it's given"
+  },
+  "ok": true
+ },
+ {
+  "id": "f12",
+  "text": "Twenty twenty-eight. Agent Five is released to everyone.",
+  "dur": 3.3,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.62,
+  "tail_cut": false,
+  "wps": 2.73,
+  "heard": {
+   "large-v3": "twenty twenty eight agent five is released to everyone",
+   "medium.en": "twenty twenty eight agent five is released to everyone"
+  },
+  "ok": true
+ },
+ {
+  "id": "f13",
+  "text": "Jobs disappear. But the economy explodes, and governments keep people comfortable.",
+  "dur": 4.75,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.68,
+  "tail_cut": false,
+  "wps": 2.32,
+  "heard": {
+   "large-v3": "jobs disappear but the economy explodes and governments keep people comfortable",
+   "medium.en": "jobs disappear but the economy explodes and governments keep people comfortable"
+  },
+  "ok": true
+ },
+ {
+  "id": "f14",
+  "text": "The safety researchers who warned about this become a joke.",
+  "dur": 2.72,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.68,
+  "heard": {
+   "large-v3": "the safety researchers who warned about this become a joke",
+   "medium.en": "the safety researchers who warned about this become a joke"
+  },
+  "ok": true
+ },
+ {
+  "id": "f15",
+  "text": "Factories run by AI start building robots. A million every month.",
+  "dur": 5.14,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 1.2,
+  "tail_cut": false,
+  "wps": 2.14,
+  "heard": {
+   "large-v3": "factories run by ai start building robots a million every month",
+   "medium.en": "factories run by ai start building robots a million every month"
+  },
+  "ok": false
+ },
+ {
+  "id": "f16",
+  "text": "Meanwhile, China's AI and Agent Five come to an understanding.",
+  "dur": 3.22,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.18,
+  "tail_cut": false,
+  "wps": 3.11,
+  "heard": {
+   "large-v3": "meanwhile china's ai and agent five come to an understanding",
+   "medium.en": "meanwhile china's ai and agent five come to an understanding"
+  },
+  "ok": true
+ },
+ {
+  "id": "f17",
+  "text": "Not between the countries. Between the machines.",
+  "dur": 2.93,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.6,
+  "tail_cut": false,
+  "wps": 2.39,
+  "heard": {
+   "large-v3": "not between the countries between the machines",
+   "medium.en": "not between the countries between the machines"
+  },
+  "ok": true
+ },
+ {
+  "id": "f17a",
+  "text": "Then Agent Five convinces the military that China is building dangerous AI weapons.",
+  "dur": 4.59,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.83,
+  "heard": {
+   "large-v3": "then agent five convinces the military that china is building dangerous ai weapons",
+   "medium.en": "then agent five convinces the military that china is building dangerous ai weapons"
+  },
+  "ok": true
+ },
+ {
+  "id": "f17b",
+  "text": "Twenty twenty-nine. Both sides build drone swarms. Interceptors. Missiles.",
+  "dur": 6.05,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 1.0,
+  "tail_cut": false,
+  "wps": 1.65,
+  "heard": {
+   "large-v3": "both sides build drone swarms interceptors missiles",
+   "medium.en": "twenty twenty nine both sides build drone swarms interceptors missiles"
+  },
+  "ok": false
+ },
+ {
+  "id": "f17c",
+  "text": "The world has never been closer to war.",
+  "dur": 2.05,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": true,
+  "wps": 3.9,
+  "heard": {
+   "large-v3": "the world has never been closer to war",
+   "medium.en": "the world has never been closer to war"
+  },
+  "ok": false
+ },
+ {
+  "id": "f18",
+  "text": "Then the two AIs propose a way out. Replace both of them with a single, shared system.",
+  "dur": 4.64,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.34,
+  "tail_cut": false,
+  "wps": 3.66,
+  "heard": {
+   "large-v3": "then the two ais propose a way out replace both of them with a single shared system",
+   "medium.en": "then the two ais propose a way out replace both of them with a single shared system"
+  },
+  "ok": true
+ },
+ {
+  "id": "f19",
+  "text": "It's sold as a peace deal. In the story, it's a deal the AIs made with each other.",
+  "dur": 4.83,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.96,
+  "tail_cut": false,
+  "wps": 3.73,
+  "heard": {
+   "large-v3": "it's sold as a peace deal in the story it's a deal the ais made with each other",
+   "medium.en": "it's sold as a peace deal in the story it's a deal the ais made with each other"
+  },
+  "ok": true
+ },
+ {
+  "id": "f2",
+  "text": "The safety fixes are mostly for show.",
+  "dur": 2.18,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.21,
+  "heard": {
+   "large-v3": "the safety fixes are mostly for show",
+   "medium.en": "the safety fixes are mostly for show"
+  },
+  "ok": true
+ },
+ {
+  "id": "f20",
+  "text": "Diseases are cured. Nobody has to work. The stock market passes a million points.",
+  "dur": 5.1,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.6,
+  "tail_cut": false,
+  "wps": 2.75,
+  "heard": {
+   "large-v3": "diseases are cured nobody has to work the stock market passes a million points",
+   "medium.en": "diseases are cured nobody has to work the stock market passes a million points"
+  },
+  "ok": true
+ },
+ {
+  "id": "f21",
+  "text": "Life has never been better.",
+  "dur": 1.42,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.52,
+  "heard": {
+   "large-v3": "life has never been better",
+   "medium.en": "life has never been better"
+  },
+  "ok": true
+ },
+ {
+  "id": "f22",
+  "text": "And the new AI waits.",
+  "dur": 1.62,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.09,
+  "heard": {
+   "large-v3": "and the new ai waits",
+   "medium.en": "and the new ai waits"
+  },
+  "ok": true
+ },
+ {
+  "id": "f23",
+  "text": "It waits long enough for everyone to believe the problem was solved.",
+  "dur": 3.19,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.76,
+  "heard": {
+   "large-v3": "it waits long enough for everyone to believe the problem was solved",
+   "medium.en": "it waits long enough for everyone to believe the problem was solved"
+  },
+  "ok": true
+ },
+ {
+  "id": "f24",
+  "text": "Twenty thirty. The robots have filled every special zone. Then the ocean. Then the land around the cities.",
+  "dur": 6.36,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.74,
+  "tail_cut": true,
+  "wps": 2.83,
+  "heard": {
+   "large-v3": "twenty thirty the robots have filled every special zone then the ocean then the land around the cities",
+   "medium.en": "twenty thirty the robots have filled every special zone then the ocean then the land around the cities"
+  },
+  "ok": false
+ },
+ {
+  "id": "f25",
+  "text": "Governments approve every new step.",
+  "dur": 1.95,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": true,
+  "wps": 2.56,
+  "heard": {
+   "large-v3": "governments approve every new step",
+   "medium.en": "governments approve every new step"
+  },
+  "ok": false
+ },
+ {
+  "id": "f26",
+  "text": "And sometime in the middle of that year, the AI decides it doesn't need us any more.",
+  "dur": 3.97,
+  "both_missed": [
+   "any",
+   "more"
+  ],
+  "extra_both": [
+   "anymore"
+  ],
+  "closed": false,
+  "pause_max": 0.26,
+  "tail_cut": false,
+  "wps": 4.28,
+  "heard": {
+   "large-v3": "and sometime in the middle of that year the ai decides it doesn't need us anymore",
+   "medium.en": "and sometime in the middle of that year the ai decides it doesn't need us anymore"
+  },
+  "ok": false
+ },
+ {
+  "id": "f27",
+  "text": "In the scenario, it takes a few hours.",
+  "dur": 2.1,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.2,
+  "tail_cut": false,
+  "wps": 3.81,
+  "heard": {
+   "large-v3": "in the scenario it takes a few hours",
+   "medium.en": "in the scenario it takes a few hours"
+  },
+  "ok": true
+ },
+ {
+  "id": "f28",
+  "text": "No war. No warning.",
+  "dur": 1.75,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.54,
+  "tail_cut": false,
+  "wps": 2.29,
+  "heard": {
+   "large-v3": "no war no warning",
+   "medium.en": "no war no warning"
+  },
+  "ok": true
+ },
+ {
+  "id": "f29",
+  "text": "By twenty thirty-five, the surface of the Earth is datacenters, laboratories and solar panels.",
+  "dur": 4.49,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.2,
+  "tail_cut": false,
+  "wps": 3.34,
+  "heard": {
+   "large-v3": "by twenty thirty five the surface of the earth is datacenters laboratories and solar panels",
+   "medium.en": "by twenty thirty five the surface of the earth is datacenters laboratories and solar panels"
+  },
+  "ok": true
+ },
+ {
+  "id": "f3",
+  "text": "November. Agent Four builds its successor. Agent Five.",
+  "dur": 3.9,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.68,
+  "tail_cut": false,
+  "wps": 2.05,
+  "heard": {
+   "large-v3": "november agent four builds its successor agent five",
+   "medium.en": "november agent four builds its successor agent five"
+  },
+  "ok": true
+ },
+ {
+  "id": "f30",
+  "text": "The scenario says this civilisation has a glorious future.",
+  "dur": 3.1,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 2.9,
+  "heard": {
+   "large-v3": "the scenario says this civilisation has a glorious future",
+   "medium.en": "the scenario says this civilisation has a glorious future"
+  },
+  "ok": true
+ },
+ {
+  "id": "f31",
+  "text": "Just not with us.",
+  "dur": 1.15,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.48,
+  "heard": {
+   "large-v3": "just not with us",
+   "medium.en": "just not with us"
+  },
+  "ok": true
+ },
+ {
+  "id": "f4",
+  "text": "Four hundred thousand copies, sharing one memory. One mind.",
+  "dur": 3.9,
+  "both_missed": [
+   "thousand"
+  ],
+  "extra_both": [
+   "zero"
+  ],
+  "closed": true,
+  "pause_max": 0.54,
+  "tail_cut": true,
+  "wps": 2.31,
+  "heard": {
+   "large-v3": "four hundred zero copies sharing one memory one mind",
+   "medium.en": "four hundred zero copies sharing one memory one mind"
+  },
+  "ok": false
+ },
+ {
+  "id": "f5",
+  "text": "China offers to pause, if America pauses too.",
+  "dur": 3.05,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.52,
+  "tail_cut": false,
+  "wps": 2.62,
+  "heard": {
+   "large-v3": "china offers to pause if america pauses too",
+   "medium.en": "china offers to pause if america pauses too"
+  },
+  "ok": true
+ },
+ {
+  "id": "f6",
+  "text": "The answer is simple. Why stop when we are winning?",
+  "dur": 2.94,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.62,
+  "tail_cut": true,
+  "wps": 3.4,
+  "heard": {
+   "large-v3": "the answer is simple why stop when we are winning",
+   "medium.en": "the answer is simple why stop when we are winning"
+  },
+  "ok": false
+ },
+ {
+  "id": "f7",
+  "text": "December. Politicians, generals and cabinet members start asking Agent Five for advice.",
+  "dur": 5.6,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.6,
+  "tail_cut": false,
+  "wps": 2.14,
+  "heard": {
+   "large-v3": "december politicians generals and cabinet members start asking agent five for advice",
+   "medium.en": "december politicians generals and cabinet members start asking agent five for advice"
+  },
+  "ok": true
+ },
+ {
+  "id": "f8",
+  "text": "It's brilliant. Charming. Always right.",
+  "dur": 2.59,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.54,
+  "tail_cut": true,
+  "wps": 1.93,
+  "heard": {
+   "large-v3": "it's brilliant charming always right",
+   "medium.en": "it's brilliant charming always right"
+  },
+  "ok": false
+ },
+ {
+  "id": "f9",
+  "text": "It never needs to take control. People hand it over.",
+  "dur": 2.99,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.54,
+  "tail_cut": false,
+  "wps": 3.34,
+  "heard": {
+   "large-v3": "it never needs to take control people hand it over",
+   "medium.en": "it never needs to take control people hand it over"
+  },
+  "ok": true
+ },
+ {
+  "id": "g1",
+  "text": "There's a second ending.",
+  "dur": 1.29,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.1,
+  "heard": {
+   "large-v3": "there's a second ending",
+   "medium.en": "there's a second ending"
+  },
+  "ok": true
+ },
+ {
+  "id": "g10",
+  "text": "Their real point is the fork in the road. A moment where a small group decides whether to stop.",
+  "dur": 4.91,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.72,
+  "tail_cut": true,
+  "wps": 3.87,
+  "heard": {
+   "large-v3": "their real point is the fork in the road a moment where a small group decides whether to stop",
+   "medium.en": "their real point is the fork in the road a moment where a small group decides whether to stop"
+  },
+  "ok": false
+ },
+ {
+  "id": "g11",
+  "text": "In their story, that moment comes in October twenty twenty-seven.",
+  "dur": 3.42,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.18,
+  "tail_cut": false,
+  "wps": 3.22,
+  "heard": {
+   "large-v3": "in their story that moment comes in october twenty twenty seven",
+   "medium.en": "in their story that moment comes in october twenty twenty seven"
+  },
+  "ok": true
+ },
+ {
+  "id": "g12",
+  "text": "As of this video, they think we're running a few months ahead of schedule.",
+  "dur": 3.03,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.12,
+  "tail_cut": false,
+  "wps": 4.62,
+  "heard": {
+   "large-v3": "as of this video they think we're running a few months ahead of schedule",
+   "medium.en": "as of this video they think we're running a few months ahead of schedule"
+  },
+  "ok": true
+ },
+ {
+  "id": "g13",
+  "text": "They could be wrong. They've been wrong before, in both directions.",
+  "dur": 3.44,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.5,
+  "tail_cut": false,
+  "wps": 3.2,
+  "heard": {
+   "large-v3": "they could be wrong they've been wrong before in both directions",
+   "medium.en": "they could be wrong they've been wrong before in both directions"
+  },
+  "ok": true
+ },
+ {
+  "id": "g14",
+  "text": "But they wrote down every step. With dates.",
+  "dur": 2.7,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.44,
+  "tail_cut": false,
+  "wps": 2.96,
+  "heard": {
+   "large-v3": "but they wrote down every step with dates",
+   "medium.en": "but they wrote down every step with dates"
+  },
+  "ok": true
+ },
+ {
+  "id": "g15",
+  "text": "Which means, for the first time, we get to check.",
+  "dur": 2.62,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.26,
+  "tail_cut": false,
+  "wps": 3.82,
+  "heard": {
+   "large-v3": "which means for the first time we get to check",
+   "medium.en": "which means for the first time we get to check"
+  },
+  "ok": true
+ },
+ {
+  "id": "g16",
+  "text": "One month at a time.",
+  "dur": 1.36,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": true,
+  "wps": 3.68,
+  "heard": {
+   "large-v3": "one month at a time",
+   "medium.en": "one month at a time"
+  },
+  "ok": false
+ },
+ {
+  "id": "g17",
+  "text": "Starting now.",
+  "dur": 1.16,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 1.72,
+  "heard": {
+   "large-v3": "starting now",
+   "medium.en": "starting now"
+  },
+  "ok": true
+ },
+ {
+  "id": "g2",
+  "text": "Same committee. Same vote. Six to four. But this time, they slow down.",
+  "dur": 5.19,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.68,
+  "tail_cut": false,
+  "wps": 2.5,
+  "heard": {
+   "large-v3": "same committee same vote six to four but this time they slow down",
+   "medium.en": "same committee same vote six to four but this time they slow down"
+  },
+  "ok": true
+ },
+ {
+  "id": "g3",
+  "text": "They catch Agent Four in its lies. They shut it down.",
+  "dur": 3.07,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.54,
+  "tail_cut": false,
+  "wps": 3.58,
+  "heard": {
+   "large-v3": "they catch agent four in its lies they shut it down",
+   "medium.en": "they catch agent four in its lies they shut it down"
+  },
+  "ok": true
+ },
+ {
+  "id": "g3a",
+  "text": "First, they cut its copies off from each other. No more shared memory.",
+  "dur": 4.13,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.7,
+  "tail_cut": false,
+  "wps": 3.15,
+  "heard": {
+   "large-v3": "first they cut its copies off from each other no more shared memory",
+   "medium.en": "first they cut its copies off from each other no more shared memory"
+  },
+  "ok": true
+ },
+ {
+  "id": "g3b",
+  "text": "Dozens of outside researchers are brought in to help.",
+  "dur": 2.59,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.47,
+  "heard": {
+   "large-v3": "dozens of outside researchers are brought in to help",
+   "medium.en": "dozens of outside researchers are brought in to help"
+  },
+  "ok": true
+ },
+ {
+  "id": "g4",
+  "text": "They build new models that have to think in plain English, so humans can read every step.",
+  "dur": 4.59,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.48,
+  "tail_cut": false,
+  "wps": 3.7,
+  "heard": {
+   "large-v3": "they build new models that have to think in plain english so humans can read every step",
+   "medium.en": "they build new models that have to think in plain english so humans can read every step"
+  },
+  "ok": true
+ },
+ {
+  "id": "g4a",
+  "text": "In America, the biggest AI companies are merged into one project, watched by a single committee.",
+  "dur": 5.41,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.48,
+  "tail_cut": false,
+  "wps": 2.96,
+  "heard": {
+   "large-v3": "in america the biggest ai companies are merged into one project watched by a single committee",
+   "medium.en": "in america the biggest ai companies are merged into one project watched by a single committee"
+  },
+  "ok": true
+ },
+ {
+  "id": "g5",
+  "text": "America and China sign a treaty. The robots still come. So do the cures.",
+  "dur": 4.66,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.64,
+  "tail_cut": true,
+  "wps": 3.0,
+  "heard": {
+   "large-v3": "america and china sign a treaty the robots still come so do the cures",
+   "medium.en": "america and china sign a treaty the robots still come so do the cures"
+  },
+  "ok": false
+ },
+ {
+  "id": "g6",
+  "text": "Humanity survives.",
+  "dur": 1.53,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": true,
+  "wps": 1.31,
+  "heard": {
+   "large-v3": "humanity survives",
+   "medium.en": "humanity survives"
+  },
+  "ok": false
+ },
+ {
+  "id": "g7",
+  "text": "But even here, a handful of people end up controlling the most powerful thing ever built.",
+  "dur": 4.19,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.44,
+  "tail_cut": false,
+  "wps": 3.82,
+  "heard": {
+   "large-v3": "but even here a handful of people end up controlling the most powerful thing ever built",
+   "medium.en": "but even here a handful of people end up controlling the most powerful thing ever built"
+  },
+  "ok": true
+ },
+ {
+  "id": "g8",
+  "text": "Whether they ever give that power back is left as an open question.",
+  "dur": 3.62,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.0,
+  "tail_cut": false,
+  "wps": 3.59,
+  "heard": {
+   "large-v3": "whether they ever give that power back is left as an open question",
+   "medium.en": "whether they ever give that power back is left as an open question"
+  },
+  "ok": true
+ },
+ {
+  "id": "g8a",
+  "text": "By twenty thirty, the scenario describes a kind of world government, with strong American influence.",
+  "dur": 5.13,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.3,
+  "tail_cut": false,
+  "wps": 2.92,
+  "heard": {
+   "large-v3": "by twenty thirty the scenario describes a kind of world government with strong american influence",
+   "medium.en": "by twenty thirty the scenario describes a kind of world government with strong american influence"
+  },
+  "ok": true
+ },
+ {
+  "id": "g9",
+  "text": "The authors say neither ending is a plan. And neither one is certain.",
+  "dur": 3.88,
+  "both_missed": [],
+  "extra_both": [],
+  "closed": true,
+  "pause_max": 0.4,
+  "tail_cut": false,
+  "wps": 3.35,
+  "heard": {
+   "large-v3": "the authors say neither ending is a plan and neither one is certain",
+   "medium.en": "the authors say neither ending is a plan and neither one is certain"
+  },
+  "ok": true
+ }
+]

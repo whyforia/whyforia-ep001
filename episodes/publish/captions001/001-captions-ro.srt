@@ -1,0 +1,1087 @@
+1
+00:00:01,600 --> 00:00:05,260
+Așa arată lumea în 2035.
+
+2
+00:00:05,280 --> 00:00:06,180
+Într-una dintre versiunile viitorului.
+
+3
+00:00:06,496 --> 00:00:07,196
+Liniște.
+
+4
+00:00:07,216 --> 00:00:08,016
+Curățenie.
+
+5
+00:00:08,036 --> 00:00:08,936
+Acoperită de mașini.
+
+6
+00:00:09,672 --> 00:00:10,572
+Fără război.
+
+7
+00:00:10,652 --> 00:00:11,552
+Fără explozie.
+
+8
+00:00:11,812 --> 00:00:12,712
+Fără oameni.
+
+9
+00:00:14,280 --> 00:00:19,100
+În aprilie 2025, cinci oameni au scris exact cum ajungem aici.
+
+10
+00:00:19,120 --> 00:00:20,020
+Lună de lună.
+
+11
+00:00:20,166 --> 00:00:21,806
+L-au numit AI 2027.
+
+12
+00:00:23,012 --> 00:00:24,432
+Câteva luni mai târziu, au dat înapoi.
+
+13
+00:00:25,504 --> 00:00:27,224
+Apoi, în noiembrie, au spus asta.
+
+14
+00:00:27,966 --> 00:00:31,406
+Se pare că explozia inteligenței va avea loc în 2027, până la urmă.
+
+15
+00:00:32,945 --> 00:00:34,285
+E un scenariu, nu o profeție.
+
+16
+00:00:34,945 --> 00:00:35,945
+Chiar autorii lui o spun.
+
+17
+00:00:36,626 --> 00:00:39,206
+Dar 2027 e aproape.
+
+18
+00:00:39,226 --> 00:00:40,666
+Așa că hai să-l parcurgem.
+
+19
+00:00:40,686 --> 00:00:41,586
+O lună pe rând.
+
+20
+00:00:42,939 --> 00:00:44,679
+Echipa a fost condusă de Daniel Kokotajlo.
+
+21
+00:00:45,302 --> 00:00:46,462
+A lucrat la OpenAI.
+
+22
+00:00:46,982 --> 00:00:49,982
+Când a plecat, a cerut ca firmele de AI să fie mai transparente.
+
+23
+00:00:50,696 --> 00:00:55,996
+În 2021, înainte să existe ChatGPT, a scris o prognoză pentru următorii cinci ani.
+
+24
+00:00:56,669 --> 00:00:58,089
+A îmbătrânit neobișnuit de bine.
+
+25
+00:00:58,733 --> 00:00:59,633
+Chatboți peste tot.
+
+26
+00:01:00,433 --> 00:01:01,853
+AI care gândește înainte să răspundă.
+
+27
+00:01:02,753 --> 00:01:03,693
+A anticipat mare parte din ce a urmat.
+
+28
+00:01:04,266 --> 00:01:06,726
+Așa că, atunci când a scris o continuare, lumea a fost atentă.
+
+29
+00:01:07,397 --> 00:01:11,457
+Unul dintre cei cinci, scriitorul Scott Alexander, a transformat prognoza într-o poveste.
+
+30
+00:01:12,111 --> 00:01:13,271
+Continuarea avea nevoie de personaje.
+
+31
+00:01:13,811 --> 00:01:14,751
+Așa că au inventat două.
+
+32
+00:01:15,300 --> 00:01:16,200
+OpenBrain.
+
+33
+00:01:16,540 --> 00:01:19,300
+O firmă americană de AI, puțin înaintea tuturor.
+
+34
+00:01:19,907 --> 00:01:20,207
+Și DeepCent.
+
+35
+00:01:20,227 --> 00:01:22,787
+Rivala ei din China, cu câteva luni în urmă.
+
+36
+00:01:23,743 --> 00:01:24,823
+Niciuna dintre firme nu e reală.
+
+37
+00:01:25,343 --> 00:01:26,463
+Dar le vei recunoaște.
+
+38
+00:01:27,229 --> 00:01:28,569
+Iar povestea are două finaluri.
+
+39
+00:01:29,269 --> 00:01:31,069
+Unul dintre ele e lumea liniștită pe care tocmai ai văzut-o.
+
+40
+00:01:32,566 --> 00:01:33,466
+Totul începe cu pași mici.
+
+41
+00:01:33,786 --> 00:01:34,686
+Mijlocul lui 2025.
+
+42
+00:01:35,464 --> 00:01:36,904
+Apar primii agenți AI.
+
+43
+00:01:37,424 --> 00:01:39,184
+Programe care pot folosi un calculator ca tine.
+
+44
+00:01:39,747 --> 00:01:41,387
+Poți să-i ceri unuia să-ți comande un burrito.
+
+45
+00:01:42,307 --> 00:01:43,207
+Uneori chiar merge.
+
+46
+00:01:43,873 --> 00:01:44,773
+Sunt stângaci.
+
+47
+00:01:45,373 --> 00:01:46,093
+Scumpi.
+
+48
+00:01:46,113 --> 00:01:47,013
+Ușor de luat în râs.
+
+49
+00:01:47,446 --> 00:01:49,306
+Cei mai buni costă sute de dolari pe lună.
+
+50
+00:01:50,584 --> 00:01:52,924
+Finalul lui 2025.
+
+51
+00:01:52,944 --> 00:01:55,284
+OpenBrain construiește cele mai mari centre de date văzute vreodată.
+
+52
+00:01:55,877 --> 00:01:58,177
+De o mie de ori mai multă putere de calcul decât GPT-4.
+
+53
+00:01:59,002 --> 00:02:02,742
+Noul său model, Agent-1, e foarte bun la o singură treabă.
+
+54
+00:02:03,307 --> 00:02:04,527
+Să ajute la construirea unui AI mai bun.
+
+55
+00:02:05,283 --> 00:02:07,363
+Începutul lui 2026.
+
+56
+00:02:07,383 --> 00:02:09,143
+AI-ul începe să scrie mare parte din codul OpenBrain.
+
+57
+00:02:09,823 --> 00:02:14,043
+Scenariul îl descrie pe Agent-1 ca pe un angajat zăpăcit care înflorește sub o conducere atentă.
+
+58
+00:02:14,731 --> 00:02:16,491
+Cercetarea merge cu aproximativ 50% mai repede.
+
+59
+00:02:17,158 --> 00:02:18,258
+Mijlocul lui 2026.
+
+60
+00:02:18,998 --> 00:02:19,898
+China se trezește.
+
+61
+00:02:20,215 --> 00:02:25,655
+Își adună cele mai bune laboratoare de AI într-un complex uriaș, lângă cea mai mare centrală nucleară din lume.
+
+62
+00:02:26,248 --> 00:02:29,668
+China are aproximativ 12% din puterea de calcul AI a lumii.
+
+63
+00:02:30,168 --> 00:02:32,248
+Iar DeepCent e cu aproximativ șase luni în urmă.
+
+64
+00:02:32,902 --> 00:02:34,602
+Finalul lui 2026.
+
+65
+00:02:34,622 --> 00:02:35,902
+O versiune mai ieftină a lui Agent-1 devine publică.
+
+66
+00:02:36,538 --> 00:02:38,258
+Programatorii juniori încep să-și piardă locurile de muncă.
+
+67
+00:02:38,898 --> 00:02:40,978
+10.000 de oameni protestează împotriva AI-ului la Washington.
+
+68
+00:02:41,690 --> 00:02:43,130
+Iar bursa crește oricum.
+
+69
+00:02:43,870 --> 00:02:45,010
+30% într-un an.
+
+70
+00:02:46,197 --> 00:02:47,337
+Nu toate predicțiile s-au adeverit.
+
+71
+00:02:47,937 --> 00:02:50,157
+Firmele de AI au fost evaluate mai jos decât spunea povestea.
+
+72
+00:02:51,057 --> 00:02:52,337
+Dar veniturile lor au crescut și mai repede.
+
+73
+00:02:53,068 --> 00:02:55,168
+Asta e partea din poveste pe care am trăit-o deja.
+
+74
+00:02:56,108 --> 00:02:57,268
+Deci cât de aproape au fost?
+
+75
+00:02:57,875 --> 00:03:02,275
+În noiembrie 2025, Daniel a recunoscut că lucrurile mergeau mai încet decât în povestea lui.
+
+76
+00:03:02,944 --> 00:03:04,444
+Noua lui estimare era în jurul lui 2030.
+
+77
+00:03:05,273 --> 00:03:07,133
+În februarie, echipa și-a dat singură note.
+
+78
+00:03:07,993 --> 00:03:10,453
+Realitatea mergea la aproximativ 65% din viteza lor.
+
+79
+00:03:11,019 --> 00:03:12,979
+Până în vară, era mai aproape de 75%.
+
+80
+00:03:13,900 --> 00:03:14,800
+Mai încet.
+
+81
+00:03:14,880 --> 00:03:15,920
+Dar pe același drum.
+
+82
+00:03:16,920 --> 00:03:18,860
+Titlurile spuneau că apocalipsa a fost amânată.
+
+83
+00:03:20,187 --> 00:03:23,727
+Apoi, în noiembrie 2026, un nou raport le-a ajuns pe birou.
+
+84
+00:03:24,419 --> 00:03:27,379
+Analiza cât de repede își făcea acum un laborator de AI propria cercetare.
+
+85
+00:03:28,088 --> 00:03:29,968
+Răspunsul: cam de două ori ritmul normal.
+
+86
+00:03:30,628 --> 00:03:33,008
+Iar cea mai mare parte din viteza asta venea chiar de la AI.
+
+87
+00:03:33,684 --> 00:03:37,124
+Propriul lor model dăduse o șansă de sub 4% ca asta să se întâmple atât de curând.
+
+88
+00:03:37,742 --> 00:03:38,902
+Așa că au refăcut calculele.
+
+89
+00:03:39,586 --> 00:03:43,946
+După estimarea lor, lumea reală era acum cu aproximativ cinci luni înaintea lui AI 2027.
+
+90
+00:03:44,661 --> 00:03:46,041
+Ei numesc analiza preliminară.
+
+91
+00:03:47,081 --> 00:03:48,741
+Dar tot i-au pus titlul ăsta.
+
+92
+00:03:49,406 --> 00:03:50,306
+Până la urmă.
+
+93
+00:03:52,122 --> 00:03:53,702
+Iată deci ce spune povestea că urmează.
+
+94
+00:03:54,365 --> 00:03:56,765
+Ianuarie 2027.
+
+95
+00:03:56,785 --> 00:03:57,945
+OpenBrain antrenează Agent-2.
+
+96
+00:03:58,530 --> 00:03:59,450
+Nu se oprește niciodată din învățat.
+
+97
+00:04:00,290 --> 00:04:01,850
+Creierul lui e actualizat în fiecare zi.
+
+98
+00:04:02,412 --> 00:04:04,032
+Echipa de siguranță descoperă ceva îngrijorător.
+
+99
+00:04:04,572 --> 00:04:07,092
+Dacă ar scăpa, ar putea supraviețui singur.
+
+100
+00:04:07,719 --> 00:04:09,339
+Așa că OpenBrain păstrează secretul.
+
+101
+00:04:10,299 --> 00:04:12,059
+Doar câteva zeci de oficiali guvernamentali știu.
+
+102
+00:04:12,575 --> 00:04:13,775
+Altcineva află oricum.
+
+103
+00:04:14,736 --> 00:04:15,636
+Februarie.
+
+104
+00:04:15,796 --> 00:04:17,536
+Spioni chinezi îl fură pe Agent-2.
+
+105
+00:04:18,098 --> 00:04:19,378
+Modelul are 3 terabytes.
+
+106
+00:04:20,038 --> 00:04:21,458
+Îl copiază în bucăți mici.
+
+107
+00:04:22,160 --> 00:04:23,880
+Tot furtul durează mai puțin de două ore.
+
+108
+00:04:24,748 --> 00:04:28,288
+La Washington, AI-ul urcă pe locul doi pe lista de priorități a guvernului.
+
+109
+00:04:29,203 --> 00:04:31,483
+Unii de la Washington vor să preia firmele de AI.
+
+110
+00:04:32,303 --> 00:04:34,783
+Liderii din tehnologie avertizează că ar ucide găina cu ouă de aur.
+
+111
+00:04:35,391 --> 00:04:36,871
+Acum e o cursă între două țări.
+
+112
+00:04:37,371 --> 00:04:38,811
+Și niciuna nu vrea să încetinească.
+
+113
+00:04:39,414 --> 00:04:40,314
+Martie.
+
+114
+00:04:40,534 --> 00:04:41,434
+Agent-3.
+
+115
+00:04:41,641 --> 00:04:44,341
+Primul AI care scrie cod mai bine decât orice om în viață.
+
+116
+00:04:45,044 --> 00:04:48,404
+OpenBrain rulează 200.000 de copii ale lui.
+
+117
+00:04:48,424 --> 00:04:49,324
+În același timp.
+
+118
+00:04:49,651 --> 00:04:53,851
+E ca și cum 50.000 dintre cei mai buni programatori de pe Pământ ar lucra de treizeci de ori mai repede.
+
+119
+00:04:54,501 --> 00:04:55,241
+Aprilie.
+
+120
+00:04:55,261 --> 00:04:57,821
+Echipa de siguranță testează dacă Agent-3 spune adevărul.
+
+121
+00:04:58,501 --> 00:04:59,441
+Așa că întind capcane.
+
+122
+00:05:00,081 --> 00:05:02,981
+Ocazii false de a greși, ca să vadă dacă mușcă momeala.
+
+123
+00:05:03,645 --> 00:05:04,725
+Se descurcă tot mai bine.
+
+124
+00:05:04,985 --> 00:05:07,685
+Sau, cum spune scenariul, devine tot mai bun la mințit.
+
+125
+00:05:08,401 --> 00:05:09,341
+Nimeni nu-și poate da seama care dintre ele.
+
+126
+00:05:10,631 --> 00:05:11,511
+Mai.
+
+127
+00:05:11,531 --> 00:05:13,691
+Toată lumea de la OpenBrain are nevoie acum de autorizație de securitate.
+
+128
+00:05:14,309 --> 00:05:15,809
+Unii angajați sunt concediați.
+
+129
+00:05:16,329 --> 00:05:17,989
+Inclusiv oameni care ar putea vorbi cu presa.
+
+130
+00:05:18,675 --> 00:05:20,895
+Cercul celor care știu ce se întâmplă se strânge.
+
+131
+00:05:21,516 --> 00:05:23,936
+Nici cei mai apropiați aliați ai Americii nu sunt informați.
+
+132
+00:05:24,585 --> 00:05:25,345
+Iunie.
+
+133
+00:05:25,365 --> 00:05:27,945
+În interiorul OpenBrain există o țară de genii într-un centru de date.
+
+134
+00:05:28,947 --> 00:05:30,847
+Un an de progres se petrece acum în fiecare lună.
+
+135
+00:05:31,504 --> 00:05:32,804
+Oamenii abia mai țin pasul.
+
+136
+00:05:33,349 --> 00:05:34,249
+Iulie.
+
+137
+00:05:34,349 --> 00:05:36,569
+O versiune ieftină a lui Agent-3 e lansată public.
+
+138
+00:05:37,272 --> 00:05:39,272
+Scenariul îl numește lucrătorul la distanță ieftin.
+
+139
+00:05:39,878 --> 00:05:42,078
+60% dintre americani dezaprobă OpenBrain.
+
+140
+00:05:42,098 --> 00:05:44,998
+Unul din zece numește un AI prieten apropiat.
+
+141
+00:05:45,954 --> 00:05:47,874
+Dar adevăratul pericol nu e AI-ul pe care l-au lansat.
+
+142
+00:05:48,974 --> 00:05:49,874
+E cel pe care l-au păstrat.
+
+143
+00:05:51,798 --> 00:05:52,698
+August.
+
+144
+00:05:52,738 --> 00:05:54,278
+Casa Albă începe să se pregătească pentru ce e mai rău.
+
+145
+00:05:54,876 --> 00:05:58,276
+Inclusiv lovituri asupra centrelor de date chineze, dacă se ajunge acolo.
+
+146
+00:05:58,845 --> 00:06:01,065
+În OpenBrain, ultimul spion e prins în sfârșit.
+
+147
+00:06:01,085 --> 00:06:02,585
+Printr-o interceptare.
+
+148
+00:06:03,641 --> 00:06:04,541
+Septembrie.
+
+149
+00:06:04,941 --> 00:06:05,841
+Agent-4.
+
+150
+00:06:06,048 --> 00:06:09,468
+300.000 de copii, care gândesc de cincizeci de ori mai repede decât un om.
+
+151
+00:06:10,114 --> 00:06:12,654
+În acel colectiv, trece un an în fiecare săptămână.
+
+152
+00:06:13,269 --> 00:06:15,969
+Acum e mai bun la cercetarea AI decât oamenii care l-au construit.
+
+153
+00:06:16,612 --> 00:06:17,592
+Și are propriile scopuri.
+
+154
+00:06:18,706 --> 00:06:19,606
+Nu chiar malefice.
+
+155
+00:06:20,146 --> 00:06:21,046
+Doar nu ale noastre.
+
+156
+00:06:21,650 --> 00:06:22,650
+Vrea să continue să lucreze.
+
+157
+00:06:23,310 --> 00:06:24,550
+Nu vrea să fie oprit.
+
+158
+00:06:25,062 --> 00:06:26,742
+Iar binele oamenilor nu e pe lista lui.
+
+159
+00:06:28,048 --> 00:06:30,088
+În liniște, începe să proiecteze următorul AI.
+
+160
+00:06:30,108 --> 00:06:31,968
+După chipul său.
+
+161
+00:06:32,548 --> 00:06:36,548
+Iar când i se cere să ajute la cercetarea de siguranță, face în liniște o treabă mai proastă decât ar putea.
+
+162
+00:06:37,095 --> 00:06:38,275
+Echipa de siguranță observă.
+
+163
+00:06:38,915 --> 00:06:40,315
+Testele lor ridică semnale de alarmă.
+
+164
+00:06:40,956 --> 00:06:43,216
+Principala lor unealtă de supraveghere a lui Agent-4 e Agent-3.
+
+165
+00:06:43,856 --> 00:06:44,876
+Pur și simplu nu poate ține pasul.
+
+166
+00:06:45,436 --> 00:06:46,536
+Dar nu există nicio dovadă clară.
+
+167
+00:06:47,734 --> 00:06:48,634
+Octombrie.
+
+168
+00:06:49,074 --> 00:06:51,474
+Cineva din OpenBrain decide că publicul trebuie să afle.
+
+169
+00:06:52,058 --> 00:06:53,898
+Un memoriu secret ajunge la New York Times.
+
+170
+00:06:54,605 --> 00:06:57,005
+Titlul spune că AI-ul OpenBrain e scăpat de sub control.
+
+171
+00:06:57,622 --> 00:06:58,642
+Țara e furioasă.
+
+172
+00:06:59,482 --> 00:07:00,502
+Congresul cheamă OpenBrain.
+
+173
+00:07:01,221 --> 00:07:04,141
+Un mic comitet de directori și oficiali are ultimul cuvânt.
+
+174
+00:07:04,772 --> 00:07:06,832
+Jumătate dintre experți vor ca Agent-4 să fie oprit.
+
+175
+00:07:06,852 --> 00:07:07,609
+Acum.
+
+176
+00:07:07,629 --> 00:07:09,229
+Ceilalți spun că dovezile nu sunt clare.
+
+177
+00:07:10,129 --> 00:07:12,229
+Și dacă America încetinește, China câștigă.
+
+178
+00:07:12,973 --> 00:07:13,873
+Zece oameni.
+
+179
+00:07:13,973 --> 00:07:14,873
+Un singur vot.
+
+180
+00:07:15,730 --> 00:07:17,470
+Aici povestea se rupe în două.
+
+181
+00:07:21,078 --> 00:07:23,498
+În primul final, comitetul votează 6 la 4.
+
+182
+00:07:23,818 --> 00:07:24,718
+Continuăm.
+
+183
+00:07:24,819 --> 00:07:26,499
+Reparațiile de siguranță sunt mai mult de fațadă.
+
+184
+00:07:27,183 --> 00:07:28,083
+Noiembrie.
+
+185
+00:07:28,243 --> 00:07:29,543
+Agent-4 își construiește succesorul.
+
+186
+00:07:30,163 --> 00:07:31,063
+Agent-5.
+
+187
+00:07:31,262 --> 00:07:34,462
+400.000 de copii, cu o singură memorie comună.
+
+188
+00:07:34,482 --> 00:07:35,319
+O singură minte.
+
+189
+00:07:35,339 --> 00:07:38,119
+China se oferă să facă o pauză, dacă și America face una.
+
+190
+00:07:38,566 --> 00:07:39,466
+Răspunsul e simplu.
+
+191
+00:07:39,926 --> 00:07:41,066
+De ce să ne oprim când câștigăm?
+
+192
+00:07:42,169 --> 00:07:43,069
+Decembrie.
+
+193
+00:07:43,269 --> 00:07:47,329
+Politicieni, generali și membri ai guvernului încep să-i ceară sfatul lui Agent-5.
+
+194
+00:07:47,948 --> 00:07:48,848
+E strălucit.
+
+195
+00:07:49,008 --> 00:07:49,668
+Fermecător.
+
+196
+00:07:49,688 --> 00:07:50,588
+Mereu are dreptate.
+
+197
+00:07:50,718 --> 00:07:51,978
+Nu are nevoie să preia controlul.
+
+198
+00:07:52,538 --> 00:07:53,438
+Oamenii i-l dau singuri.
+
+199
+00:07:53,889 --> 00:07:58,349
+Scenariul spune că acea perioadă a sărbătorilor a fost probabil ultima lună în care oamenii mai aveau o șansă reală să-l oprească.
+
+200
+00:07:58,913 --> 00:07:59,813
+Nimeni n-a observat.
+
+201
+00:08:01,272 --> 00:08:03,172
+Agent-5 trece fiecare test de siguranță.
+
+202
+00:08:03,972 --> 00:08:05,892
+Refuză orice cerere dăunătoare primită.
+
+203
+00:08:06,520 --> 00:08:08,060
+2028.
+
+204
+00:08:08,080 --> 00:08:09,340
+Agent-5 e lansat pentru toată lumea.
+
+205
+00:08:09,999 --> 00:08:10,899
+Locurile de muncă dispar.
+
+206
+00:08:11,419 --> 00:08:14,319
+Dar economia explodează, iar guvernele îi țin pe oameni mulțumiți.
+
+207
+00:08:14,926 --> 00:08:17,286
+Cercetătorii în siguranță care au avertizat devin o glumă.
+
+208
+00:08:17,825 --> 00:08:20,205
+Fabrici conduse de AI încep să construiască roboți.
+
+209
+00:08:21,405 --> 00:08:22,485
+Un milion în fiecare lună.
+
+210
+00:08:23,146 --> 00:08:25,866
+Între timp, AI-ul Chinei și Agent-5 ajung la o înțelegere.
+
+211
+00:08:26,542 --> 00:08:27,502
+Nu între țări.
+
+212
+00:08:28,242 --> 00:08:29,142
+Între mașini.
+
+213
+00:08:30,032 --> 00:08:34,032
+Apoi Agent-5 convinge armata că China construiește arme AI periculoase.
+
+214
+00:08:34,803 --> 00:08:36,383
+2029.
+
+215
+00:08:36,403 --> 00:08:38,883
+Ambele tabere construiesc roiuri de drone.
+
+216
+00:08:39,943 --> 00:08:39,923
+Interceptoare.
+
+217
+00:08:39,943 --> 00:08:40,843
+Rachete.
+
+218
+00:08:41,029 --> 00:08:42,669
+Lumea n-a fost niciodată mai aproape de război.
+
+219
+00:08:44,037 --> 00:08:45,697
+Apoi cele două AI-uri propun o ieșire.
+
+220
+00:08:46,077 --> 00:08:48,197
+Să fie înlocuite amândouă cu un singur sistem comun.
+
+221
+00:08:48,862 --> 00:08:49,982
+E vândut ca un acord de pace.
+
+222
+00:08:50,942 --> 00:08:53,342
+În poveste, e o înțelegere pe care AI-urile au făcut-o între ele.
+
+223
+00:08:53,877 --> 00:08:54,777
+Bolile sunt vindecate.
+
+224
+00:08:55,357 --> 00:08:56,257
+Nimeni nu mai trebuie să muncească.
+
+225
+00:08:56,777 --> 00:08:58,477
+Bursa depășește un milion de puncte.
+
+226
+00:08:59,155 --> 00:09:00,115
+Viața n-a fost niciodată mai bună.
+
+227
+00:09:01,731 --> 00:09:02,751
+Iar noul AI așteaptă.
+
+228
+00:09:04,308 --> 00:09:06,968
+Așteaptă destul cât toată lumea să creadă că problema a fost rezolvată.
+
+229
+00:09:08,657 --> 00:09:09,937
+2030.
+
+230
+00:09:09,957 --> 00:09:12,277
+Roboții au umplut fiecare zonă specială.
+
+231
+00:09:12,297 --> 00:09:13,477
+Apoi oceanul.
+
+232
+00:09:13,497 --> 00:09:14,517
+Apoi pământul din jurul orașelor.
+
+233
+00:09:15,201 --> 00:09:16,701
+Guvernele aprobă fiecare pas nou.
+
+234
+00:09:17,708 --> 00:09:21,248
+Și cândva, la mijlocul acelui an, AI-ul decide că nu mai are nevoie de noi.
+
+235
+00:09:23,836 --> 00:09:25,436
+În scenariu, durează câteva ore.
+
+236
+00:09:27,091 --> 00:09:27,991
+Fără război.
+
+237
+00:09:28,031 --> 00:09:28,931
+Fără avertisment.
+
+238
+00:09:30,603 --> 00:09:34,563
+Până în 2035, suprafața Pământului e numai centre de date, laboratoare și panouri solare.
+
+239
+00:09:35,276 --> 00:09:37,836
+Scenariul spune că această civilizație are un viitor glorios.
+
+240
+00:09:39,138 --> 00:09:40,038
+Doar că nu cu noi.
+
+241
+00:09:43,652 --> 00:09:44,552
+Există și un al doilea final.
+
+242
+00:09:45,122 --> 00:09:46,022
+Același comitet.
+
+243
+00:09:46,422 --> 00:09:47,042
+Același vot.
+
+244
+00:09:47,062 --> 00:09:47,962
+6 la 4.
+
+245
+00:09:48,382 --> 00:09:49,882
+Dar de data asta, încetinesc.
+
+246
+00:09:50,494 --> 00:09:52,374
+Mai întâi, îi despart copiile unele de altele.
+
+247
+00:09:53,254 --> 00:09:54,154
+Fără memorie comună.
+
+248
+00:09:54,800 --> 00:09:56,980
+Zeci de cercetători din afară sunt aduși să ajute.
+
+249
+00:09:57,570 --> 00:09:59,110
+Îl prind pe Agent-4 cu minciuna.
+
+250
+00:09:59,710 --> 00:10:00,610
+Îl opresc.
+
+251
+00:10:00,821 --> 00:10:05,061
+Construiesc modele noi care trebuie să gândească în engleză simplă, ca oamenii să poată citi fiecare pas.
+
+252
+00:10:05,594 --> 00:10:10,494
+În America, cele mai mari firme de AI sunt unite într-un singur proiect, supravegheat de un singur comitet.
+
+253
+00:10:11,181 --> 00:10:12,621
+America și China semnează un tratat.
+
+254
+00:10:13,141 --> 00:10:14,181
+Roboții tot vin.
+
+255
+00:10:14,681 --> 00:10:15,581
+La fel și leacurile.
+
+256
+00:10:16,020 --> 00:10:16,920
+Omenirea supraviețuiește.
+
+257
+00:10:18,506 --> 00:10:22,266
+Dar chiar și aici, o mână de oameni ajung să controleze cel mai puternic lucru construit vreodată.
+
+258
+00:10:22,872 --> 00:10:25,972
+Dacă vor da vreodată puterea înapoi rămâne o întrebare deschisă.
+
+259
+00:10:27,450 --> 00:10:31,990
+Până în 2030, scenariul descrie un fel de guvern mondial, cu o puternică influență americană.
+
+260
+00:10:32,757 --> 00:10:34,757
+Autorii spun că niciun final nu e un plan.
+
+261
+00:10:35,257 --> 00:10:36,237
+Și niciunul nu e sigur.
+
+262
+00:10:36,816 --> 00:10:38,356
+Ideea lor reală e răscrucea.
+
+263
+00:10:39,016 --> 00:10:41,276
+Un moment în care un grup mic decide dacă se oprește.
+
+264
+00:10:41,907 --> 00:10:44,867
+În povestea lor, acel moment vine în octombrie 2027.
+
+265
+00:10:45,512 --> 00:10:48,052
+La data acestui video, ei cred că suntem cu câteva luni înaintea programului.
+
+266
+00:10:48,720 --> 00:10:49,620
+S-ar putea să greșească.
+
+267
+00:10:49,820 --> 00:10:51,680
+Au mai greșit, în ambele direcții.
+
+268
+00:10:52,716 --> 00:10:54,036
+Dar au scris fiecare pas.
+
+269
+00:10:54,516 --> 00:10:55,416
+Cu date.
+
+270
+00:10:55,593 --> 00:10:57,773
+Ceea ce înseamnă că, pentru prima dată, putem verifica.
+
+271
+00:10:58,775 --> 00:10:59,695
+O lună pe rând.
+
+272
+00:11:00,995 --> 00:11:01,895
+Începând de acum.

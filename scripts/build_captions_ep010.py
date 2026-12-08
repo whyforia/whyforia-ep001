@@ -1,7 +1,7 @@
 """Build translated SRTs for ep. 010 from one-line-per-cue text files and check them.
 
-Input:  episodes/publish/captions010/<lang>.txt  (152 lines, same order as the English SRT)
-Output: episodes/publish/captions010/010-captions-<lang>.srt (same timings as 010-captions-en.srt)
+Input:  episodes/publish/captions001/<lang>.txt  (152 lines, same order as the English SRT)
+Output: episodes/publish/captions001/001-captions-<lang>.srt (same timings as 001-captions-en.srt)
 
 Checks (printed, non-zero exit on hard errors):
   - exactly as many non-empty lines as English cues
@@ -13,8 +13,8 @@ Checks (printed, non-zero exit on hard errors):
 import re, sys, pathlib, unicodedata
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
-DIR = ROOT / "episodes/publish/captions010"
-EN_SRT = ROOT / "episodes/publish/010-captions-en.srt"
+DIR = ROOT / "episodes/publish/captions001"
+EN_SRT = ROOT / "episodes/publish/001-captions-en.srt"
 
 blocks = EN_SRT.read_text().strip().split("\n\n")
 times = [b.split("\n")[1] for b in blocks]
@@ -87,7 +87,7 @@ def build(lang):
         if cps > max(25, en_cps * 1.2):
             warns.append(f"cue {i+1} {cps:.0f} cps ({len(l)} chars / {dur[i]:.1f}s)")
     srt = "\n\n".join(f"{i+1}\n{times[i]}\n{lines[i]}" for i in range(N)) + "\n"
-    (DIR / f"010-captions-{lang}.srt").write_text(srt)
+    (DIR / f"001-captions-{lang}.srt").write_text(srt)
     return errs, warns
 
 if __name__ == "__main__":

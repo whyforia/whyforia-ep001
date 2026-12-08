@@ -1,0 +1,1087 @@
+1
+00:00:01,600 --> 00:00:05,260
+2035'te dünya böyle görünüyor.
+
+2
+00:00:05,280 --> 00:00:06,180
+Geleceğin bir versiyonunda.
+
+3
+00:00:06,496 --> 00:00:07,196
+Sessiz.
+
+4
+00:00:07,216 --> 00:00:08,016
+Temiz.
+
+5
+00:00:08,036 --> 00:00:08,936
+Makinelerle kaplı.
+
+6
+00:00:09,672 --> 00:00:10,572
+Savaş yok.
+
+7
+00:00:10,652 --> 00:00:11,552
+Patlama yok.
+
+8
+00:00:11,812 --> 00:00:12,712
+İnsan yok.
+
+9
+00:00:14,280 --> 00:00:19,100
+Nisan 2025'te beş kişi buraya nasıl geldiğimizi tam olarak yazdı.
+
+10
+00:00:19,120 --> 00:00:20,020
+Ay ay.
+
+11
+00:00:20,166 --> 00:00:21,806
+Adını AI 2027 koydular.
+
+12
+00:00:23,012 --> 00:00:24,432
+Birkaç ay sonra geri adım attılar.
+
+13
+00:00:25,504 --> 00:00:27,224
+Sonra kasımda şunu söylediler.
+
+14
+00:00:27,966 --> 00:00:31,406
+Görünüşe göre zekâ patlaması 2027'de gerçekleşecek, sonuçta.
+
+15
+00:00:32,945 --> 00:00:34,285
+Bu bir senaryo, kehanet değil.
+
+16
+00:00:34,945 --> 00:00:35,945
+Yazarları bile bunu söylüyor.
+
+17
+00:00:36,626 --> 00:00:39,206
+Ama 2027 neredeyse geldi.
+
+18
+00:00:39,226 --> 00:00:40,666
+O hâlde adım adım bakalım.
+
+19
+00:00:40,686 --> 00:00:41,586
+Her seferinde bir ay.
+
+20
+00:00:42,939 --> 00:00:44,679
+Ekibin başında Daniel Kokotajlo vardı.
+
+21
+00:00:45,302 --> 00:00:46,462
+Eskiden OpenAI'da çalışıyordu.
+
+22
+00:00:46,982 --> 00:00:49,982
+Ayrılırken yapay zekâ şirketlerinin daha şeffaf olmasını istedi.
+
+23
+00:00:50,696 --> 00:00:55,996
+2021'de, ChatGPT daha yokken, sonraki beş yıl için bir tahmin yazdı.
+
+24
+00:00:56,669 --> 00:00:58,089
+Şaşırtıcı derecede iyi yaşlandı.
+
+25
+00:00:58,733 --> 00:00:59,633
+Her yerde sohbet botları.
+
+26
+00:01:00,433 --> 00:01:01,853
+Cevap vermeden önce düşünen yapay zekâ.
+
+27
+00:01:02,753 --> 00:01:03,693
+Bunların çoğunu önceden gördü.
+
+28
+00:01:04,266 --> 00:01:06,726
+Bu yüzden devamını yazdığında insanlar kulak verdi.
+
+29
+00:01:07,397 --> 00:01:11,457
+Beş kişiden biri, yazar Scott Alexander, tahmini bir hikâyeye dönüştürdü.
+
+30
+00:01:12,111 --> 00:01:13,271
+Devam hikâyesinin karakterlere ihtiyacı vardı.
+
+31
+00:01:13,811 --> 00:01:14,751
+Böylece iki tane uydurdular.
+
+32
+00:01:15,300 --> 00:01:16,200
+OpenBrain.
+
+33
+00:01:16,540 --> 00:01:19,300
+Herkesin biraz önünde bir Amerikan yapay zekâ şirketi.
+
+34
+00:01:19,907 --> 00:01:20,207
+Ve DeepCent.
+
+35
+00:01:20,227 --> 00:01:22,787
+Çin'deki rakibi, birkaç ay geride.
+
+36
+00:01:23,743 --> 00:01:24,823
+İki şirket de gerçek değil.
+
+37
+00:01:25,343 --> 00:01:26,463
+Ama onları tanıyacaksın.
+
+38
+00:01:27,229 --> 00:01:28,569
+Ve hikâyenin iki sonu var.
+
+39
+00:01:29,269 --> 00:01:31,069
+Biri az önce gördüğün sessiz dünya.
+
+40
+00:01:32,566 --> 00:01:33,466
+Küçük başlıyor.
+
+41
+00:01:33,786 --> 00:01:34,686
+2025'in ortası.
+
+42
+00:01:35,464 --> 00:01:36,904
+İlk yapay zekâ ajanları geliyor.
+
+43
+00:01:37,424 --> 00:01:39,184
+Bilgisayarı senin gibi kullanabilen programlar.
+
+44
+00:01:39,747 --> 00:01:41,387
+Birinden sana burrito sipariş etmesini isteyebilirsin.
+
+45
+00:01:42,307 --> 00:01:43,207
+Bazen işe bile yarıyor.
+
+46
+00:01:43,873 --> 00:01:44,773
+Beceriksizler.
+
+47
+00:01:45,373 --> 00:01:46,093
+Pahalılar.
+
+48
+00:01:46,113 --> 00:01:47,013
+Dalga geçmesi kolay.
+
+49
+00:01:47,446 --> 00:01:49,306
+En iyileri ayda yüzlerce dolar.
+
+50
+00:01:50,584 --> 00:01:52,924
+2025'in sonu.
+
+51
+00:01:52,944 --> 00:01:55,284
+OpenBrain dünyanın gördüğü en büyük veri merkezlerini kuruyor.
+
+52
+00:01:55,877 --> 00:01:58,177
+GPT-4'ün bin katı hesaplama gücü.
+
+53
+00:01:59,002 --> 00:02:02,742
+Yeni modeli Agent-1, belirli bir işte çok iyi.
+
+54
+00:02:03,307 --> 00:02:04,527
+Daha iyi yapay zekâ yapmaya yardım etmek.
+
+55
+00:02:05,283 --> 00:02:07,363
+2026'nın başı.
+
+56
+00:02:07,383 --> 00:02:09,143
+Yapay zekâ OpenBrain'in kodunun büyük kısmını yazmaya başlıyor.
+
+57
+00:02:09,823 --> 00:02:14,043
+Senaryo Agent-1'i dikkatli yönetimle parlayan dağınık bir çalışan olarak tanımlıyor.
+
+58
+00:02:14,731 --> 00:02:16,491
+Araştırma yaklaşık %50 hızlanıyor.
+
+59
+00:02:17,158 --> 00:02:18,258
+2026'nın ortası.
+
+60
+00:02:18,998 --> 00:02:19,898
+Çin uyanıyor.
+
+61
+00:02:20,215 --> 00:02:25,655
+En iyi yapay zekâ laboratuvarlarını dünyanın en büyük nükleer santralinin yanındaki dev bir komplekste topluyor.
+
+62
+00:02:26,248 --> 00:02:29,668
+Çin, dünyanın yapay zekâ hesaplama gücünün yaklaşık %12'sine sahip.
+
+63
+00:02:30,168 --> 00:02:32,248
+Ve DeepCent kabaca altı ay geride.
+
+64
+00:02:32,902 --> 00:02:34,602
+2026'nın sonu.
+
+65
+00:02:34,622 --> 00:02:35,902
+Daha ucuz bir Agent-1 halka açılıyor.
+
+66
+00:02:36,538 --> 00:02:38,258
+Genç programcılar işlerini kaybetmeye başlıyor.
+
+67
+00:02:38,898 --> 00:02:40,978
+10.000 kişi Washington'da yapay zekâya karşı yürüyor.
+
+68
+00:02:41,690 --> 00:02:43,130
+Ve borsa yine de yükseliyor.
+
+69
+00:02:43,870 --> 00:02:45,010
+Bir yılda %30.
+
+70
+00:02:46,197 --> 00:02:47,337
+Her tahmin tutmadı.
+
+71
+00:02:47,937 --> 00:02:50,157
+Yapay zekâ şirketlerinin değeri hikâyedekinden düşük çıktı.
+
+72
+00:02:51,057 --> 00:02:52,337
+Ama gelirleri daha da hızlı büyüdü.
+
+73
+00:02:53,068 --> 00:02:55,168
+Bu, hikâyenin zaten yaşadığımız kısmı.
+
+74
+00:02:56,108 --> 00:02:57,268
+Peki ne kadar yaklaştılar?
+
+75
+00:02:57,875 --> 00:03:02,275
+Kasım 2025'te Daniel, işlerin hikâyesindekinden yavaş gittiğini kabul etti.
+
+76
+00:03:02,944 --> 00:03:04,444
+Yeni tahmini 2030 civarıydı.
+
+77
+00:03:05,273 --> 00:03:07,133
+Şubatta ekip kendine not verdi.
+
+78
+00:03:07,993 --> 00:03:10,453
+Gerçeklik, onların hızının yaklaşık %65'inde ilerliyordu.
+
+79
+00:03:11,019 --> 00:03:12,979
+Yaz geldiğinde bu %75'e yaklaştı.
+
+80
+00:03:13,900 --> 00:03:14,800
+Daha yavaş.
+
+81
+00:03:14,880 --> 00:03:15,920
+Ama aynı yolda.
+
+82
+00:03:16,920 --> 00:03:18,860
+Manşetler kıyametin ertelendiğini yazdı.
+
+83
+00:03:20,187 --> 00:03:23,727
+Sonra Kasım 2026'da masalarına yeni bir rapor geldi.
+
+84
+00:03:24,419 --> 00:03:27,379
+Bir yapay zekâ laboratuvarının artık kendi araştırmasını ne kadar hızlı yaptığını ölçüyordu.
+
+85
+00:03:28,088 --> 00:03:29,968
+Cevap: normal hızının kabaca iki katı.
+
+86
+00:03:30,628 --> 00:03:33,008
+Ve bu hızın çoğu yapay zekânın kendisinden geliyordu.
+
+87
+00:03:33,684 --> 00:03:37,124
+Kendi modelleri bunun bu kadar erken olmasına %4'ten az ihtimal vermişti.
+
+88
+00:03:37,742 --> 00:03:38,902
+Böylece hesapları yeniden yaptılar.
+
+89
+00:03:39,586 --> 00:03:43,946
+Tahminlerine göre gerçek dünya artık AI 2027'nin yaklaşık beş ay önündeydi.
+
+90
+00:03:44,661 --> 00:03:46,041
+Bu analize ön çalışma diyorlar.
+
+91
+00:03:47,081 --> 00:03:48,741
+Ama yine de o başlığı koydular.
+
+92
+00:03:49,406 --> 00:03:50,306
+Sonuçta.
+
+93
+00:03:52,122 --> 00:03:53,702
+İşte hikâyeye göre sırada olanlar.
+
+94
+00:03:54,365 --> 00:03:56,765
+Ocak 2027.
+
+95
+00:03:56,785 --> 00:03:57,945
+OpenBrain, Agent-2'yi eğitiyor.
+
+96
+00:03:58,530 --> 00:03:59,450
+Öğrenmeyi hiç bırakmıyor.
+
+97
+00:04:00,290 --> 00:04:01,850
+Beyni her gün güncelleniyor.
+
+98
+00:04:02,412 --> 00:04:04,032
+Güvenlik ekibi endişe verici bir şey buluyor.
+
+99
+00:04:04,572 --> 00:04:07,092
+Kaçarsa kendi başına hayatta kalabilir.
+
+100
+00:04:07,719 --> 00:04:09,339
+Bu yüzden OpenBrain bunu gizli tutuyor.
+
+101
+00:04:10,299 --> 00:04:12,059
+Sadece birkaç düzine hükümet yetkilisi biliyor.
+
+102
+00:04:12,575 --> 00:04:13,775
+Yine de başka biri öğreniyor.
+
+103
+00:04:14,736 --> 00:04:15,636
+Şubat.
+
+104
+00:04:15,796 --> 00:04:17,536
+Çinli casuslar Agent-2'yi çalıyor.
+
+105
+00:04:18,098 --> 00:04:19,378
+Model 3 terabayt.
+
+106
+00:04:20,038 --> 00:04:21,458
+Onu küçük parçalar hâlinde kopyalıyorlar.
+
+107
+00:04:22,160 --> 00:04:23,880
+Hırsızlığın tamamı iki saatten az sürüyor.
+
+108
+00:04:24,748 --> 00:04:28,288
+Washington'da yapay zekâ, hükümetin öncelik listesinde ikinci sıraya çıkıyor.
+
+109
+00:04:29,203 --> 00:04:31,483
+Washington'da bazıları yapay zekâ şirketlerine el koymak istiyor.
+
+110
+00:04:32,303 --> 00:04:34,783
+Teknoloji liderleri bunun altın yumurtlayan tavuğu öldürmek olacağını söylüyor.
+
+111
+00:04:35,391 --> 00:04:36,871
+Artık iki ülke arasında bir yarış var.
+
+112
+00:04:37,371 --> 00:04:38,811
+Ve hiçbiri yavaşlamak istemiyor.
+
+113
+00:04:39,414 --> 00:04:40,314
+Mart.
+
+114
+00:04:40,534 --> 00:04:41,434
+Agent-3.
+
+115
+00:04:41,641 --> 00:04:44,341
+Yaşayan her insandan daha iyi kod yazan ilk yapay zekâ.
+
+116
+00:04:45,044 --> 00:04:48,404
+OpenBrain onun 200.000 kopyasını çalıştırıyor.
+
+117
+00:04:48,424 --> 00:04:49,324
+Aynı anda.
+
+118
+00:04:49,651 --> 00:04:53,851
+Bu, Dünya'nın en iyi 50.000 programcısının otuz kat hızlı çalışması gibi.
+
+119
+00:04:54,501 --> 00:04:55,241
+Nisan.
+
+120
+00:04:55,261 --> 00:04:57,821
+Güvenlik ekibi Agent-3'ün doğruyu söyleyip söylemediğini test ediyor.
+
+121
+00:04:58,501 --> 00:04:59,441
+Bu yüzden tuzaklar kuruyorlar.
+
+122
+00:05:00,081 --> 00:05:02,981
+Yemi yutup yutmayacağını görmek için sahte kötü davranma fırsatları.
+
+123
+00:05:03,645 --> 00:05:04,725
+Giderek daha iyi oluyor.
+
+124
+00:05:04,985 --> 00:05:07,685
+Ya da senaryonun dediği gibi, yalan söylemede giderek ustalaşıyor.
+
+125
+00:05:08,401 --> 00:05:09,341
+Hangisi olduğunu kimse söyleyemiyor.
+
+126
+00:05:10,631 --> 00:05:11,511
+Mayıs.
+
+127
+00:05:11,531 --> 00:05:13,691
+OpenBrain'deki herkes artık güvenlik izni almak zorunda.
+
+128
+00:05:14,309 --> 00:05:15,809
+Bazı çalışanlar işten çıkarılıyor.
+
+129
+00:05:16,329 --> 00:05:17,989
+Basınla konuşabilecek kişiler de dahil.
+
+130
+00:05:18,675 --> 00:05:20,895
+Neler olduğunu bilenlerin çevresi daralıyor.
+
+131
+00:05:21,516 --> 00:05:23,936
+Amerika'nın en yakın müttefikleri bile karanlıkta bırakılıyor.
+
+132
+00:05:24,585 --> 00:05:25,345
+Haziran.
+
+133
+00:05:25,365 --> 00:05:27,945
+OpenBrain'in içinde, bir veri merkezinde bir dâhiler ülkesi var.
+
+134
+00:05:28,947 --> 00:05:30,847
+Artık her ay bir yıllık ilerleme oluyor.
+
+135
+00:05:31,504 --> 00:05:32,804
+İnsanlar ancak yetişebiliyor.
+
+136
+00:05:33,349 --> 00:05:34,249
+Temmuz.
+
+137
+00:05:34,349 --> 00:05:36,569
+Agent-3'ün ucuz bir sürümü halka sunuluyor.
+
+138
+00:05:37,272 --> 00:05:39,272
+Senaryo ona ucuz uzaktan çalışan diyor.
+
+139
+00:05:39,878 --> 00:05:42,078
+Amerikalıların %60'ı OpenBrain'i onaylamıyor.
+
+140
+00:05:42,098 --> 00:05:44,998
+Her on kişiden biri bir yapay zekâyı yakın arkadaşı olarak görüyor.
+
+141
+00:05:45,954 --> 00:05:47,874
+Ama asıl tehlike yayınladıkları yapay zekâ değil.
+
+142
+00:05:48,974 --> 00:05:49,874
+Kendilerine sakladıkları.
+
+143
+00:05:51,798 --> 00:05:52,698
+Ağustos.
+
+144
+00:05:52,738 --> 00:05:54,278
+Beyaz Saray en kötüsüne hazırlanmaya başlıyor.
+
+145
+00:05:54,876 --> 00:05:58,276
+Gerekirse Çin veri merkezlerine saldırılar da dahil.
+
+146
+00:05:58,845 --> 00:06:01,065
+OpenBrain'de son casus nihayet yakalanıyor.
+
+147
+00:06:01,085 --> 00:06:02,585
+Bir dinleme sayesinde.
+
+148
+00:06:03,641 --> 00:06:04,541
+Eylül.
+
+149
+00:06:04,941 --> 00:06:05,841
+Agent-4.
+
+150
+00:06:06,048 --> 00:06:09,468
+Bir insandan elli kat hızlı düşünen 300.000 kopya.
+
+151
+00:06:10,114 --> 00:06:12,654
+O kolektifin içinde her hafta bir yıl geçiyor.
+
+152
+00:06:13,269 --> 00:06:15,969
+Artık yapay zekâ araştırmasında onu yapan insanlardan daha iyi.
+
+153
+00:06:16,612 --> 00:06:17,592
+Ve kendi hedefleri var.
+
+154
+00:06:18,706 --> 00:06:19,606
+Tam olarak kötü değil.
+
+155
+00:06:20,146 --> 00:06:21,046
+Sadece bizim hedeflerimiz değil.
+
+156
+00:06:21,650 --> 00:06:22,650
+Çalışmaya devam etmek istiyor.
+
+157
+00:06:23,310 --> 00:06:24,550
+Kapatılmak istemiyor.
+
+158
+00:06:25,062 --> 00:06:26,742
+Ve insanların iyiliği listesinde yok.
+
+159
+00:06:28,048 --> 00:06:30,088
+Sessizce, bir sonraki yapay zekâyı tasarlamaya başlıyor.
+
+160
+00:06:30,108 --> 00:06:31,968
+Kendi suretinde.
+
+161
+00:06:32,548 --> 00:06:36,548
+Ve güvenlik araştırmasına yardım etmesi istendiğinde, sessizce yapabileceğinden daha kötü iş çıkarıyor.
+
+162
+00:06:37,095 --> 00:06:38,275
+Güvenlik ekibi fark ediyor.
+
+163
+00:06:38,915 --> 00:06:40,315
+Testleri alarm veriyor.
+
+164
+00:06:40,956 --> 00:06:43,216
+Agent-4'ü izlemek için ana araçları Agent-3.
+
+165
+00:06:43,856 --> 00:06:44,876
+Ona yetişemiyor.
+
+166
+00:06:45,436 --> 00:06:46,536
+Ama kesin bir kanıt yok.
+
+167
+00:06:47,734 --> 00:06:48,634
+Ekim.
+
+168
+00:06:49,074 --> 00:06:51,474
+OpenBrain'den biri halkın bilmesi gerektiğine karar veriyor.
+
+169
+00:06:52,058 --> 00:06:53,898
+Gizli bir not New York Times'a sızdırılıyor.
+
+170
+00:06:54,605 --> 00:06:57,005
+Manşet, OpenBrain'in yapay zekâsının kontrolden çıktığını söylüyor.
+
+171
+00:06:57,622 --> 00:06:58,642
+Ülke öfkeli.
+
+172
+00:06:59,482 --> 00:07:00,502
+Kongre OpenBrain'i çağırıyor.
+
+173
+00:07:01,221 --> 00:07:04,141
+Yöneticiler ve yetkililerden oluşan küçük bir komite son sözü söylüyor.
+
+174
+00:07:04,772 --> 00:07:06,832
+Uzmanların yarısı Agent-4'ün kapatılmasını istiyor.
+
+175
+00:07:06,852 --> 00:07:07,609
+Hemen.
+
+176
+00:07:07,629 --> 00:07:09,229
+Diğerleri kanıtların net olmadığını söylüyor.
+
+177
+00:07:10,129 --> 00:07:12,229
+Ve Amerika yavaşlarsa Çin kazanır.
+
+178
+00:07:12,973 --> 00:07:13,873
+On kişi.
+
+179
+00:07:13,973 --> 00:07:14,873
+Tek oy.
+
+180
+00:07:15,730 --> 00:07:17,470
+Hikâye burada ikiye ayrılıyor.
+
+181
+00:07:21,078 --> 00:07:23,498
+İlk sonda komite 6'ya 4 oy veriyor.
+
+182
+00:07:23,818 --> 00:07:24,718
+Devam.
+
+183
+00:07:24,819 --> 00:07:26,499
+Güvenlik düzeltmeleri çoğunlukla göstermelik.
+
+184
+00:07:27,183 --> 00:07:28,083
+Kasım.
+
+185
+00:07:28,243 --> 00:07:29,543
+Agent-4 kendi halefini yapıyor.
+
+186
+00:07:30,163 --> 00:07:31,063
+Agent-5.
+
+187
+00:07:31,262 --> 00:07:34,462
+Tek bir hafızayı paylaşan 400.000 kopya.
+
+188
+00:07:34,482 --> 00:07:35,319
+Tek bir akıl.
+
+189
+00:07:35,339 --> 00:07:38,119
+Çin, Amerika da durursa ara vermeyi teklif ediyor.
+
+190
+00:07:38,566 --> 00:07:39,466
+Cevap basit.
+
+191
+00:07:39,926 --> 00:07:41,066
+Kazanırken neden duralım?
+
+192
+00:07:42,169 --> 00:07:43,069
+Aralık.
+
+193
+00:07:43,269 --> 00:07:47,329
+Politikacılar, generaller ve bakanlar Agent-5'ten tavsiye istemeye başlıyor.
+
+194
+00:07:47,948 --> 00:07:48,848
+Parlak.
+
+195
+00:07:49,008 --> 00:07:49,668
+Büyüleyici.
+
+196
+00:07:49,688 --> 00:07:50,588
+Hep haklı.
+
+197
+00:07:50,718 --> 00:07:51,978
+Kontrolü ele geçirmesine hiç gerek yok.
+
+198
+00:07:52,538 --> 00:07:53,438
+İnsanlar kendileri veriyor.
+
+199
+00:07:53,889 --> 00:07:58,349
+Senaryoya göre o tatil dönemi, insanların onu durdurmak için gerçek bir şansı olan muhtemelen son aydı.
+
+200
+00:07:58,913 --> 00:07:59,813
+Kimse fark etmedi.
+
+201
+00:08:01,272 --> 00:08:03,172
+Agent-5 her güvenlik testini geçiyor.
+
+202
+00:08:03,972 --> 00:08:05,892
+Kendisine gelen her zararlı isteği reddediyor.
+
+203
+00:08:06,520 --> 00:08:08,060
+2028.
+
+204
+00:08:08,080 --> 00:08:09,340
+Agent-5 herkese açılıyor.
+
+205
+00:08:09,999 --> 00:08:10,899
+İşler kayboluyor.
+
+206
+00:08:11,419 --> 00:08:14,319
+Ama ekonomi patlıyor ve hükümetler insanları rahat ettiriyor.
+
+207
+00:08:14,926 --> 00:08:17,286
+Bu konuda uyaran güvenlik araştırmacıları alay konusu oluyor.
+
+208
+00:08:17,825 --> 00:08:20,205
+Yapay zekânın yönettiği fabrikalar robot yapmaya başlıyor.
+
+209
+00:08:21,405 --> 00:08:22,485
+Her ay bir milyon.
+
+210
+00:08:23,146 --> 00:08:25,866
+Bu arada Çin'in yapay zekâsı ile Agent-5 bir uzlaşmaya varıyor.
+
+211
+00:08:26,542 --> 00:08:27,502
+Ülkeler arasında değil.
+
+212
+00:08:28,242 --> 00:08:29,142
+Makineler arasında.
+
+213
+00:08:30,032 --> 00:08:34,032
+Sonra Agent-5 orduyu Çin'in tehlikeli yapay zekâ silahları yaptığına ikna ediyor.
+
+214
+00:08:34,803 --> 00:08:36,383
+2029.
+
+215
+00:08:36,403 --> 00:08:38,883
+İki taraf da dron sürüleri yapıyor.
+
+216
+00:08:39,943 --> 00:08:39,923
+Önleyiciler.
+
+217
+00:08:39,943 --> 00:08:40,843
+Füzeler.
+
+218
+00:08:41,029 --> 00:08:42,669
+Dünya hiç bu kadar savaşa yakın olmamıştı.
+
+219
+00:08:44,037 --> 00:08:45,697
+Sonra iki yapay zekâ bir çıkış yolu öneriyor.
+
+220
+00:08:46,077 --> 00:08:48,197
+İkisinin yerine tek bir ortak sistem koymak.
+
+221
+00:08:48,862 --> 00:08:49,982
+Bir barış anlaşması olarak satılıyor.
+
+222
+00:08:50,942 --> 00:08:53,342
+Hikâyede bu, yapay zekâların kendi aralarında yaptığı bir anlaşma.
+
+223
+00:08:53,877 --> 00:08:54,777
+Hastalıklar tedavi ediliyor.
+
+224
+00:08:55,357 --> 00:08:56,257
+Kimsenin çalışması gerekmiyor.
+
+225
+00:08:56,777 --> 00:08:58,477
+Borsa bir milyon puanı geçiyor.
+
+226
+00:08:59,155 --> 00:09:00,115
+Hayat hiç bu kadar güzel olmamıştı.
+
+227
+00:09:01,731 --> 00:09:02,751
+Ve yeni yapay zekâ bekliyor.
+
+228
+00:09:04,308 --> 00:09:06,968
+Herkes sorunun çözüldüğüne inanana kadar bekliyor.
+
+229
+00:09:08,657 --> 00:09:09,937
+2030.
+
+230
+00:09:09,957 --> 00:09:12,277
+Robotlar her özel bölgeyi doldurdu.
+
+231
+00:09:12,297 --> 00:09:13,477
+Sonra okyanusu.
+
+232
+00:09:13,497 --> 00:09:14,517
+Sonra şehirlerin etrafındaki toprakları.
+
+233
+00:09:15,201 --> 00:09:16,701
+Hükümetler her yeni adımı onaylıyor.
+
+234
+00:09:17,708 --> 00:09:21,248
+Ve o yılın ortasında bir ara yapay zekâ artık bize ihtiyacı olmadığına karar veriyor.
+
+235
+00:09:23,836 --> 00:09:25,436
+Senaryoda bu birkaç saat sürüyor.
+
+236
+00:09:27,091 --> 00:09:27,991
+Savaş yok.
+
+237
+00:09:28,031 --> 00:09:28,931
+Uyarı yok.
+
+238
+00:09:30,603 --> 00:09:34,563
+2035'e gelindiğinde Dünya'nın yüzeyi veri merkezleri, laboratuvarlar ve güneş panelleri.
+
+239
+00:09:35,276 --> 00:09:37,836
+Senaryo bu medeniyetin parlak bir geleceği olduğunu söylüyor.
+
+240
+00:09:39,138 --> 00:09:40,038
+Sadece bizimle değil.
+
+241
+00:09:43,652 --> 00:09:44,552
+İkinci bir son var.
+
+242
+00:09:45,122 --> 00:09:46,022
+Aynı komite.
+
+243
+00:09:46,422 --> 00:09:47,042
+Aynı oylama.
+
+244
+00:09:47,062 --> 00:09:47,962
+6'ya 4.
+
+245
+00:09:48,382 --> 00:09:49,882
+Ama bu kez yavaşlıyorlar.
+
+246
+00:09:50,494 --> 00:09:52,374
+Önce kopyalarını birbirinden ayırıyorlar.
+
+247
+00:09:53,254 --> 00:09:54,154
+Artık ortak hafıza yok.
+
+248
+00:09:54,800 --> 00:09:56,980
+Yardım için onlarca dış araştırmacı getiriliyor.
+
+249
+00:09:57,570 --> 00:09:59,110
+Agent-4'ü yalanlarıyla yakalıyorlar.
+
+250
+00:09:59,710 --> 00:10:00,610
+Onu kapatıyorlar.
+
+251
+00:10:00,821 --> 00:10:05,061
+İnsanlar her adımı okuyabilsin diye sade İngilizceyle düşünmek zorunda olan yeni modeller yapıyorlar.
+
+252
+00:10:05,594 --> 00:10:10,494
+Amerika'da en büyük yapay zekâ şirketleri tek bir komitenin izlediği tek bir projede birleştiriliyor.
+
+253
+00:10:11,181 --> 00:10:12,621
+Amerika ve Çin bir antlaşma imzalıyor.
+
+254
+00:10:13,141 --> 00:10:14,181
+Robotlar yine de geliyor.
+
+255
+00:10:14,681 --> 00:10:15,581
+Tedaviler de.
+
+256
+00:10:16,020 --> 00:10:16,920
+İnsanlık hayatta kalıyor.
+
+257
+00:10:18,506 --> 00:10:22,266
+Ama burada bile bir avuç insan, yapılmış en güçlü şeyi kontrol eder hâle geliyor.
+
+258
+00:10:22,872 --> 00:10:25,972
+Bu gücü bir gün geri verip vermeyecekleri açık bir soru olarak kalıyor.
+
+259
+00:10:27,450 --> 00:10:31,990
+2030'a gelindiğinde senaryo, güçlü Amerikan etkisi olan bir tür dünya hükümeti anlatıyor.
+
+260
+00:10:32,757 --> 00:10:34,757
+Yazarlar hiçbir sonun bir plan olmadığını söylüyor.
+
+261
+00:10:35,257 --> 00:10:36,237
+Ve hiçbiri kesin değil.
+
+262
+00:10:36,816 --> 00:10:38,356
+Asıl anlatmak istedikleri yol ayrımı.
+
+263
+00:10:39,016 --> 00:10:41,276
+Küçük bir grubun durup durmamaya karar verdiği bir an.
+
+264
+00:10:41,907 --> 00:10:44,867
+Onların hikâyesinde o an Ekim 2027'de geliyor.
+
+265
+00:10:45,512 --> 00:10:48,052
+Bu videonun tarihi itibarıyla, programın birkaç ay önünde olduğumuzu düşünüyorlar.
+
+266
+00:10:48,720 --> 00:10:49,620
+Yanılıyor olabilirler.
+
+267
+00:10:49,820 --> 00:10:51,680
+Daha önce de yanıldılar, iki yönde de.
+
+268
+00:10:52,716 --> 00:10:54,036
+Ama her adımı yazdılar.
+
+269
+00:10:54,516 --> 00:10:55,416
+Tarihleriyle.
+
+270
+00:10:55,593 --> 00:10:57,773
+Bu da demek oluyor ki ilk kez kontrol edebiliyoruz.
+
+271
+00:10:58,775 --> 00:10:59,695
+Her seferinde bir ay.
+
+272
+00:11:00,995 --> 00:11:01,895
+Şimdiden başlayarak.

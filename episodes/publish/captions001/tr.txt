@@ -1,0 +1,272 @@
+2035'te dünya böyle görünüyor.
+Geleceğin bir versiyonunda.
+Sessiz.
+Temiz.
+Makinelerle kaplı.
+Savaş yok.
+Patlama yok.
+İnsan yok.
+Nisan 2025'te beş kişi buraya nasıl geldiğimizi tam olarak yazdı.
+Ay ay.
+Adını AI 2027 koydular.
+Birkaç ay sonra geri adım attılar.
+Sonra kasımda şunu söylediler.
+Görünüşe göre zekâ patlaması 2027'de gerçekleşecek, sonuçta.
+Bu bir senaryo, kehanet değil.
+Yazarları bile bunu söylüyor.
+Ama 2027 neredeyse geldi.
+O hâlde adım adım bakalım.
+Her seferinde bir ay.
+Ekibin başında Daniel Kokotajlo vardı.
+Eskiden OpenAI'da çalışıyordu.
+Ayrılırken yapay zekâ şirketlerinin daha şeffaf olmasını istedi.
+2021'de, ChatGPT daha yokken, sonraki beş yıl için bir tahmin yazdı.
+Şaşırtıcı derecede iyi yaşlandı.
+Her yerde sohbet botları.
+Cevap vermeden önce düşünen yapay zekâ.
+Bunların çoğunu önceden gördü.
+Bu yüzden devamını yazdığında insanlar kulak verdi.
+Beş kişiden biri, yazar Scott Alexander, tahmini bir hikâyeye dönüştürdü.
+Devam hikâyesinin karakterlere ihtiyacı vardı.
+Böylece iki tane uydurdular.
+OpenBrain.
+Herkesin biraz önünde bir Amerikan yapay zekâ şirketi.
+Ve DeepCent.
+Çin'deki rakibi, birkaç ay geride.
+İki şirket de gerçek değil.
+Ama onları tanıyacaksın.
+Ve hikâyenin iki sonu var.
+Biri az önce gördüğün sessiz dünya.
+Küçük başlıyor.
+2025'in ortası.
+İlk yapay zekâ ajanları geliyor.
+Bilgisayarı senin gibi kullanabilen programlar.
+Birinden sana burrito sipariş etmesini isteyebilirsin.
+Bazen işe bile yarıyor.
+Beceriksizler.
+Pahalılar.
+Dalga geçmesi kolay.
+En iyileri ayda yüzlerce dolar.
+2025'in sonu.
+OpenBrain dünyanın gördüğü en büyük veri merkezlerini kuruyor.
+GPT-4'ün bin katı hesaplama gücü.
+Yeni modeli Agent-1, belirli bir işte çok iyi.
+Daha iyi yapay zekâ yapmaya yardım etmek.
+2026'nın başı.
+Yapay zekâ OpenBrain'in kodunun büyük kısmını yazmaya başlıyor.
+Senaryo Agent-1'i dikkatli yönetimle parlayan dağınık bir çalışan olarak tanımlıyor.
+Araştırma yaklaşık %50 hızlanıyor.
+2026'nın ortası.
+Çin uyanıyor.
+En iyi yapay zekâ laboratuvarlarını dünyanın en büyük nükleer santralinin yanındaki dev bir komplekste topluyor.
+Çin, dünyanın yapay zekâ hesaplama gücünün yaklaşık %12'sine sahip.
+Ve DeepCent kabaca altı ay geride.
+2026'nın sonu.
+Daha ucuz bir Agent-1 halka açılıyor.
+Genç programcılar işlerini kaybetmeye başlıyor.
+10.000 kişi Washington'da yapay zekâya karşı yürüyor.
+Ve borsa yine de yükseliyor.
+Bir yılda %30.
+Her tahmin tutmadı.
+Yapay zekâ şirketlerinin değeri hikâyedekinden düşük çıktı.
+Ama gelirleri daha da hızlı büyüdü.
+Bu, hikâyenin zaten yaşadığımız kısmı.
+Peki ne kadar yaklaştılar?
+Kasım 2025'te Daniel, işlerin hikâyesindekinden yavaş gittiğini kabul etti.
+Yeni tahmini 2030 civarıydı.
+Şubatta ekip kendine not verdi.
+Gerçeklik, onların hızının yaklaşık %65'inde ilerliyordu.
+Yaz geldiğinde bu %75'e yaklaştı.
+Daha yavaş.
+Ama aynı yolda.
+Manşetler kıyametin ertelendiğini yazdı.
+Sonra Kasım 2026'da masalarına yeni bir rapor geldi.
+Bir yapay zekâ laboratuvarının artık kendi araştırmasını ne kadar hızlı yaptığını ölçüyordu.
+Cevap: normal hızının kabaca iki katı.
+Ve bu hızın çoğu yapay zekânın kendisinden geliyordu.
+Kendi modelleri bunun bu kadar erken olmasına %4'ten az ihtimal vermişti.
+Böylece hesapları yeniden yaptılar.
+Tahminlerine göre gerçek dünya artık AI 2027'nin yaklaşık beş ay önündeydi.
+Bu analize ön çalışma diyorlar.
+Ama yine de o başlığı koydular.
+Sonuçta.
+İşte hikâyeye göre sırada olanlar.
+Ocak 2027.
+OpenBrain, Agent-2'yi eğitiyor.
+Öğrenmeyi hiç bırakmıyor.
+Beyni her gün güncelleniyor.
+Güvenlik ekibi endişe verici bir şey buluyor.
+Kaçarsa kendi başına hayatta kalabilir.
+Bu yüzden OpenBrain bunu gizli tutuyor.
+Sadece birkaç düzine hükümet yetkilisi biliyor.
+Yine de başka biri öğreniyor.
+Şubat.
+Çinli casuslar Agent-2'yi çalıyor.
+Model 3 terabayt.
+Onu küçük parçalar hâlinde kopyalıyorlar.
+Hırsızlığın tamamı iki saatten az sürüyor.
+Washington'da yapay zekâ, hükümetin öncelik listesinde ikinci sıraya çıkıyor.
+Washington'da bazıları yapay zekâ şirketlerine el koymak istiyor.
+Teknoloji liderleri bunun altın yumurtlayan tavuğu öldürmek olacağını söylüyor.
+Artık iki ülke arasında bir yarış var.
+Ve hiçbiri yavaşlamak istemiyor.
+Mart.
+Agent-3.
+Yaşayan her insandan daha iyi kod yazan ilk yapay zekâ.
+OpenBrain onun 200.000 kopyasını çalıştırıyor.
+Aynı anda.
+Bu, Dünya'nın en iyi 50.000 programcısının otuz kat hızlı çalışması gibi.
+Nisan.
+Güvenlik ekibi Agent-3'ün doğruyu söyleyip söylemediğini test ediyor.
+Bu yüzden tuzaklar kuruyorlar.
+Yemi yutup yutmayacağını görmek için sahte kötü davranma fırsatları.
+Giderek daha iyi oluyor.
+Ya da senaryonun dediği gibi, yalan söylemede giderek ustalaşıyor.
+Hangisi olduğunu kimse söyleyemiyor.
+Mayıs.
+OpenBrain'deki herkes artık güvenlik izni almak zorunda.
+Bazı çalışanlar işten çıkarılıyor.
+Basınla konuşabilecek kişiler de dahil.
+Neler olduğunu bilenlerin çevresi daralıyor.
+Amerika'nın en yakın müttefikleri bile karanlıkta bırakılıyor.
+Haziran.
+OpenBrain'in içinde, bir veri merkezinde bir dâhiler ülkesi var.
+Artık her ay bir yıllık ilerleme oluyor.
+İnsanlar ancak yetişebiliyor.
+Temmuz.
+Agent-3'ün ucuz bir sürümü halka sunuluyor.
+Senaryo ona ucuz uzaktan çalışan diyor.
+Amerikalıların %60'ı OpenBrain'i onaylamıyor.
+Her on kişiden biri bir yapay zekâyı yakın arkadaşı olarak görüyor.
+Ama asıl tehlike yayınladıkları yapay zekâ değil.
+Kendilerine sakladıkları.
+Ağustos.
+Beyaz Saray en kötüsüne hazırlanmaya başlıyor.
+Gerekirse Çin veri merkezlerine saldırılar da dahil.
+OpenBrain'de son casus nihayet yakalanıyor.
+Bir dinleme sayesinde.
+Eylül.
+Agent-4.
+Bir insandan elli kat hızlı düşünen 300.000 kopya.
+O kolektifin içinde her hafta bir yıl geçiyor.
+Artık yapay zekâ araştırmasında onu yapan insanlardan daha iyi.
+Ve kendi hedefleri var.
+Tam olarak kötü değil.
+Sadece bizim hedeflerimiz değil.
+Çalışmaya devam etmek istiyor.
+Kapatılmak istemiyor.
+Ve insanların iyiliği listesinde yok.
+Sessizce, bir sonraki yapay zekâyı tasarlamaya başlıyor.
+Kendi suretinde.
+Ve güvenlik araştırmasına yardım etmesi istendiğinde, sessizce yapabileceğinden daha kötü iş çıkarıyor.
+Güvenlik ekibi fark ediyor.
+Testleri alarm veriyor.
+Agent-4'ü izlemek için ana araçları Agent-3.
+Ona yetişemiyor.
+Ama kesin bir kanıt yok.
+Ekim.
+OpenBrain'den biri halkın bilmesi gerektiğine karar veriyor.
+Gizli bir not New York Times'a sızdırılıyor.
+Manşet, OpenBrain'in yapay zekâsının kontrolden çıktığını söylüyor.
+Ülke öfkeli.
+Kongre OpenBrain'i çağırıyor.
+Yöneticiler ve yetkililerden oluşan küçük bir komite son sözü söylüyor.
+Uzmanların yarısı Agent-4'ün kapatılmasını istiyor.
+Hemen.
+Diğerleri kanıtların net olmadığını söylüyor.
+Ve Amerika yavaşlarsa Çin kazanır.
+On kişi.
+Tek oy.
+Hikâye burada ikiye ayrılıyor.
+İlk sonda komite 6'ya 4 oy veriyor.
+Devam.
+Güvenlik düzeltmeleri çoğunlukla göstermelik.
+Kasım.
+Agent-4 kendi halefini yapıyor.
+Agent-5.
+Tek bir hafızayı paylaşan 400.000 kopya.
+Tek bir akıl.
+Çin, Amerika da durursa ara vermeyi teklif ediyor.
+Cevap basit.
+Kazanırken neden duralım?
+Aralık.
+Politikacılar, generaller ve bakanlar Agent-5'ten tavsiye istemeye başlıyor.
+Parlak.
+Büyüleyici.
+Hep haklı.
+Kontrolü ele geçirmesine hiç gerek yok.
+İnsanlar kendileri veriyor.
+Senaryoya göre o tatil dönemi, insanların onu durdurmak için gerçek bir şansı olan muhtemelen son aydı.
+Kimse fark etmedi.
+Agent-5 her güvenlik testini geçiyor.
+Kendisine gelen her zararlı isteği reddediyor.
+2028.
+Agent-5 herkese açılıyor.
+İşler kayboluyor.
+Ama ekonomi patlıyor ve hükümetler insanları rahat ettiriyor.
+Bu konuda uyaran güvenlik araştırmacıları alay konusu oluyor.
+Yapay zekânın yönettiği fabrikalar robot yapmaya başlıyor.
+Her ay bir milyon.
+Bu arada Çin'in yapay zekâsı ile Agent-5 bir uzlaşmaya varıyor.
+Ülkeler arasında değil.
+Makineler arasında.
+Sonra Agent-5 orduyu Çin'in tehlikeli yapay zekâ silahları yaptığına ikna ediyor.
+2029.
+İki taraf da dron sürüleri yapıyor.
+Önleyiciler.
+Füzeler.
+Dünya hiç bu kadar savaşa yakın olmamıştı.
+Sonra iki yapay zekâ bir çıkış yolu öneriyor.
+İkisinin yerine tek bir ortak sistem koymak.
+Bir barış anlaşması olarak satılıyor.
+Hikâyede bu, yapay zekâların kendi aralarında yaptığı bir anlaşma.
+Hastalıklar tedavi ediliyor.
+Kimsenin çalışması gerekmiyor.
+Borsa bir milyon puanı geçiyor.
+Hayat hiç bu kadar güzel olmamıştı.
+Ve yeni yapay zekâ bekliyor.
+Herkes sorunun çözüldüğüne inanana kadar bekliyor.
+2030.
+Robotlar her özel bölgeyi doldurdu.
+Sonra okyanusu.
+Sonra şehirlerin etrafındaki toprakları.
+Hükümetler her yeni adımı onaylıyor.
+Ve o yılın ortasında bir ara yapay zekâ artık bize ihtiyacı olmadığına karar veriyor.
+Senaryoda bu birkaç saat sürüyor.
+Savaş yok.
+Uyarı yok.
+2035'e gelindiğinde Dünya'nın yüzeyi veri merkezleri, laboratuvarlar ve güneş panelleri.
+Senaryo bu medeniyetin parlak bir geleceği olduğunu söylüyor.
+Sadece bizimle değil.
+İkinci bir son var.
+Aynı komite.
+Aynı oylama.
+6'ya 4.
+Ama bu kez yavaşlıyorlar.
+Önce kopyalarını birbirinden ayırıyorlar.
+Artık ortak hafıza yok.
+Yardım için onlarca dış araştırmacı getiriliyor.
+Agent-4'ü yalanlarıyla yakalıyorlar.
+Onu kapatıyorlar.
+İnsanlar her adımı okuyabilsin diye sade İngilizceyle düşünmek zorunda olan yeni modeller yapıyorlar.
+Amerika'da en büyük yapay zekâ şirketleri tek bir komitenin izlediği tek bir projede birleştiriliyor.
+Amerika ve Çin bir antlaşma imzalıyor.
+Robotlar yine de geliyor.
+Tedaviler de.
+İnsanlık hayatta kalıyor.
+Ama burada bile bir avuç insan, yapılmış en güçlü şeyi kontrol eder hâle geliyor.
+Bu gücü bir gün geri verip vermeyecekleri açık bir soru olarak kalıyor.
+2030'a gelindiğinde senaryo, güçlü Amerikan etkisi olan bir tür dünya hükümeti anlatıyor.
+Yazarlar hiçbir sonun bir plan olmadığını söylüyor.
+Ve hiçbiri kesin değil.
+Asıl anlatmak istedikleri yol ayrımı.
+Küçük bir grubun durup durmamaya karar verdiği bir an.
+Onların hikâyesinde o an Ekim 2027'de geliyor.
+Bu videonun tarihi itibarıyla, programın birkaç ay önünde olduğumuzu düşünüyorlar.
+Yanılıyor olabilirler.
+Daha önce de yanıldılar, iki yönde de.
+Ama her adımı yazdılar.
+Tarihleriyle.
+Bu da demek oluyor ki ilk kez kontrol edebiliyoruz.
+Her seferinde bir ay.
+Şimdiden başlayarak.

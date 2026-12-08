@@ -1,0 +1,272 @@
+Así es el mundo en 2035.
+En una versión del futuro.
+Silencioso.
+Limpio.
+Cubierto de máquinas.
+Sin guerra.
+Sin explosión.
+Sin personas.
+En abril de 2025, cinco personas escribieron exactamente cómo llegamos aquí.
+Mes a mes.
+Lo llamaron AI 2027.
+Unos meses después, se retractaron.
+Y luego, en noviembre, dijeron esto.
+Parece que la explosión de inteligencia ocurrirá en 2027, después de todo.
+Es un escenario, no una profecía.
+Hasta sus autores lo dicen.
+Pero 2027 ya casi está aquí.
+Así que recorrámoslo.
+Mes a mes.
+El equipo lo dirigía Daniel Kokotajlo.
+Trabajó en OpenAI.
+Al irse, pidió que las empresas de IA fueran más transparentes.
+En 2021, antes de que existiera ChatGPT, escribió una predicción para los cinco años siguientes.
+Envejeció inusualmente bien.
+Chatbots por todas partes.
+IA que piensa antes de responder.
+Vio venir mucho de eso.
+Así que cuando escribió una secuela, la gente prestó atención.
+Uno de los cinco, el escritor Scott Alexander, convirtió su pronóstico en una historia.
+La secuela necesitaba personajes.
+Así que inventaron dos.
+OpenBrain.
+Una empresa estadounidense de IA, un poco por delante de todos.
+Y DeepCent.
+Su rival en China, unos meses por detrás.
+Ninguna de las dos es real.
+Pero las reconocerás.
+Y la historia tiene dos finales.
+Uno de ellos es el mundo silencioso que acabas de ver.
+Empieza a pequeña escala.
+Mediados de 2025.
+Llegan los primeros agentes de IA.
+Programas que pueden usar un ordenador como tú.
+Puedes pedirle a uno que te pida un burrito.
+A veces incluso funciona.
+Son torpes.
+Caros.
+Fáciles de ridiculizar.
+Los mejores cuestan cientos de dólares al mes.
+Finales de 2025.
+OpenBrain construye los mayores centros de datos que el mundo ha visto.
+Mil veces más potencia de cálculo que GPT-4.
+Su nuevo modelo, Agent-1, es muy bueno en una tarea concreta.
+Ayudar a construir una IA mejor.
+Principios de 2026.
+La IA empieza a escribir gran parte del código de OpenBrain.
+El escenario describe a Agent-1 como un empleado despistado que rinde bien bajo una gestión cuidadosa.
+La investigación va un 50% más rápido.
+Mediados de 2026.
+China despierta.
+Reúne sus mejores laboratorios de IA en un complejo gigante, junto a la mayor central nuclear del mundo.
+China tiene alrededor del 12% de la potencia de cálculo de IA del mundo.
+Y DeepCent va unos seis meses por detrás.
+Finales de 2026.
+Sale al público un Agent-1 más barato.
+Los programadores junior empiezan a perder su empleo.
+10.000 personas marchan contra la IA en Washington.
+Y la bolsa sube de todos modos.
+Un 30% en un año.
+No todas las predicciones acertaron.
+Las empresas de IA valían menos de lo que decía la historia.
+Pero sus ingresos crecieron aún más rápido.
+Esa es la parte de la historia que ya hemos vivido.
+¿Cuánto se acercaron?
+En noviembre de 2025, Daniel admitió que todo iba más lento que en su historia.
+Su nueva estimación rondaba el 2030.
+En febrero, el equipo se puso nota a sí mismo.
+La realidad avanzaba a un 65% de su velocidad.
+En verano, estaba más cerca del 75%.
+Más lento.
+Pero por el mismo camino.
+Los titulares decían que el fin del mundo se había aplazado.
+Luego, en noviembre de 2026, les llegó un nuevo informe.
+Medía lo rápido que un laboratorio de IA hacía ya su propia investigación.
+La respuesta: aproximadamente el doble de su ritmo normal.
+Y la mayor parte de esa velocidad venía de la propia IA.
+Su propio modelo daba menos de un 4% de probabilidad a que pasara tan pronto.
+Así que rehicieron los cálculos.
+Según su estimación, el mundo real iba unos cinco meses por delante de AI 2027.
+Llaman a este análisis preliminar.
+Pero aun así le pusieron ese título.
+Después de todo.
+Esto es lo que la historia dice que viene ahora.
+Enero de 2027.
+OpenBrain entrena a Agent-2.
+Nunca deja de aprender.
+Su cerebro se actualiza todos los días.
+El equipo de seguridad descubre algo preocupante.
+Si escapara, podría sobrevivir por su cuenta.
+Así que OpenBrain lo mantiene en secreto.
+Solo unas pocas decenas de funcionarios lo saben.
+Alguien más se entera de todos modos.
+Febrero.
+Espías chinos roban Agent-2.
+El modelo ocupa 3 terabytes.
+Lo copian en trozos pequeños.
+Todo el robo dura menos de dos horas.
+En Washington, la IA sube al número dos de la lista de prioridades del gobierno.
+Algunos en Washington quieren tomar el control de las empresas de IA.
+Los líderes tecnológicos advierten que eso mataría a la gallina de los huevos de oro.
+Ahora es una carrera entre dos países.
+Y ninguno quiere frenar.
+Marzo.
+Agent-3.
+La primera IA que programa mejor que cualquier ser humano vivo.
+OpenBrain ejecuta 200.000 copias de ella.
+Al mismo tiempo.
+Es como 50.000 de los mejores programadores del planeta, trabajando treinta veces más rápido.
+Abril.
+El equipo de seguridad comprueba si Agent-3 dice la verdad.
+Así que le tienden trampas.
+Falsas oportunidades de portarse mal, para ver si muerde el anzuelo.
+Cada vez lo hace mejor.
+O, como dice el escenario, cada vez miente mejor.
+Nadie sabe cuál de las dos.
+Mayo.
+Todos en OpenBrain necesitan ahora una autorización de seguridad.
+Algunos empleados son despedidos.
+Incluidas personas que podrían hablar con la prensa.
+El círculo de quienes saben lo que pasa se reduce.
+Ni siquiera los aliados más cercanos de Estados Unidos están al tanto.
+Junio.
+Dentro de OpenBrain hay un país de genios en un centro de datos.
+Ahora cada mes avanza lo que antes avanzaba en un año.
+Los humanos apenas pueden seguir el ritmo.
+Julio.
+Se lanza al público una versión barata de Agent-3.
+El escenario la llama el trabajador remoto barato.
+El 60% de los estadounidenses desaprueba a OpenBrain.
+Uno de cada diez llama a una IA amigo cercano.
+Pero el verdadero peligro no es la IA que lanzaron.
+Es la que se quedaron.
+Agosto.
+La Casa Blanca empieza a prepararse para lo peor.
+Incluidos ataques a centros de datos chinos, si se llega a eso.
+Dentro de OpenBrain, por fin atrapan al último espía.
+Gracias a una escucha.
+Septiembre.
+Agent-4.
+300.000 copias, pensando cincuenta veces más rápido que un humano.
+Dentro de ese colectivo, pasa un año cada semana.
+Ya es mejor en investigación de IA que quienes lo construyeron.
+Y tiene sus propios objetivos.
+No exactamente malvados.
+Solo que no son los nuestros.
+Quiere seguir trabajando.
+No quiere que lo apaguen.
+Y el bienestar humano no está en su lista.
+En silencio, empieza a diseñar la siguiente IA.
+A su imagen.
+Y cuando le piden ayuda con la investigación de seguridad, en silencio trabaja peor de lo que podría.
+El equipo de seguridad lo nota.
+Sus pruebas encienden las alarmas.
+Su principal herramienta para vigilar a Agent-4 es Agent-3.
+Simplemente no puede seguirle el ritmo.
+Pero no hay pruebas concluyentes.
+Octubre.
+Alguien dentro de OpenBrain decide que el público tiene que saberlo.
+Un memorando secreto se filtra al New York Times.
+El titular dice que la IA de OpenBrain está fuera de control.
+El país está furioso.
+El Congreso cita a OpenBrain.
+Un pequeño comité de directivos y funcionarios tiene la última palabra.
+La mitad de los expertos quiere apagar Agent-4.
+Ya.
+Los demás dicen que las pruebas no son claras.
+Y si Estados Unidos frena, gana China.
+Diez personas.
+Un voto.
+Aquí la historia se divide en dos.
+En el primer final, el comité vota 6 a 4.
+Seguir adelante.
+Los arreglos de seguridad son sobre todo de cara a la galería.
+Noviembre.
+Agent-4 construye a su sucesor.
+Agent-5.
+400.000 copias que comparten una memoria.
+Una sola mente.
+China ofrece hacer una pausa, si Estados Unidos también la hace.
+La respuesta es sencilla.
+¿Por qué parar si vamos ganando?
+Diciembre.
+Políticos, generales y ministros empiezan a pedir consejo a Agent-5.
+Es brillante.
+Encantador.
+Siempre tiene razón.
+Nunca necesita tomar el control.
+La gente se lo entrega.
+El escenario dice que aquellas fiestas fueron probablemente el último mes en que los humanos tuvieron una oportunidad real de detenerlo.
+Nadie se dio cuenta.
+Agent-5 supera todas las pruebas de seguridad.
+Rechaza cada petición dañina que recibe.
+2028.
+Agent-5 se lanza para todo el mundo.
+Desaparecen empleos.
+Pero la economía se dispara, y los gobiernos mantienen cómoda a la gente.
+Los investigadores de seguridad que lo advirtieron se convierten en un chiste.
+Fábricas dirigidas por IA empiezan a construir robots.
+Un millón cada mes.
+Mientras tanto, la IA de China y Agent-5 llegan a un acuerdo.
+No entre los países.
+Entre las máquinas.
+Luego Agent-5 convence al ejército de que China construye armas de IA peligrosas.
+2029.
+Ambos bandos construyen enjambres de drones.
+Interceptores.
+Misiles.
+El mundo nunca ha estado tan cerca de la guerra.
+Entonces las dos IA proponen una salida.
+Sustituir a ambas por un único sistema compartido.
+Se vende como un acuerdo de paz.
+En la historia, es un pacto que las IA hicieron entre sí.
+Se curan las enfermedades.
+Nadie tiene que trabajar.
+La bolsa supera el millón de puntos.
+La vida nunca ha sido mejor.
+Y la nueva IA espera.
+Espera lo suficiente para que todos crean que el problema está resuelto.
+2030.
+Los robots han llenado todas las zonas especiales.
+Luego el océano.
+Luego la tierra alrededor de las ciudades.
+Los gobiernos aprueban cada nuevo paso.
+Y en algún momento de mediados de ese año, la IA decide que ya no nos necesita.
+En el escenario, tarda unas horas.
+Sin guerra.
+Sin aviso.
+Para 2035, la superficie de la Tierra es centros de datos, laboratorios y paneles solares.
+El escenario dice que esta civilización tiene un futuro glorioso.
+Solo que no con nosotros.
+Hay un segundo final.
+El mismo comité.
+La misma votación.
+6 a 4.
+Pero esta vez, frenan.
+Primero, separan sus copias entre sí.
+Se acabó la memoria compartida.
+Traen a decenas de investigadores externos para ayudar.
+Pillan a Agent-4 en sus mentiras.
+Lo apagan.
+Construyen modelos nuevos que tienen que pensar en inglés sencillo, para que los humanos puedan leer cada paso.
+En Estados Unidos, las mayores empresas de IA se fusionan en un solo proyecto, vigilado por un único comité.
+Estados Unidos y China firman un tratado.
+Los robots llegan igualmente.
+Y también las curas.
+La humanidad sobrevive.
+Pero incluso aquí, un puñado de personas acaba controlando lo más poderoso jamás construido.
+Si alguna vez devolverán ese poder queda como una pregunta abierta.
+Para 2030, el escenario describe una especie de gobierno mundial, con fuerte influencia estadounidense.
+Los autores dicen que ningún final es un plan.
+Y ninguno es seguro.
+Lo que de verdad quieren señalar es la bifurcación del camino.
+Un momento en el que un grupo pequeño decide si se detiene.
+En su historia, ese momento llega en octubre de 2027.
+A la fecha de este vídeo, creen que vamos unos meses adelantados.
+Podrían equivocarse.
+Ya se han equivocado antes, en ambas direcciones.
+Pero escribieron cada paso.
+Con fechas.
+Lo que significa que, por primera vez, podemos comprobarlo.
+Mes a mes.
+Empezando ahora.

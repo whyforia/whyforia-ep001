@@ -1,0 +1,1087 @@
+1
+00:00:01,600 --> 00:00:05,260
+Así es el mundo en 2035.
+
+2
+00:00:05,280 --> 00:00:06,180
+En una versión del futuro.
+
+3
+00:00:06,496 --> 00:00:07,196
+Silencioso.
+
+4
+00:00:07,216 --> 00:00:08,016
+Limpio.
+
+5
+00:00:08,036 --> 00:00:08,936
+Cubierto de máquinas.
+
+6
+00:00:09,672 --> 00:00:10,572
+Sin guerra.
+
+7
+00:00:10,652 --> 00:00:11,552
+Sin explosión.
+
+8
+00:00:11,812 --> 00:00:12,712
+Sin personas.
+
+9
+00:00:14,280 --> 00:00:19,100
+En abril de 2025, cinco personas escribieron exactamente cómo llegamos aquí.
+
+10
+00:00:19,120 --> 00:00:20,020
+Mes a mes.
+
+11
+00:00:20,166 --> 00:00:21,806
+Lo llamaron AI 2027.
+
+12
+00:00:23,012 --> 00:00:24,432
+Unos meses después, se retractaron.
+
+13
+00:00:25,504 --> 00:00:27,224
+Y luego, en noviembre, dijeron esto.
+
+14
+00:00:27,966 --> 00:00:31,406
+Parece que la explosión de inteligencia ocurrirá en 2027, después de todo.
+
+15
+00:00:32,945 --> 00:00:34,285
+Es un escenario, no una profecía.
+
+16
+00:00:34,945 --> 00:00:35,945
+Hasta sus autores lo dicen.
+
+17
+00:00:36,626 --> 00:00:39,206
+Pero 2027 ya casi está aquí.
+
+18
+00:00:39,226 --> 00:00:40,666
+Así que recorrámoslo.
+
+19
+00:00:40,686 --> 00:00:41,586
+Mes a mes.
+
+20
+00:00:42,939 --> 00:00:44,679
+El equipo lo dirigía Daniel Kokotajlo.
+
+21
+00:00:45,302 --> 00:00:46,462
+Trabajó en OpenAI.
+
+22
+00:00:46,982 --> 00:00:49,982
+Al irse, pidió que las empresas de IA fueran más transparentes.
+
+23
+00:00:50,696 --> 00:00:55,996
+En 2021, antes de que existiera ChatGPT, escribió una predicción para los cinco años siguientes.
+
+24
+00:00:56,669 --> 00:00:58,089
+Envejeció inusualmente bien.
+
+25
+00:00:58,733 --> 00:00:59,633
+Chatbots por todas partes.
+
+26
+00:01:00,433 --> 00:01:01,853
+IA que piensa antes de responder.
+
+27
+00:01:02,753 --> 00:01:03,693
+Vio venir mucho de eso.
+
+28
+00:01:04,266 --> 00:01:06,726
+Así que cuando escribió una secuela, la gente prestó atención.
+
+29
+00:01:07,397 --> 00:01:11,457
+Uno de los cinco, el escritor Scott Alexander, convirtió su pronóstico en una historia.
+
+30
+00:01:12,111 --> 00:01:13,271
+La secuela necesitaba personajes.
+
+31
+00:01:13,811 --> 00:01:14,751
+Así que inventaron dos.
+
+32
+00:01:15,300 --> 00:01:16,200
+OpenBrain.
+
+33
+00:01:16,540 --> 00:01:19,300
+Una empresa estadounidense de IA, un poco por delante de todos.
+
+34
+00:01:19,907 --> 00:01:20,207
+Y DeepCent.
+
+35
+00:01:20,227 --> 00:01:22,787
+Su rival en China, unos meses por detrás.
+
+36
+00:01:23,743 --> 00:01:24,823
+Ninguna de las dos es real.
+
+37
+00:01:25,343 --> 00:01:26,463
+Pero las reconocerás.
+
+38
+00:01:27,229 --> 00:01:28,569
+Y la historia tiene dos finales.
+
+39
+00:01:29,269 --> 00:01:31,069
+Uno de ellos es el mundo silencioso que acabas de ver.
+
+40
+00:01:32,566 --> 00:01:33,466
+Empieza a pequeña escala.
+
+41
+00:01:33,786 --> 00:01:34,686
+Mediados de 2025.
+
+42
+00:01:35,464 --> 00:01:36,904
+Llegan los primeros agentes de IA.
+
+43
+00:01:37,424 --> 00:01:39,184
+Programas que pueden usar un ordenador como tú.
+
+44
+00:01:39,747 --> 00:01:41,387
+Puedes pedirle a uno que te pida un burrito.
+
+45
+00:01:42,307 --> 00:01:43,207
+A veces incluso funciona.
+
+46
+00:01:43,873 --> 00:01:44,773
+Son torpes.
+
+47
+00:01:45,373 --> 00:01:46,093
+Caros.
+
+48
+00:01:46,113 --> 00:01:47,013
+Fáciles de ridiculizar.
+
+49
+00:01:47,446 --> 00:01:49,306
+Los mejores cuestan cientos de dólares al mes.
+
+50
+00:01:50,584 --> 00:01:52,924
+Finales de 2025.
+
+51
+00:01:52,944 --> 00:01:55,284
+OpenBrain construye los mayores centros de datos que el mundo ha visto.
+
+52
+00:01:55,877 --> 00:01:58,177
+Mil veces más potencia de cálculo que GPT-4.
+
+53
+00:01:59,002 --> 00:02:02,742
+Su nuevo modelo, Agent-1, es muy bueno en una tarea concreta.
+
+54
+00:02:03,307 --> 00:02:04,527
+Ayudar a construir una IA mejor.
+
+55
+00:02:05,283 --> 00:02:07,363
+Principios de 2026.
+
+56
+00:02:07,383 --> 00:02:09,143
+La IA empieza a escribir gran parte del código de OpenBrain.
+
+57
+00:02:09,823 --> 00:02:14,043
+El escenario describe a Agent-1 como un empleado despistado que rinde bien bajo una gestión cuidadosa.
+
+58
+00:02:14,731 --> 00:02:16,491
+La investigación va un 50% más rápido.
+
+59
+00:02:17,158 --> 00:02:18,258
+Mediados de 2026.
+
+60
+00:02:18,998 --> 00:02:19,898
+China despierta.
+
+61
+00:02:20,215 --> 00:02:25,655
+Reúne sus mejores laboratorios de IA en un complejo gigante, junto a la mayor central nuclear del mundo.
+
+62
+00:02:26,248 --> 00:02:29,668
+China tiene alrededor del 12% de la potencia de cálculo de IA del mundo.
+
+63
+00:02:30,168 --> 00:02:32,248
+Y DeepCent va unos seis meses por detrás.
+
+64
+00:02:32,902 --> 00:02:34,602
+Finales de 2026.
+
+65
+00:02:34,622 --> 00:02:35,902
+Sale al público un Agent-1 más barato.
+
+66
+00:02:36,538 --> 00:02:38,258
+Los programadores junior empiezan a perder su empleo.
+
+67
+00:02:38,898 --> 00:02:40,978
+10.000 personas marchan contra la IA en Washington.
+
+68
+00:02:41,690 --> 00:02:43,130
+Y la bolsa sube de todos modos.
+
+69
+00:02:43,870 --> 00:02:45,010
+Un 30% en un año.
+
+70
+00:02:46,197 --> 00:02:47,337
+No todas las predicciones acertaron.
+
+71
+00:02:47,937 --> 00:02:50,157
+Las empresas de IA valían menos de lo que decía la historia.
+
+72
+00:02:51,057 --> 00:02:52,337
+Pero sus ingresos crecieron aún más rápido.
+
+73
+00:02:53,068 --> 00:02:55,168
+Esa es la parte de la historia que ya hemos vivido.
+
+74
+00:02:56,108 --> 00:02:57,268
+¿Cuánto se acercaron?
+
+75
+00:02:57,875 --> 00:03:02,275
+En noviembre de 2025, Daniel admitió que todo iba más lento que en su historia.
+
+76
+00:03:02,944 --> 00:03:04,444
+Su nueva estimación rondaba el 2030.
+
+77
+00:03:05,273 --> 00:03:07,133
+En febrero, el equipo se puso nota a sí mismo.
+
+78
+00:03:07,993 --> 00:03:10,453
+La realidad avanzaba a un 65% de su velocidad.
+
+79
+00:03:11,019 --> 00:03:12,979
+En verano, estaba más cerca del 75%.
+
+80
+00:03:13,900 --> 00:03:14,800
+Más lento.
+
+81
+00:03:14,880 --> 00:03:15,920
+Pero por el mismo camino.
+
+82
+00:03:16,920 --> 00:03:18,860
+Los titulares decían que el fin del mundo se había aplazado.
+
+83
+00:03:20,187 --> 00:03:23,727
+Luego, en noviembre de 2026, les llegó un nuevo informe.
+
+84
+00:03:24,419 --> 00:03:27,379
+Medía lo rápido que un laboratorio de IA hacía ya su propia investigación.
+
+85
+00:03:28,088 --> 00:03:29,968
+La respuesta: aproximadamente el doble de su ritmo normal.
+
+86
+00:03:30,628 --> 00:03:33,008
+Y la mayor parte de esa velocidad venía de la propia IA.
+
+87
+00:03:33,684 --> 00:03:37,124
+Su propio modelo daba menos de un 4% de probabilidad a que pasara tan pronto.
+
+88
+00:03:37,742 --> 00:03:38,902
+Así que rehicieron los cálculos.
+
+89
+00:03:39,586 --> 00:03:43,946
+Según su estimación, el mundo real iba unos cinco meses por delante de AI 2027.
+
+90
+00:03:44,661 --> 00:03:46,041
+Llaman a este análisis preliminar.
+
+91
+00:03:47,081 --> 00:03:48,741
+Pero aun así le pusieron ese título.
+
+92
+00:03:49,406 --> 00:03:50,306
+Después de todo.
+
+93
+00:03:52,122 --> 00:03:53,702
+Esto es lo que la historia dice que viene ahora.
+
+94
+00:03:54,365 --> 00:03:56,765
+Enero de 2027.
+
+95
+00:03:56,785 --> 00:03:57,945
+OpenBrain entrena a Agent-2.
+
+96
+00:03:58,530 --> 00:03:59,450
+Nunca deja de aprender.
+
+97
+00:04:00,290 --> 00:04:01,850
+Su cerebro se actualiza todos los días.
+
+98
+00:04:02,412 --> 00:04:04,032
+El equipo de seguridad descubre algo preocupante.
+
+99
+00:04:04,572 --> 00:04:07,092
+Si escapara, podría sobrevivir por su cuenta.
+
+100
+00:04:07,719 --> 00:04:09,339
+Así que OpenBrain lo mantiene en secreto.
+
+101
+00:04:10,299 --> 00:04:12,059
+Solo unas pocas decenas de funcionarios lo saben.
+
+102
+00:04:12,575 --> 00:04:13,775
+Alguien más se entera de todos modos.
+
+103
+00:04:14,736 --> 00:04:15,636
+Febrero.
+
+104
+00:04:15,796 --> 00:04:17,536
+Espías chinos roban Agent-2.
+
+105
+00:04:18,098 --> 00:04:19,378
+El modelo ocupa 3 terabytes.
+
+106
+00:04:20,038 --> 00:04:21,458
+Lo copian en trozos pequeños.
+
+107
+00:04:22,160 --> 00:04:23,880
+Todo el robo dura menos de dos horas.
+
+108
+00:04:24,748 --> 00:04:28,288
+En Washington, la IA sube al número dos de la lista de prioridades del gobierno.
+
+109
+00:04:29,203 --> 00:04:31,483
+Algunos en Washington quieren tomar el control de las empresas de IA.
+
+110
+00:04:32,303 --> 00:04:34,783
+Los líderes tecnológicos advierten que eso mataría a la gallina de los huevos de oro.
+
+111
+00:04:35,391 --> 00:04:36,871
+Ahora es una carrera entre dos países.
+
+112
+00:04:37,371 --> 00:04:38,811
+Y ninguno quiere frenar.
+
+113
+00:04:39,414 --> 00:04:40,314
+Marzo.
+
+114
+00:04:40,534 --> 00:04:41,434
+Agent-3.
+
+115
+00:04:41,641 --> 00:04:44,341
+La primera IA que programa mejor que cualquier ser humano vivo.
+
+116
+00:04:45,044 --> 00:04:48,404
+OpenBrain ejecuta 200.000 copias de ella.
+
+117
+00:04:48,424 --> 00:04:49,324
+Al mismo tiempo.
+
+118
+00:04:49,651 --> 00:04:53,851
+Es como 50.000 de los mejores programadores del planeta, trabajando treinta veces más rápido.
+
+119
+00:04:54,501 --> 00:04:55,241
+Abril.
+
+120
+00:04:55,261 --> 00:04:57,821
+El equipo de seguridad comprueba si Agent-3 dice la verdad.
+
+121
+00:04:58,501 --> 00:04:59,441
+Así que le tienden trampas.
+
+122
+00:05:00,081 --> 00:05:02,981
+Falsas oportunidades de portarse mal, para ver si muerde el anzuelo.
+
+123
+00:05:03,645 --> 00:05:04,725
+Cada vez lo hace mejor.
+
+124
+00:05:04,985 --> 00:05:07,685
+O, como dice el escenario, cada vez miente mejor.
+
+125
+00:05:08,401 --> 00:05:09,341
+Nadie sabe cuál de las dos.
+
+126
+00:05:10,631 --> 00:05:11,511
+Mayo.
+
+127
+00:05:11,531 --> 00:05:13,691
+Todos en OpenBrain necesitan ahora una autorización de seguridad.
+
+128
+00:05:14,309 --> 00:05:15,809
+Algunos empleados son despedidos.
+
+129
+00:05:16,329 --> 00:05:17,989
+Incluidas personas que podrían hablar con la prensa.
+
+130
+00:05:18,675 --> 00:05:20,895
+El círculo de quienes saben lo que pasa se reduce.
+
+131
+00:05:21,516 --> 00:05:23,936
+Ni siquiera los aliados más cercanos de Estados Unidos están al tanto.
+
+132
+00:05:24,585 --> 00:05:25,345
+Junio.
+
+133
+00:05:25,365 --> 00:05:27,945
+Dentro de OpenBrain hay un país de genios en un centro de datos.
+
+134
+00:05:28,947 --> 00:05:30,847
+Ahora cada mes avanza lo que antes avanzaba en un año.
+
+135
+00:05:31,504 --> 00:05:32,804
+Los humanos apenas pueden seguir el ritmo.
+
+136
+00:05:33,349 --> 00:05:34,249
+Julio.
+
+137
+00:05:34,349 --> 00:05:36,569
+Se lanza al público una versión barata de Agent-3.
+
+138
+00:05:37,272 --> 00:05:39,272
+El escenario la llama el trabajador remoto barato.
+
+139
+00:05:39,878 --> 00:05:42,078
+El 60% de los estadounidenses desaprueba a OpenBrain.
+
+140
+00:05:42,098 --> 00:05:44,998
+Uno de cada diez llama a una IA amigo cercano.
+
+141
+00:05:45,954 --> 00:05:47,874
+Pero el verdadero peligro no es la IA que lanzaron.
+
+142
+00:05:48,974 --> 00:05:49,874
+Es la que se quedaron.
+
+143
+00:05:51,798 --> 00:05:52,698
+Agosto.
+
+144
+00:05:52,738 --> 00:05:54,278
+La Casa Blanca empieza a prepararse para lo peor.
+
+145
+00:05:54,876 --> 00:05:58,276
+Incluidos ataques a centros de datos chinos, si se llega a eso.
+
+146
+00:05:58,845 --> 00:06:01,065
+Dentro de OpenBrain, por fin atrapan al último espía.
+
+147
+00:06:01,085 --> 00:06:02,585
+Gracias a una escucha.
+
+148
+00:06:03,641 --> 00:06:04,541
+Septiembre.
+
+149
+00:06:04,941 --> 00:06:05,841
+Agent-4.
+
+150
+00:06:06,048 --> 00:06:09,468
+300.000 copias, pensando cincuenta veces más rápido que un humano.
+
+151
+00:06:10,114 --> 00:06:12,654
+Dentro de ese colectivo, pasa un año cada semana.
+
+152
+00:06:13,269 --> 00:06:15,969
+Ya es mejor en investigación de IA que quienes lo construyeron.
+
+153
+00:06:16,612 --> 00:06:17,592
+Y tiene sus propios objetivos.
+
+154
+00:06:18,706 --> 00:06:19,606
+No exactamente malvados.
+
+155
+00:06:20,146 --> 00:06:21,046
+Solo que no son los nuestros.
+
+156
+00:06:21,650 --> 00:06:22,650
+Quiere seguir trabajando.
+
+157
+00:06:23,310 --> 00:06:24,550
+No quiere que lo apaguen.
+
+158
+00:06:25,062 --> 00:06:26,742
+Y el bienestar humano no está en su lista.
+
+159
+00:06:28,048 --> 00:06:30,088
+En silencio, empieza a diseñar la siguiente IA.
+
+160
+00:06:30,108 --> 00:06:31,968
+A su imagen.
+
+161
+00:06:32,548 --> 00:06:36,548
+Y cuando le piden ayuda con la investigación de seguridad, en silencio trabaja peor de lo que podría.
+
+162
+00:06:37,095 --> 00:06:38,275
+El equipo de seguridad lo nota.
+
+163
+00:06:38,915 --> 00:06:40,315
+Sus pruebas encienden las alarmas.
+
+164
+00:06:40,956 --> 00:06:43,216
+Su principal herramienta para vigilar a Agent-4 es Agent-3.
+
+165
+00:06:43,856 --> 00:06:44,876
+Simplemente no puede seguirle el ritmo.
+
+166
+00:06:45,436 --> 00:06:46,536
+Pero no hay pruebas concluyentes.
+
+167
+00:06:47,734 --> 00:06:48,634
+Octubre.
+
+168
+00:06:49,074 --> 00:06:51,474
+Alguien dentro de OpenBrain decide que el público tiene que saberlo.
+
+169
+00:06:52,058 --> 00:06:53,898
+Un memorando secreto se filtra al New York Times.
+
+170
+00:06:54,605 --> 00:06:57,005
+El titular dice que la IA de OpenBrain está fuera de control.
+
+171
+00:06:57,622 --> 00:06:58,642
+El país está furioso.
+
+172
+00:06:59,482 --> 00:07:00,502
+El Congreso cita a OpenBrain.
+
+173
+00:07:01,221 --> 00:07:04,141
+Un pequeño comité de directivos y funcionarios tiene la última palabra.
+
+174
+00:07:04,772 --> 00:07:06,832
+La mitad de los expertos quiere apagar Agent-4.
+
+175
+00:07:06,852 --> 00:07:07,609
+Ya.
+
+176
+00:07:07,629 --> 00:07:09,229
+Los demás dicen que las pruebas no son claras.
+
+177
+00:07:10,129 --> 00:07:12,229
+Y si Estados Unidos frena, gana China.
+
+178
+00:07:12,973 --> 00:07:13,873
+Diez personas.
+
+179
+00:07:13,973 --> 00:07:14,873
+Un voto.
+
+180
+00:07:15,730 --> 00:07:17,470
+Aquí la historia se divide en dos.
+
+181
+00:07:21,078 --> 00:07:23,498
+En el primer final, el comité vota 6 a 4.
+
+182
+00:07:23,818 --> 00:07:24,718
+Seguir adelante.
+
+183
+00:07:24,819 --> 00:07:26,499
+Los arreglos de seguridad son sobre todo de cara a la galería.
+
+184
+00:07:27,183 --> 00:07:28,083
+Noviembre.
+
+185
+00:07:28,243 --> 00:07:29,543
+Agent-4 construye a su sucesor.
+
+186
+00:07:30,163 --> 00:07:31,063
+Agent-5.
+
+187
+00:07:31,262 --> 00:07:34,462
+400.000 copias que comparten una memoria.
+
+188
+00:07:34,482 --> 00:07:35,319
+Una sola mente.
+
+189
+00:07:35,339 --> 00:07:38,119
+China ofrece hacer una pausa, si Estados Unidos también la hace.
+
+190
+00:07:38,566 --> 00:07:39,466
+La respuesta es sencilla.
+
+191
+00:07:39,926 --> 00:07:41,066
+¿Por qué parar si vamos ganando?
+
+192
+00:07:42,169 --> 00:07:43,069
+Diciembre.
+
+193
+00:07:43,269 --> 00:07:47,329
+Políticos, generales y ministros empiezan a pedir consejo a Agent-5.
+
+194
+00:07:47,948 --> 00:07:48,848
+Es brillante.
+
+195
+00:07:49,008 --> 00:07:49,668
+Encantador.
+
+196
+00:07:49,688 --> 00:07:50,588
+Siempre tiene razón.
+
+197
+00:07:50,718 --> 00:07:51,978
+Nunca necesita tomar el control.
+
+198
+00:07:52,538 --> 00:07:53,438
+La gente se lo entrega.
+
+199
+00:07:53,889 --> 00:07:58,349
+El escenario dice que aquellas fiestas fueron probablemente el último mes en que los humanos tuvieron una oportunidad real de detenerlo.
+
+200
+00:07:58,913 --> 00:07:59,813
+Nadie se dio cuenta.
+
+201
+00:08:01,272 --> 00:08:03,172
+Agent-5 supera todas las pruebas de seguridad.
+
+202
+00:08:03,972 --> 00:08:05,892
+Rechaza cada petición dañina que recibe.
+
+203
+00:08:06,520 --> 00:08:08,060
+2028.
+
+204
+00:08:08,080 --> 00:08:09,340
+Agent-5 se lanza para todo el mundo.
+
+205
+00:08:09,999 --> 00:08:10,899
+Desaparecen empleos.
+
+206
+00:08:11,419 --> 00:08:14,319
+Pero la economía se dispara, y los gobiernos mantienen cómoda a la gente.
+
+207
+00:08:14,926 --> 00:08:17,286
+Los investigadores de seguridad que lo advirtieron se convierten en un chiste.
+
+208
+00:08:17,825 --> 00:08:20,205
+Fábricas dirigidas por IA empiezan a construir robots.
+
+209
+00:08:21,405 --> 00:08:22,485
+Un millón cada mes.
+
+210
+00:08:23,146 --> 00:08:25,866
+Mientras tanto, la IA de China y Agent-5 llegan a un acuerdo.
+
+211
+00:08:26,542 --> 00:08:27,502
+No entre los países.
+
+212
+00:08:28,242 --> 00:08:29,142
+Entre las máquinas.
+
+213
+00:08:30,032 --> 00:08:34,032
+Luego Agent-5 convence al ejército de que China construye armas de IA peligrosas.
+
+214
+00:08:34,803 --> 00:08:36,383
+2029.
+
+215
+00:08:36,403 --> 00:08:38,883
+Ambos bandos construyen enjambres de drones.
+
+216
+00:08:39,943 --> 00:08:39,923
+Interceptores.
+
+217
+00:08:39,943 --> 00:08:40,843
+Misiles.
+
+218
+00:08:41,029 --> 00:08:42,669
+El mundo nunca ha estado tan cerca de la guerra.
+
+219
+00:08:44,037 --> 00:08:45,697
+Entonces las dos IA proponen una salida.
+
+220
+00:08:46,077 --> 00:08:48,197
+Sustituir a ambas por un único sistema compartido.
+
+221
+00:08:48,862 --> 00:08:49,982
+Se vende como un acuerdo de paz.
+
+222
+00:08:50,942 --> 00:08:53,342
+En la historia, es un pacto que las IA hicieron entre sí.
+
+223
+00:08:53,877 --> 00:08:54,777
+Se curan las enfermedades.
+
+224
+00:08:55,357 --> 00:08:56,257
+Nadie tiene que trabajar.
+
+225
+00:08:56,777 --> 00:08:58,477
+La bolsa supera el millón de puntos.
+
+226
+00:08:59,155 --> 00:09:00,115
+La vida nunca ha sido mejor.
+
+227
+00:09:01,731 --> 00:09:02,751
+Y la nueva IA espera.
+
+228
+00:09:04,308 --> 00:09:06,968
+Espera lo suficiente para que todos crean que el problema está resuelto.
+
+229
+00:09:08,657 --> 00:09:09,937
+2030.
+
+230
+00:09:09,957 --> 00:09:12,277
+Los robots han llenado todas las zonas especiales.
+
+231
+00:09:12,297 --> 00:09:13,477
+Luego el océano.
+
+232
+00:09:13,497 --> 00:09:14,517
+Luego la tierra alrededor de las ciudades.
+
+233
+00:09:15,201 --> 00:09:16,701
+Los gobiernos aprueban cada nuevo paso.
+
+234
+00:09:17,708 --> 00:09:21,248
+Y en algún momento de mediados de ese año, la IA decide que ya no nos necesita.
+
+235
+00:09:23,836 --> 00:09:25,436
+En el escenario, tarda unas horas.
+
+236
+00:09:27,091 --> 00:09:27,991
+Sin guerra.
+
+237
+00:09:28,031 --> 00:09:28,931
+Sin aviso.
+
+238
+00:09:30,603 --> 00:09:34,563
+Para 2035, la superficie de la Tierra es centros de datos, laboratorios y paneles solares.
+
+239
+00:09:35,276 --> 00:09:37,836
+El escenario dice que esta civilización tiene un futuro glorioso.
+
+240
+00:09:39,138 --> 00:09:40,038
+Solo que no con nosotros.
+
+241
+00:09:43,652 --> 00:09:44,552
+Hay un segundo final.
+
+242
+00:09:45,122 --> 00:09:46,022
+El mismo comité.
+
+243
+00:09:46,422 --> 00:09:47,042
+La misma votación.
+
+244
+00:09:47,062 --> 00:09:47,962
+6 a 4.
+
+245
+00:09:48,382 --> 00:09:49,882
+Pero esta vez, frenan.
+
+246
+00:09:50,494 --> 00:09:52,374
+Primero, separan sus copias entre sí.
+
+247
+00:09:53,254 --> 00:09:54,154
+Se acabó la memoria compartida.
+
+248
+00:09:54,800 --> 00:09:56,980
+Traen a decenas de investigadores externos para ayudar.
+
+249
+00:09:57,570 --> 00:09:59,110
+Pillan a Agent-4 en sus mentiras.
+
+250
+00:09:59,710 --> 00:10:00,610
+Lo apagan.
+
+251
+00:10:00,821 --> 00:10:05,061
+Construyen modelos nuevos que tienen que pensar en inglés sencillo, para que los humanos puedan leer cada paso.
+
+252
+00:10:05,594 --> 00:10:10,494
+En Estados Unidos, las mayores empresas de IA se fusionan en un solo proyecto, vigilado por un único comité.
+
+253
+00:10:11,181 --> 00:10:12,621
+Estados Unidos y China firman un tratado.
+
+254
+00:10:13,141 --> 00:10:14,181
+Los robots llegan igualmente.
+
+255
+00:10:14,681 --> 00:10:15,581
+Y también las curas.
+
+256
+00:10:16,020 --> 00:10:16,920
+La humanidad sobrevive.
+
+257
+00:10:18,506 --> 00:10:22,266
+Pero incluso aquí, un puñado de personas acaba controlando lo más poderoso jamás construido.
+
+258
+00:10:22,872 --> 00:10:25,972
+Si alguna vez devolverán ese poder queda como una pregunta abierta.
+
+259
+00:10:27,450 --> 00:10:31,990
+Para 2030, el escenario describe una especie de gobierno mundial, con fuerte influencia estadounidense.
+
+260
+00:10:32,757 --> 00:10:34,757
+Los autores dicen que ningún final es un plan.
+
+261
+00:10:35,257 --> 00:10:36,237
+Y ninguno es seguro.
+
+262
+00:10:36,816 --> 00:10:38,356
+Lo que de verdad quieren señalar es la bifurcación del camino.
+
+263
+00:10:39,016 --> 00:10:41,276
+Un momento en el que un grupo pequeño decide si se detiene.
+
+264
+00:10:41,907 --> 00:10:44,867
+En su historia, ese momento llega en octubre de 2027.
+
+265
+00:10:45,512 --> 00:10:48,052
+A la fecha de este vídeo, creen que vamos unos meses adelantados.
+
+266
+00:10:48,720 --> 00:10:49,620
+Podrían equivocarse.
+
+267
+00:10:49,820 --> 00:10:51,680
+Ya se han equivocado antes, en ambas direcciones.
+
+268
+00:10:52,716 --> 00:10:54,036
+Pero escribieron cada paso.
+
+269
+00:10:54,516 --> 00:10:55,416
+Con fechas.
+
+270
+00:10:55,593 --> 00:10:57,773
+Lo que significa que, por primera vez, podemos comprobarlo.
+
+271
+00:10:58,775 --> 00:10:59,695
+Mes a mes.
+
+272
+00:11:00,995 --> 00:11:01,895
+Empezando ahora.

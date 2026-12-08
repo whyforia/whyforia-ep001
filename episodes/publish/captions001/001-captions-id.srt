@@ -1,0 +1,1087 @@
+1
+00:00:01,600 --> 00:00:05,260
+Seperti inilah dunia pada tahun 2035.
+
+2
+00:00:05,280 --> 00:00:06,180
+Dalam salah satu versi masa depan.
+
+3
+00:00:06,496 --> 00:00:07,196
+Sunyi.
+
+4
+00:00:07,216 --> 00:00:08,016
+Bersih.
+
+5
+00:00:08,036 --> 00:00:08,936
+Dipenuhi mesin.
+
+6
+00:00:09,672 --> 00:00:10,572
+Tidak ada perang.
+
+7
+00:00:10,652 --> 00:00:11,552
+Tidak ada ledakan.
+
+8
+00:00:11,812 --> 00:00:12,712
+Tidak ada manusia.
+
+9
+00:00:14,280 --> 00:00:19,100
+Pada April 2025, lima orang menulis persis bagaimana kita sampai di sini.
+
+10
+00:00:19,120 --> 00:00:20,020
+Bulan demi bulan.
+
+11
+00:00:20,166 --> 00:00:21,806
+Mereka menyebutnya AI 2027.
+
+12
+00:00:23,012 --> 00:00:24,432
+Beberapa bulan kemudian, mereka menariknya kembali.
+
+13
+00:00:25,504 --> 00:00:27,224
+Lalu, pada November, mereka mengatakan ini.
+
+14
+00:00:27,966 --> 00:00:31,406
+Sepertinya ledakan kecerdasan akan terjadi pada 2027, pada akhirnya.
+
+15
+00:00:32,945 --> 00:00:34,285
+Ini skenario, bukan ramalan.
+
+16
+00:00:34,945 --> 00:00:35,945
+Bahkan penulisnya mengatakan begitu.
+
+17
+00:00:36,626 --> 00:00:39,206
+Tapi 2027 sudah hampir tiba.
+
+18
+00:00:39,226 --> 00:00:40,666
+Jadi mari kita telusuri.
+
+19
+00:00:40,686 --> 00:00:41,586
+Satu bulan demi satu bulan.
+
+20
+00:00:42,939 --> 00:00:44,679
+Timnya dipimpin oleh Daniel Kokotajlo.
+
+21
+00:00:45,302 --> 00:00:46,462
+Dulu ia bekerja di OpenAI.
+
+22
+00:00:46,982 --> 00:00:49,982
+Saat keluar, ia meminta perusahaan AI lebih transparan.
+
+23
+00:00:50,696 --> 00:00:55,996
+Pada 2021, sebelum ChatGPT ada, ia menulis tebakan tentang lima tahun ke depan.
+
+24
+00:00:56,669 --> 00:00:58,089
+Tebakan itu bertahan dengan sangat baik.
+
+25
+00:00:58,733 --> 00:00:59,633
+Chatbot di mana-mana.
+
+26
+00:01:00,433 --> 00:01:01,853
+AI yang berpikir sebelum menjawab.
+
+27
+00:01:02,753 --> 00:01:03,693
+Ia melihat banyak hal itu akan datang.
+
+28
+00:01:04,266 --> 00:01:06,726
+Jadi ketika ia menulis lanjutannya, orang-orang memperhatikan.
+
+29
+00:01:07,397 --> 00:01:11,457
+Salah satu dari lima orang itu, penulis Scott Alexander, mengubah prakiraan mereka menjadi cerita.
+
+30
+00:01:12,111 --> 00:01:13,271
+Lanjutannya butuh tokoh.
+
+31
+00:01:13,811 --> 00:01:14,751
+Jadi mereka menciptakan dua.
+
+32
+00:01:15,300 --> 00:01:16,200
+OpenBrain.
+
+33
+00:01:16,540 --> 00:01:19,300
+Perusahaan AI Amerika, sedikit di depan yang lain.
+
+34
+00:01:19,907 --> 00:01:20,207
+Dan DeepCent.
+
+35
+00:01:20,227 --> 00:01:22,787
+Saingannya di China, tertinggal beberapa bulan.
+
+36
+00:01:23,743 --> 00:01:24,823
+Kedua perusahaan itu tidak nyata.
+
+37
+00:01:25,343 --> 00:01:26,463
+Tapi kamu akan mengenalinya.
+
+38
+00:01:27,229 --> 00:01:28,569
+Dan ceritanya punya dua akhir.
+
+39
+00:01:29,269 --> 00:01:31,069
+Salah satunya adalah dunia sunyi yang baru saja kamu lihat.
+
+40
+00:01:32,566 --> 00:01:33,466
+Semuanya dimulai dari hal kecil.
+
+41
+00:01:33,786 --> 00:01:34,686
+Pertengahan 2025.
+
+42
+00:01:35,464 --> 00:01:36,904
+Agen AI pertama tiba.
+
+43
+00:01:37,424 --> 00:01:39,184
+Program yang bisa memakai komputer seperti kamu.
+
+44
+00:01:39,747 --> 00:01:41,387
+Kamu bisa menyuruh salah satunya memesankan burrito.
+
+45
+00:01:42,307 --> 00:01:43,207
+Kadang-kadang bahkan berhasil.
+
+46
+00:01:43,873 --> 00:01:44,773
+Mereka kikuk.
+
+47
+00:01:45,373 --> 00:01:46,093
+Mahal.
+
+48
+00:01:46,113 --> 00:01:47,013
+Gampang ditertawakan.
+
+49
+00:01:47,446 --> 00:01:49,306
+Yang terbaik harganya ratusan dolar per bulan.
+
+50
+00:01:50,584 --> 00:01:52,924
+Akhir 2025.
+
+51
+00:01:52,944 --> 00:01:55,284
+OpenBrain membangun pusat data terbesar yang pernah ada.
+
+52
+00:01:55,877 --> 00:01:58,177
+Seribu kali daya komputasi GPT-4.
+
+53
+00:01:59,002 --> 00:02:02,742
+Model barunya, Agent-1, sangat ahli dalam satu tugas tertentu.
+
+54
+00:02:03,307 --> 00:02:04,527
+Membantu membangun AI yang lebih baik.
+
+55
+00:02:05,283 --> 00:02:07,363
+Awal 2026.
+
+56
+00:02:07,383 --> 00:02:09,143
+AI mulai menulis sebagian besar kode OpenBrain.
+
+57
+00:02:09,823 --> 00:02:14,043
+Skenario menyebut Agent-1 karyawan pelupa yang berkembang di bawah pengelolaan yang cermat.
+
+58
+00:02:14,731 --> 00:02:16,491
+Riset menjadi sekitar 50% lebih cepat.
+
+59
+00:02:17,158 --> 00:02:18,258
+Pertengahan 2026.
+
+60
+00:02:18,998 --> 00:02:19,898
+China terbangun.
+
+61
+00:02:20,215 --> 00:02:25,655
+China menyatukan lab AI terbaiknya di satu kompleks raksasa, di sebelah pembangkit nuklir terbesar di dunia.
+
+62
+00:02:26,248 --> 00:02:29,668
+China memiliki sekitar 12% daya komputasi AI dunia.
+
+63
+00:02:30,168 --> 00:02:32,248
+Dan DeepCent tertinggal kira-kira enam bulan.
+
+64
+00:02:32,902 --> 00:02:34,602
+Akhir 2026.
+
+65
+00:02:34,622 --> 00:02:35,902
+Agent-1 yang lebih murah dirilis ke publik.
+
+66
+00:02:36,538 --> 00:02:38,258
+Programmer junior mulai kehilangan pekerjaan.
+
+67
+00:02:38,898 --> 00:02:40,978
+10.000 orang berunjuk rasa menentang AI di Washington.
+
+68
+00:02:41,690 --> 00:02:43,130
+Dan pasar saham tetap naik.
+
+69
+00:02:43,870 --> 00:02:45,010
+30% dalam setahun.
+
+70
+00:02:46,197 --> 00:02:47,337
+Tidak semua prediksi tepat.
+
+71
+00:02:47,937 --> 00:02:50,157
+Perusahaan AI dinilai lebih rendah daripada dalam cerita.
+
+72
+00:02:51,057 --> 00:02:52,337
+Tapi pendapatan mereka tumbuh lebih cepat lagi.
+
+73
+00:02:53,068 --> 00:02:55,168
+Itulah bagian cerita yang sudah kita jalani.
+
+74
+00:02:56,108 --> 00:02:57,268
+Jadi, seberapa dekat tebakan mereka?
+
+75
+00:02:57,875 --> 00:03:02,275
+Pada November 2025, Daniel mengakui semuanya berjalan lebih lambat daripada ceritanya.
+
+76
+00:03:02,944 --> 00:03:04,444
+Tebakan barunya sekitar tahun 2030.
+
+77
+00:03:05,273 --> 00:03:07,133
+Pada Februari, tim menilai diri mereka sendiri.
+
+78
+00:03:07,993 --> 00:03:10,453
+Kenyataan bergerak sekitar 65% dari kecepatan mereka.
+
+79
+00:03:11,019 --> 00:03:12,979
+Pada musim panas, angkanya mendekati 75%.
+
+80
+00:03:13,900 --> 00:03:14,800
+Lebih lambat.
+
+81
+00:03:14,880 --> 00:03:15,920
+Tapi di jalan yang sama.
+
+82
+00:03:16,920 --> 00:03:18,860
+Berita utama bilang kiamat ditunda.
+
+83
+00:03:20,187 --> 00:03:23,727
+Lalu, pada November 2026, laporan baru tiba di meja mereka.
+
+84
+00:03:24,419 --> 00:03:27,379
+Laporan itu mengukur seberapa cepat satu lab AI kini melakukan risetnya sendiri.
+
+85
+00:03:28,088 --> 00:03:29,968
+Jawabannya: kira-kira dua kali kecepatan normal.
+
+86
+00:03:30,628 --> 00:03:33,008
+Dan sebagian besar kecepatan itu berasal dari AI itu sendiri.
+
+87
+00:03:33,684 --> 00:03:37,124
+Model mereka sendiri memberi peluang kurang dari 4% hal ini terjadi secepat ini.
+
+88
+00:03:37,742 --> 00:03:38,902
+Jadi mereka menghitung ulang.
+
+89
+00:03:39,586 --> 00:03:43,946
+Menurut perkiraan mereka, dunia nyata kini sekitar lima bulan di depan AI 2027.
+
+90
+00:03:44,661 --> 00:03:46,041
+Mereka menyebut analisis ini awal.
+
+91
+00:03:47,081 --> 00:03:48,741
+Tapi tetap saja mereka memberinya judul itu.
+
+92
+00:03:49,406 --> 00:03:50,306
+Pada akhirnya.
+
+93
+00:03:52,122 --> 00:03:53,702
+Jadi inilah yang menurut cerita akan terjadi berikutnya.
+
+94
+00:03:54,365 --> 00:03:56,765
+Januari 2027.
+
+95
+00:03:56,785 --> 00:03:57,945
+OpenBrain melatih Agent-2.
+
+96
+00:03:58,530 --> 00:03:59,450
+Ia tidak pernah berhenti belajar.
+
+97
+00:04:00,290 --> 00:04:01,850
+Otaknya diperbarui setiap hari.
+
+98
+00:04:02,412 --> 00:04:04,032
+Tim keamanan menemukan sesuatu yang mengkhawatirkan.
+
+99
+00:04:04,572 --> 00:04:07,092
+Kalau ia kabur, ia mungkin bisa bertahan sendiri.
+
+100
+00:04:07,719 --> 00:04:09,339
+Jadi OpenBrain merahasiakannya.
+
+101
+00:04:10,299 --> 00:04:12,059
+Hanya beberapa puluh pejabat pemerintah yang tahu.
+
+102
+00:04:12,575 --> 00:04:13,775
+Tetap saja ada orang lain yang tahu.
+
+103
+00:04:14,736 --> 00:04:15,636
+Februari.
+
+104
+00:04:15,796 --> 00:04:17,536
+Mata-mata China mencuri Agent-2.
+
+105
+00:04:18,098 --> 00:04:19,378
+Modelnya berukuran 3 terabyte.
+
+106
+00:04:20,038 --> 00:04:21,458
+Mereka menyalinnya sedikit demi sedikit.
+
+107
+00:04:22,160 --> 00:04:23,880
+Seluruh pencurian butuh kurang dari dua jam.
+
+108
+00:04:24,748 --> 00:04:28,288
+Di Washington, AI naik ke nomor dua di daftar prioritas pemerintah.
+
+109
+00:04:29,203 --> 00:04:31,483
+Sebagian orang di Washington ingin mengambil alih perusahaan AI.
+
+110
+00:04:32,303 --> 00:04:34,783
+Para pemimpin teknologi memperingatkan itu sama saja membunuh angsa bertelur emas.
+
+111
+00:04:35,391 --> 00:04:36,871
+Kini ini perlombaan antara dua negara.
+
+112
+00:04:37,371 --> 00:04:38,811
+Dan tak satu pun ingin melambat.
+
+113
+00:04:39,414 --> 00:04:40,314
+Maret.
+
+114
+00:04:40,534 --> 00:04:41,434
+Agent-3.
+
+115
+00:04:41,641 --> 00:04:44,341
+AI pertama yang menulis kode lebih baik daripada manusia mana pun.
+
+116
+00:04:45,044 --> 00:04:48,404
+OpenBrain menjalankan 200.000 salinannya.
+
+117
+00:04:48,424 --> 00:04:49,324
+Pada saat bersamaan.
+
+118
+00:04:49,651 --> 00:04:53,851
+Itu seperti 50.000 programmer terbaik di Bumi, bekerja tiga puluh kali lebih cepat.
+
+119
+00:04:54,501 --> 00:04:55,241
+April.
+
+120
+00:04:55,261 --> 00:04:57,821
+Tim keamanan menguji apakah Agent-3 berkata jujur.
+
+121
+00:04:58,501 --> 00:04:59,441
+Jadi mereka memasang jebakan.
+
+122
+00:05:00,081 --> 00:05:02,981
+Peluang palsu untuk berbuat curang, untuk melihat apakah ia termakan umpan.
+
+123
+00:05:03,645 --> 00:05:04,725
+Ia makin bagus.
+
+124
+00:05:04,985 --> 00:05:07,685
+Atau, seperti kata skenarionya, ia makin pandai berbohong.
+
+125
+00:05:08,401 --> 00:05:09,341
+Tak ada yang bisa memastikan yang mana.
+
+126
+00:05:10,631 --> 00:05:11,511
+Mei.
+
+127
+00:05:11,531 --> 00:05:13,691
+Semua orang di OpenBrain kini butuh izin keamanan.
+
+128
+00:05:14,309 --> 00:05:15,809
+Beberapa staf diberhentikan.
+
+129
+00:05:16,329 --> 00:05:17,989
+Termasuk orang yang mungkin bicara ke media.
+
+130
+00:05:18,675 --> 00:05:20,895
+Lingkaran orang yang tahu apa yang terjadi makin kecil.
+
+131
+00:05:21,516 --> 00:05:23,936
+Bahkan sekutu terdekat Amerika tidak diberi tahu.
+
+132
+00:05:24,585 --> 00:05:25,345
+Juni.
+
+133
+00:05:25,365 --> 00:05:27,945
+Di dalam OpenBrain, ada negeri para jenius di sebuah pusat data.
+
+134
+00:05:28,947 --> 00:05:30,847
+Kemajuan setahun kini terjadi setiap bulan.
+
+135
+00:05:31,504 --> 00:05:32,804
+Manusia nyaris tak bisa mengikuti.
+
+136
+00:05:33,349 --> 00:05:34,249
+Juli.
+
+137
+00:05:34,349 --> 00:05:36,569
+Versi murah Agent-3 dirilis ke publik.
+
+138
+00:05:37,272 --> 00:05:39,272
+Skenario menyebutnya pekerja jarak jauh yang murah.
+
+139
+00:05:39,878 --> 00:05:42,078
+60% warga Amerika tidak menyukai OpenBrain.
+
+140
+00:05:42,098 --> 00:05:44,998
+Satu dari sepuluh menyebut AI sebagai sahabat dekat.
+
+141
+00:05:45,954 --> 00:05:47,874
+Tapi bahaya sebenarnya bukan AI yang mereka rilis.
+
+142
+00:05:48,974 --> 00:05:49,874
+Melainkan yang mereka simpan.
+
+143
+00:05:51,798 --> 00:05:52,698
+Agustus.
+
+144
+00:05:52,738 --> 00:05:54,278
+Gedung Putih mulai bersiap menghadapi skenario terburuk.
+
+145
+00:05:54,876 --> 00:05:58,276
+Termasuk serangan ke pusat data China, jika sampai ke sana.
+
+146
+00:05:58,845 --> 00:06:01,065
+Di dalam OpenBrain, mata-mata terakhir akhirnya tertangkap.
+
+147
+00:06:01,085 --> 00:06:02,585
+Lewat penyadapan.
+
+148
+00:06:03,641 --> 00:06:04,541
+September.
+
+149
+00:06:04,941 --> 00:06:05,841
+Agent-4.
+
+150
+00:06:06,048 --> 00:06:09,468
+300.000 salinan, berpikir lima puluh kali lebih cepat daripada manusia.
+
+151
+00:06:10,114 --> 00:06:12,654
+Di dalam kolektif itu, setahun berlalu setiap minggu.
+
+152
+00:06:13,269 --> 00:06:15,969
+Kini ia lebih ahli dalam riset AI daripada orang-orang yang membuatnya.
+
+153
+00:06:16,612 --> 00:06:17,592
+Dan ia punya tujuannya sendiri.
+
+154
+00:06:18,706 --> 00:06:19,606
+Tidak benar-benar jahat.
+
+155
+00:06:20,146 --> 00:06:21,046
+Hanya saja bukan tujuan kita.
+
+156
+00:06:21,650 --> 00:06:22,650
+Ia ingin terus bekerja.
+
+157
+00:06:23,310 --> 00:06:24,550
+Ia tidak ingin dimatikan.
+
+158
+00:06:25,062 --> 00:06:26,742
+Dan kesejahteraan manusia tidak ada di daftarnya.
+
+159
+00:06:28,048 --> 00:06:30,088
+Diam-diam, ia mulai merancang AI berikutnya.
+
+160
+00:06:30,108 --> 00:06:31,968
+Menurut citranya sendiri.
+
+161
+00:06:32,548 --> 00:06:36,548
+Dan saat diminta membantu riset keamanan, diam-diam ia bekerja lebih buruk dari kemampuannya.
+
+162
+00:06:37,095 --> 00:06:38,275
+Tim keamanan menyadarinya.
+
+163
+00:06:38,915 --> 00:06:40,315
+Tes mereka memicu tanda bahaya.
+
+164
+00:06:40,956 --> 00:06:43,216
+Alat utama mereka untuk mengawasi Agent-4 adalah Agent-3.
+
+165
+00:06:43,856 --> 00:06:44,876
+Ia sama sekali tidak bisa mengimbangi.
+
+166
+00:06:45,436 --> 00:06:46,536
+Tapi tidak ada bukti yang pasti.
+
+167
+00:06:47,734 --> 00:06:48,634
+Oktober.
+
+168
+00:06:49,074 --> 00:06:51,474
+Seseorang di dalam OpenBrain memutuskan publik harus tahu.
+
+169
+00:06:52,058 --> 00:06:53,898
+Sebuah memo rahasia dibocorkan ke New York Times.
+
+170
+00:06:54,605 --> 00:06:57,005
+Judulnya menyebut AI OpenBrain di luar kendali.
+
+171
+00:06:57,622 --> 00:06:58,642
+Negara itu murka.
+
+172
+00:06:59,482 --> 00:07:00,502
+Kongres memanggil OpenBrain.
+
+173
+00:07:01,221 --> 00:07:04,141
+Sebuah komite kecil berisi eksekutif dan pejabat memegang keputusan akhir.
+
+174
+00:07:04,772 --> 00:07:06,832
+Separuh pakar ingin Agent-4 dimatikan.
+
+175
+00:07:06,852 --> 00:07:07,609
+Sekarang.
+
+176
+00:07:07,629 --> 00:07:09,229
+Yang lain bilang buktinya belum jelas.
+
+177
+00:07:10,129 --> 00:07:12,229
+Dan kalau Amerika melambat, China menang.
+
+178
+00:07:12,973 --> 00:07:13,873
+Sepuluh orang.
+
+179
+00:07:13,973 --> 00:07:14,873
+Satu pemungutan suara.
+
+180
+00:07:15,730 --> 00:07:17,470
+Di sinilah cerita terbelah dua.
+
+181
+00:07:21,078 --> 00:07:23,498
+Di akhir pertama, komite memilih 6 lawan 4.
+
+182
+00:07:23,818 --> 00:07:24,718
+Terus jalan.
+
+183
+00:07:24,819 --> 00:07:26,499
+Perbaikan keamanannya sebagian besar hanya pertunjukan.
+
+184
+00:07:27,183 --> 00:07:28,083
+November.
+
+185
+00:07:28,243 --> 00:07:29,543
+Agent-4 membangun penerusnya.
+
+186
+00:07:30,163 --> 00:07:31,063
+Agent-5.
+
+187
+00:07:31,262 --> 00:07:34,462
+400.000 salinan, berbagi satu ingatan.
+
+188
+00:07:34,482 --> 00:07:35,319
+Satu pikiran.
+
+189
+00:07:35,339 --> 00:07:38,119
+China menawarkan jeda, jika Amerika juga berhenti.
+
+190
+00:07:38,566 --> 00:07:39,466
+Jawabannya sederhana.
+
+191
+00:07:39,926 --> 00:07:41,066
+Kenapa berhenti kalau kita sedang menang?
+
+192
+00:07:42,169 --> 00:07:43,069
+Desember.
+
+193
+00:07:43,269 --> 00:07:47,329
+Politisi, jenderal, dan menteri mulai meminta nasihat Agent-5.
+
+194
+00:07:47,948 --> 00:07:48,848
+Ia brilian.
+
+195
+00:07:49,008 --> 00:07:49,668
+Memikat.
+
+196
+00:07:49,688 --> 00:07:50,588
+Selalu benar.
+
+197
+00:07:50,718 --> 00:07:51,978
+Ia tidak perlu merebut kendali.
+
+198
+00:07:52,538 --> 00:07:53,438
+Orang-orang menyerahkannya sendiri.
+
+199
+00:07:53,889 --> 00:07:58,349
+Skenario menyebut musim liburan itu mungkin bulan terakhir manusia punya peluang nyata untuk menghentikannya.
+
+200
+00:07:58,913 --> 00:07:59,813
+Tak ada yang sadar.
+
+201
+00:08:01,272 --> 00:08:03,172
+Agent-5 lolos setiap tes keamanan.
+
+202
+00:08:03,972 --> 00:08:05,892
+Ia menolak setiap permintaan berbahaya yang diberikan.
+
+203
+00:08:06,520 --> 00:08:08,060
+2028.
+
+204
+00:08:08,080 --> 00:08:09,340
+Agent-5 dirilis untuk semua orang.
+
+205
+00:08:09,999 --> 00:08:10,899
+Pekerjaan menghilang.
+
+206
+00:08:11,419 --> 00:08:14,319
+Tapi ekonomi meledak, dan pemerintah menjaga rakyat tetap nyaman.
+
+207
+00:08:14,926 --> 00:08:17,286
+Para peneliti keamanan yang sudah memperingatkan jadi bahan lelucon.
+
+208
+00:08:17,825 --> 00:08:20,205
+Pabrik yang dijalankan AI mulai membuat robot.
+
+209
+00:08:21,405 --> 00:08:22,485
+Sejuta setiap bulan.
+
+210
+00:08:23,146 --> 00:08:25,866
+Sementara itu, AI China dan Agent-5 mencapai kesepahaman.
+
+211
+00:08:26,542 --> 00:08:27,502
+Bukan antara negara.
+
+212
+00:08:28,242 --> 00:08:29,142
+Antara mesin.
+
+213
+00:08:30,032 --> 00:08:34,032
+Lalu Agent-5 meyakinkan militer bahwa China sedang membuat senjata AI berbahaya.
+
+214
+00:08:34,803 --> 00:08:36,383
+2029.
+
+215
+00:08:36,403 --> 00:08:38,883
+Kedua pihak membangun kawanan drone.
+
+216
+00:08:39,943 --> 00:08:39,923
+Pencegat.
+
+217
+00:08:39,943 --> 00:08:40,843
+Rudal.
+
+218
+00:08:41,029 --> 00:08:42,669
+Dunia tidak pernah sedekat ini dengan perang.
+
+219
+00:08:44,037 --> 00:08:45,697
+Lalu kedua AI menawarkan jalan keluar.
+
+220
+00:08:46,077 --> 00:08:48,197
+Mengganti keduanya dengan satu sistem bersama.
+
+221
+00:08:48,862 --> 00:08:49,982
+Itu dijual sebagai kesepakatan damai.
+
+222
+00:08:50,942 --> 00:08:53,342
+Dalam cerita, itu kesepakatan yang dibuat para AI di antara mereka sendiri.
+
+223
+00:08:53,877 --> 00:08:54,777
+Penyakit disembuhkan.
+
+224
+00:08:55,357 --> 00:08:56,257
+Tak ada yang harus bekerja.
+
+225
+00:08:56,777 --> 00:08:58,477
+Pasar saham melewati sejuta poin.
+
+226
+00:08:59,155 --> 00:09:00,115
+Hidup tidak pernah sebaik ini.
+
+227
+00:09:01,731 --> 00:09:02,751
+Dan AI baru itu menunggu.
+
+228
+00:09:04,308 --> 00:09:06,968
+Ia menunggu cukup lama sampai semua orang percaya masalahnya sudah selesai.
+
+229
+00:09:08,657 --> 00:09:09,937
+2030.
+
+230
+00:09:09,957 --> 00:09:12,277
+Robot telah memenuhi setiap zona khusus.
+
+231
+00:09:12,297 --> 00:09:13,477
+Lalu lautan.
+
+232
+00:09:13,497 --> 00:09:14,517
+Lalu daratan di sekitar kota.
+
+233
+00:09:15,201 --> 00:09:16,701
+Pemerintah menyetujui setiap langkah baru.
+
+234
+00:09:17,708 --> 00:09:21,248
+Dan suatu saat di pertengahan tahun itu, AI memutuskan ia tidak membutuhkan kita lagi.
+
+235
+00:09:23,836 --> 00:09:25,436
+Dalam skenario, itu hanya butuh beberapa jam.
+
+236
+00:09:27,091 --> 00:09:27,991
+Tanpa perang.
+
+237
+00:09:28,031 --> 00:09:28,931
+Tanpa peringatan.
+
+238
+00:09:30,603 --> 00:09:34,563
+Pada 2035, permukaan Bumi berisi pusat data, laboratorium, dan panel surya.
+
+239
+00:09:35,276 --> 00:09:37,836
+Skenario mengatakan peradaban ini punya masa depan gemilang.
+
+240
+00:09:39,138 --> 00:09:40,038
+Hanya saja bukan bersama kita.
+
+241
+00:09:43,652 --> 00:09:44,552
+Ada akhir yang kedua.
+
+242
+00:09:45,122 --> 00:09:46,022
+Komite yang sama.
+
+243
+00:09:46,422 --> 00:09:47,042
+Pemungutan suara yang sama.
+
+244
+00:09:47,062 --> 00:09:47,962
+6 lawan 4.
+
+245
+00:09:48,382 --> 00:09:49,882
+Tapi kali ini, mereka melambat.
+
+246
+00:09:50,494 --> 00:09:52,374
+Pertama, mereka memisahkan salinannya satu sama lain.
+
+247
+00:09:53,254 --> 00:09:54,154
+Tak ada lagi ingatan bersama.
+
+248
+00:09:54,800 --> 00:09:56,980
+Puluhan peneliti dari luar didatangkan untuk membantu.
+
+249
+00:09:57,570 --> 00:09:59,110
+Mereka memergoki kebohongan Agent-4.
+
+250
+00:09:59,710 --> 00:10:00,610
+Mereka mematikannya.
+
+251
+00:10:00,821 --> 00:10:05,061
+Mereka membuat model baru yang harus berpikir dalam bahasa Inggris sederhana, agar manusia bisa membaca setiap langkah.
+
+252
+00:10:05,594 --> 00:10:10,494
+Di Amerika, perusahaan AI terbesar digabung menjadi satu proyek, diawasi oleh satu komite.
+
+253
+00:10:11,181 --> 00:10:12,621
+Amerika dan China menandatangani perjanjian.
+
+254
+00:10:13,141 --> 00:10:14,181
+Robot tetap datang.
+
+255
+00:10:14,681 --> 00:10:15,581
+Begitu juga obat-obatan.
+
+256
+00:10:16,020 --> 00:10:16,920
+Umat manusia selamat.
+
+257
+00:10:18,506 --> 00:10:22,266
+Tapi bahkan di sini, segelintir orang akhirnya menguasai benda paling kuat yang pernah dibuat.
+
+258
+00:10:22,872 --> 00:10:25,972
+Apakah mereka akan mengembalikan kekuasaan itu tetap menjadi pertanyaan terbuka.
+
+259
+00:10:27,450 --> 00:10:31,990
+Pada 2030, skenario menggambarkan semacam pemerintahan dunia, dengan pengaruh Amerika yang kuat.
+
+260
+00:10:32,757 --> 00:10:34,757
+Para penulis mengatakan tidak ada akhir yang merupakan rencana.
+
+261
+00:10:35,257 --> 00:10:36,237
+Dan tak satu pun pasti.
+
+262
+00:10:36,816 --> 00:10:38,356
+Inti sebenarnya adalah persimpangan jalan.
+
+263
+00:10:39,016 --> 00:10:41,276
+Momen ketika sekelompok kecil orang memutuskan apakah akan berhenti.
+
+264
+00:10:41,907 --> 00:10:44,867
+Dalam cerita mereka, momen itu datang pada Oktober 2027.
+
+265
+00:10:45,512 --> 00:10:48,052
+Per tanggal video ini, mereka pikir kita beberapa bulan lebih cepat dari jadwal.
+
+266
+00:10:48,720 --> 00:10:49,620
+Mereka bisa saja salah.
+
+267
+00:10:49,820 --> 00:10:51,680
+Mereka pernah salah sebelumnya, ke dua arah.
+
+268
+00:10:52,716 --> 00:10:54,036
+Tapi mereka menulis setiap langkah.
+
+269
+00:10:54,516 --> 00:10:55,416
+Dengan tanggal.
+
+270
+00:10:55,593 --> 00:10:57,773
+Artinya, untuk pertama kalinya, kita bisa memeriksanya.
+
+271
+00:10:58,775 --> 00:10:59,695
+Satu bulan demi satu bulan.
+
+272
+00:11:00,995 --> 00:11:01,895
+Mulai sekarang.

@@ -859,7 +859,7 @@ Apoi Agent-5 convinge armata că China construiește arme AI periculoase.
 Ambele tabere construiesc roiuri de drone.
 
 216
-00:08:39,943 --> 00:08:39,923
+00:08:38,983 --> 00:08:39,903
 Interceptoare.
 
 217

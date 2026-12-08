@@ -859,7 +859,7 @@ Dann überzeugt Agent-5 das Militär, dass China gefährliche KI-Waffen baut.
 Beide Seiten bauen Drohnenschwärme.
 
 216
-00:08:39,943 --> 00:08:39,923
+00:08:38,983 --> 00:08:39,903
 Abfangjäger.
 
 217

@@ -859,7 +859,7 @@ Puis Agent-5 convainc l'armée que la Chine fabrique de dangereuses armes IA.
 Les deux camps construisent des essaims de drones.
 
 216
-00:08:39,943 --> 00:08:39,923
+00:08:38,983 --> 00:08:39,903
 Des intercepteurs.
 
 217

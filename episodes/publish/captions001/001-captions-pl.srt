@@ -859,7 +859,7 @@ Potem Agent-5 przekonuje wojsko, że Chiny budują groźną broń AI.
 Obie strony budują roje dronów.
 
 216
-00:08:39,943 --> 00:08:39,923
+00:08:38,983 --> 00:08:39,903
 Pociski przechwytujące.
 
 217

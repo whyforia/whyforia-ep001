@@ -859,7 +859,7 @@ Então o Agent-5 convence os militares de que a China está construindo armas de
 Os dois lados constroem enxames de drones.
 
 216
-00:08:39,943 --> 00:08:39,923
+00:08:38,983 --> 00:08:39,903
 Interceptadores.
 
 217

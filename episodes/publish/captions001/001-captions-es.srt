@@ -859,7 +859,7 @@ Luego Agent-5 convence al ejército de que China construye armas de IA peligrosa
 Ambos bandos construyen enjambres de drones.
 
 216
-00:08:39,943 --> 00:08:39,923
+00:08:38,983 --> 00:08:39,903
 Interceptores.
 
 217

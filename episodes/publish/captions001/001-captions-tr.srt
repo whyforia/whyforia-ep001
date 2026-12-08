@@ -859,7 +859,7 @@ Sonra Agent-5 orduyu Çin'in tehlikeli yapay zekâ silahları yaptığına ikna 
 İki taraf da dron sürüleri yapıyor.
 
 216
-00:08:39,943 --> 00:08:39,923
+00:08:38,983 --> 00:08:39,903
 Önleyiciler.
 
 217

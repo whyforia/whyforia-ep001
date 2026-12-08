@@ -859,7 +859,7 @@ Poi Agent-5 convince l'esercito che la Cina sta costruendo pericolose armi IA.
 Entrambe le parti costruiscono sciami di droni.
 
 216
-00:08:39,943 --> 00:08:39,923
+00:08:38,983 --> 00:08:39,903
 Intercettori.
 
 217

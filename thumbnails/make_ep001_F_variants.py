@@ -96,8 +96,19 @@ rrect(c, 760, 60, 680, 150, 75); fillstroke(c, INK, 8)
 text(c, "IT'S ALMOST 2027", 1100, 165, WHITE, align="center", face="Bebas Neue", size=105, bold=False)
 paths.append(save(s, "ep001_thumb_F4.png"))
 
+# F5: like F1, but the bottom line sits in a smaller ink box, clear of the puppet's legs
+s, c = canvas()
+scene(c)
+band(c, 0, 230, INK, 0.82)
+rrect(c, 560, 865, 1080, 195, 28)
+c.set_source_rgba(*INK, 0.92); c.fill()
+stroke_text(c, "2035. NO PEOPLE.", 1100, 1015, 150, WHITE)
+stroke_text(c, "IT'S ALMOST 2027", 1100, 165, 110, GOLD)
+paths.append(save(s, "ep001_thumb_F5.png"))
+
 # preview: 2x2 at half size + one row at phone size
-prev = cairo.ImageSurface(cairo.FORMAT_RGB24, 2 * 640 + 30, 2 * 360 + 30)
+paths = paths[-1:] + paths[:1]  # F5 next to F1
+prev = cairo.ImageSurface(cairo.FORMAT_RGB24, 2 * 640 + 30, 360 + 20)
 p = cairo.Context(prev)
 p.set_source_rgb(0.95, 0.95, 0.95); p.paint()
 for i, pth in enumerate(paths):
@@ -105,10 +116,10 @@ for i, pth in enumerate(paths):
     p.save(); p.translate(10 + (i % 2) * 650, 10 + (i // 2) * 370); p.scale(0.5, 0.5)
     p.set_source_surface(im, 0, 0); p.paint(); p.restore()
     p.set_source_rgb(1, 0.85, 0.2); p.select_font_face("Sans", 0, 1); p.set_font_size(30)
-    p.move_to(20 + (i % 2) * 650, 45 + (i // 2) * 370); p.show_text("F%d" % (i + 1))
+    p.move_to(20 + (i % 2) * 650, 45 + (i // 2) * 370); p.show_text(("F5", "F1")[i])
 prev.write_to_png(os.path.join(OUT, "ep001_thumbs_preview_F.png"))
 
-phone = cairo.ImageSurface(cairo.FORMAT_RGB24, 4 * 250 + 50, 141 + 20)
+phone = cairo.ImageSurface(cairo.FORMAT_RGB24, 2 * 250 + 30, 141 + 20)
 q = cairo.Context(phone)
 q.set_source_rgb(0.06, 0.06, 0.06); q.paint()
 for i, pth in enumerate(paths):

@@ -22,3 +22,4 @@ Regulile generale, vocea, uneltele și istoricul: `whyforia/whyforia-core`, `CLA
 | 2026-12-08 | Grafică: 208 cadre, kit `kit27`; verificat pe foi de contact, corecturi în 3 runde; randarea finală 1080p: Release `ep001-render-6` |
 | 2026-12-08 | Thumbnail-uri A/B/C în `thumbnails/ep001/` (de ales de proprietar); capitole în `episodes/publish/001-youtube.md`; subtitrare EN `episodes/publish/001-captions-en.srt` |
 | 2026-12-08 | Canalul @whyforia creat și configurat; upload-ul așteaptă alegerea thumbnail-ului și data de publicare |
+| 2026-12-08 | **Muzica refăcută (proprietarul, 09:23):** nu pe tot videoul, fără motivul cu clopot, fără două piese deodată. Acum 5 momente scurte și discrete (81 s din 668 s): începutul, Agent-4, „life has never been better”, finalul, ieșirea; ~-23 dB sub voce; 2 lovituri de bas. Verificare automată că momentele nu se suprapun |

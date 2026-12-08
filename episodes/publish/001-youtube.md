@@ -11,7 +11,13 @@ This video walks through the AI 2027 scenario step by step: the clumsy AI agents
 OpenBrain and DeepCent are fictional companies from the scenario. The animation is original. The narrator's voice is AI-generated.
 
 CHAPTERS
-{chapters}
+0:00 2027 is almost here
+0:42 Who wrote AI 2027
+1:32 2025-2026: clumsy agents and a race
+3:52 Early 2027: the stolen model
+5:51 Agent-4, the leak and the vote
+7:21 Ending 1: the race
+9:43 Ending 2: the slowdown, and what's real so far
 
 SOURCES
 [S1] AI 2027 (AI Futures Project, April 2025) — https://ai-2027.com/

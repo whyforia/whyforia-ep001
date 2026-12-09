@@ -24,10 +24,10 @@ for k, (dx, dy, sc, f) in enumerate(((760, 150, 0.9, 1), (1010, 300, 0.7, 1), (1
     drone(c, T + k, dx, dy, s=sc, facing=f)
 city(c, T, 0.95, y=900, seed=5, lit=0.35)
 ground(c, 0.95, y=900)
-for kind, seed, x, act in (("researcher", 3, 860, "head_hands"), ("ceo", 12, 1060, "point"),
-                           ("politician", 61, 1580, "cower"), ("everyday", 401, 1790, "head_hands")):
+for kind, seed, x, act in (("researcher", 3, 860, "arms_up"), ("ceo", 12, 1060, "point"),
+                           ("politician", 61, 1580, "shrug"), ("everyday", 401, 1750, "arms_up")):
     Person(kind, seed=seed, scale=1.0).draw(c, T, x, 1060, facing=1 if x < 1320 else -1, action=act,
-                                            look=(0.4 if x < 1320 else -0.4, -1), fear=1.0)
+                                            look=(0.4 if x < 1320 else -0.4, -1), fear=1.0, mouth="o")
 vignette(c, 0.4)
 text_block(c)
 p = os.path.join(OUT, "ep001_thumb_M3.png"); s.write_to_png(p)

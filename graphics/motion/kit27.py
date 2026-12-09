@@ -351,7 +351,7 @@ class Person:
         self.skin = skin if skin is not None else self.SKINS[seed % len(self.SKINS)]
         self.scale = scale
 
-    def draw(self, ctx, t, x, y, facing=1, action="idle", look=None, alpha=1.0, phase=0.0, fear=0.0, k=1.0):
+    def draw(self, ctx, t, x, y, facing=1, action="idle", look=None, alpha=1.0, phase=0.0, fear=0.0, k=1.0, mouth=None):
         """x, y = feet position. facing = +1 right / -1 left. action: idle, walk, run, type, point, arms_up,
         head_hands, shrug, talk, sit, cheer, hold, think, cower, vote."""
         L = self.L
@@ -474,6 +474,10 @@ class Person:
         lift = 6 * fear + 2 * math.sin(t * 1.7 + sd)
         for ex, tilt in ((-14, 1), (18, -1)):
             line(ctx, [(hx + ex - 2, hy - 18 - lift + tilt * 2 * fear), (hx + ex + 14, hy - 20 - lift - tilt * 2 * fear)], 5, INK, alpha)
+        if mouth == "o":   # optional (thumbnails): open, scared mouth; the episode's figures have none
+            ctx.new_path(); ctx.save(); ctx.translate(hx + 8, hy + 24); ctx.scale(1, 1.3)
+            ctx.arc(0, 0, 8 + 3 * fear, 0, TAU); ctx.restore()
+            fillstroke(ctx, hexc("3A1420"), 3.5, alpha)
         if L.get("glasses"):
             for ex in (-14, 18):
                 circle(ctx, hx + ex + 6, hy - 2, 13)

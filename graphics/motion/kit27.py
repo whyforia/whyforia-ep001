@@ -474,10 +474,28 @@ class Person:
         lift = 6 * fear + 2 * math.sin(t * 1.7 + sd)
         for ex, tilt in ((-14, 1), (18, -1)):
             line(ctx, [(hx + ex - 2, hy - 18 - lift + tilt * 2 * fear), (hx + ex + 14, hy - 20 - lift - tilt * 2 * fear)], 5, INK, alpha)
-        if mouth == "o":   # optional (thumbnails): open, scared mouth; the episode's figures have none
-            ctx.new_path(); ctx.save(); ctx.translate(hx + 8, hy + 24); ctx.scale(1, 1.3)
-            ctx.arc(0, 0, 8 + 3 * fear, 0, TAU); ctx.restore()
-            fillstroke(ctx, hexc("3A1420"), 3.5, alpha)
+        if mouth:   # optional (thumbnails only): o / gasp / grimace / frown / scream; the episode's figures have none
+            mx, my = hx + 8, hy + 24
+            if mouth in ("o", "gasp"):
+                r = (8 + 3 * fear) if mouth == "o" else 5
+                ctx.new_path(); ctx.save(); ctx.translate(mx, my); ctx.scale(1, 1.3)
+                ctx.arc(0, 0, r, 0, TAU); ctx.restore()
+                fillstroke(ctx, hexc("3A1420"), 3.5, alpha)
+            elif mouth == "scream":
+                ctx.new_path(); ctx.save(); ctx.translate(mx, my + 4); ctx.scale(0.75, 1.45)
+                ctx.arc(0, 0, 12, 0, TAU); ctx.restore()
+                fillstroke(ctx, hexc("3A1420"), 3.5, alpha)
+                ctx.new_path(); ctx.rectangle(mx - 6, my - 11, 12, 4); rgba(ctx, WHITE, alpha); ctx.fill()
+                ctx.new_path(); ctx.save(); ctx.translate(mx, my + 14); ctx.scale(1, 0.5)
+                ctx.arc(0, 0, 5, 0, TAU); ctx.restore(); rgba(ctx, hexc("E0607A"), alpha); ctx.fill()
+            elif mouth == "grimace":
+                rrect(ctx, mx - 16, my - 6, 32, 13, 4); fillstroke(ctx, WHITE, 3.5, alpha)
+                for tx in (-8, 0, 8):
+                    line(ctx, [(mx + tx, my - 5), (mx + tx, my + 6)], 2, INK, alpha)
+                line(ctx, [(mx - 15, my + 0.5), (mx + 15, my + 0.5)], 2, INK, alpha)
+            elif mouth == "frown":
+                ctx.new_path(); ctx.arc(mx, my + 12, 12, math.pi * 1.15, math.pi * 1.85)
+                outline(ctx, 4.5, alpha); ctx.stroke()
         if L.get("glasses"):
             for ex in (-14, 18):
                 circle(ctx, hx + ex + 6, hy - 2, 13)

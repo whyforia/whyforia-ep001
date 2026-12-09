@@ -4,7 +4,7 @@ import math, os, sys
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "graphics", "motion"))
 os.environ.setdefault("WHY_SCALE", "1")
 import cairo
-from kit27 import INK, AI, ALARM, hexc, glow, Person, agent, sky, city, ground, vignette
+from kit27 import INK, AI, ALARM, hexc, glow, Person, agent, sky, city, ground, vignette, drone
 sys.path.insert(0, os.path.dirname(__file__))
 from make_ep001_M import canvas, text_block
 
@@ -19,6 +19,9 @@ c.rectangle(0, 300, 1920, 600); c.set_source(g); c.fill()
 glow(c, 1320, 380, 820, ALARM, 0.3)
 glow(c, 1320, 330, 520, AI, 0.5)
 agent(c, T, 4, 1320, 470, size=2.6, look=(0, 1), alert=0.9)
+for k, (dx, dy, sc, f) in enumerate(((760, 150, 0.9, 1), (1010, 300, 0.7, 1), (1640, 170, 0.9, -1),
+                                     (1820, 360, 0.75, -1), (560, 360, 0.6, 1), (1180, 110, 0.55, -1))):
+    drone(c, T + k, dx, dy, s=sc, facing=f)
 city(c, T, 0.95, y=900, seed=5, lit=0.35)
 ground(c, 0.95, y=900)
 for kind, seed, x, act in (("researcher", 3, 860, "head_hands"), ("ceo", 12, 1060, "point"),

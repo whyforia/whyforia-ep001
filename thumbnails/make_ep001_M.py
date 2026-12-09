@@ -51,37 +51,42 @@ def text_block(c):
     red_box(c, "2027", 125, 900, 150)
 
 
-paths = []
-# M1: the monolith looms; our everyman, close, mouth open
-s, c = canvas()
-bg(c, hexc("0B1122"), hexc("03050B"))
-datacenter_bg(c, T, 0.9, rows=3, horizon=760)
-glow(c, 1500, 420, 700, ALARM, 0.35); glow(c, 1500, 380, 420, AI, 0.45)
-agent(c, T, 4, 1560, 470, size=2.1, look=(-1, 0.3), alert=0.8)
-Person("everyday", seed=401, scale=2.5).draw(c, T, 1060, 1900, facing=1, action="idle", look=(1, -0.4), fear=1.0)
-o_mouth(c, 1062, 668)
-vignette(c, 0.4)
-text_block(c)
-s.write_to_png(os.path.join(OUT, "ep001_thumb_M1.png")); paths.append(("M1", os.path.join(OUT, "ep001_thumb_M1.png")))
+def main():
+    paths = []
+    # M1: the monolith looms; our everyman, close, mouth open
+    s, c = canvas()
+    bg(c, hexc("0B1122"), hexc("03050B"))
+    datacenter_bg(c, T, 0.9, rows=3, horizon=760)
+    glow(c, 1500, 420, 700, ALARM, 0.35); glow(c, 1500, 380, 420, AI, 0.45)
+    agent(c, T, 4, 1560, 470, size=2.1, look=(-1, 0.3), alert=0.8)
+    Person("everyday", seed=401, scale=2.5).draw(c, T, 1060, 1900, facing=1, action="idle", look=(1, -0.4), fear=1.0)
+    o_mouth(c, 1062, 668)
+    vignette(c, 0.4)
+    text_block(c)
+    s.write_to_png(os.path.join(OUT, "ep001_thumb_M1.png")); paths.append(("M1", os.path.join(OUT, "ep001_thumb_M1.png")))
 
-# M2: the people of the episode (researcher, CEO, politician, everyman) look up at the monolith
-s, c = canvas()
-bg(c, hexc("0B1122"), hexc("03050B"))
-datacenter_bg(c, T, 0.9, rows=3, horizon=760)
-glow(c, 1320, 380, 760, ALARM, 0.3); glow(c, 1320, 360, 460, AI, 0.5)
-agent(c, T, 4, 1320, 420, size=2.0, look=(0, 1), alert=0.8)
-for kind, seed, x, act in (("researcher", 3, 860, "head_hands"), ("ceo", 12, 1080, "idle"),
-                           ("politician", 61, 1560, "cower"), ("everyday", 401, 1780, "head_hands")):
-    Person(kind, seed=seed, scale=0.95).draw(c, T, x, 1110, facing=1 if x < 1320 else -1, action=act, look=(0.4 if x < 1320 else -0.4, -1), fear=1.0)
-vignette(c, 0.4)
-text_block(c)
-s.write_to_png(os.path.join(OUT, "ep001_thumb_M2.png")); paths.append(("M2", os.path.join(OUT, "ep001_thumb_M2.png")))
+    # M2: the people of the episode (researcher, CEO, politician, everyman) look up at the monolith
+    s, c = canvas()
+    bg(c, hexc("0B1122"), hexc("03050B"))
+    datacenter_bg(c, T, 0.9, rows=3, horizon=760)
+    glow(c, 1320, 380, 760, ALARM, 0.3); glow(c, 1320, 360, 460, AI, 0.5)
+    agent(c, T, 4, 1320, 420, size=2.0, look=(0, 1), alert=0.8)
+    for kind, seed, x, act in (("researcher", 3, 860, "head_hands"), ("ceo", 12, 1080, "idle"),
+                               ("politician", 61, 1560, "cower"), ("everyday", 401, 1780, "head_hands")):
+        Person(kind, seed=seed, scale=0.95).draw(c, T, x, 1110, facing=1 if x < 1320 else -1, action=act, look=(0.4 if x < 1320 else -0.4, -1), fear=1.0)
+    vignette(c, 0.4)
+    text_block(c)
+    s.write_to_png(os.path.join(OUT, "ep001_thumb_M2.png")); paths.append(("M2", os.path.join(OUT, "ep001_thumb_M2.png")))
 
-prev = cairo.ImageSurface(cairo.FORMAT_RGB24, 2 * 640 + 30, 360 + 20 + 161)
-p = cairo.Context(prev); p.set_source_rgb(0.95, 0.95, 0.95); p.paint()
-for i, (lab, pth) in enumerate(paths):
-    im = cairo.ImageSurface.create_from_png(pth)
-    p.save(); p.translate(10 + i * 650, 10); p.scale(0.5, 0.5); p.set_source_surface(im, 0, 0); p.paint(); p.restore()
-    p.save(); p.translate(10 + i * 650, 380); p.scale(250 / 1280, 250 / 1280); p.set_source_surface(im, 0, 0); p.paint(); p.restore()
-    p.set_source_rgb(1, 0.85, 0.2); p.select_font_face("Sans", 0, 1); p.set_font_size(28); p.move_to(560 + i * 650, 45); p.show_text(lab)
-prev.write_to_png(os.path.join(OUT, "ep001_thumbs_M_preview.png"))
+    prev = cairo.ImageSurface(cairo.FORMAT_RGB24, 2 * 640 + 30, 360 + 20 + 161)
+    p = cairo.Context(prev); p.set_source_rgb(0.95, 0.95, 0.95); p.paint()
+    for i, (lab, pth) in enumerate(paths):
+        im = cairo.ImageSurface.create_from_png(pth)
+        p.save(); p.translate(10 + i * 650, 10); p.scale(0.5, 0.5); p.set_source_surface(im, 0, 0); p.paint(); p.restore()
+        p.save(); p.translate(10 + i * 650, 380); p.scale(250 / 1280, 250 / 1280); p.set_source_surface(im, 0, 0); p.paint(); p.restore()
+        p.set_source_rgb(1, 0.85, 0.2); p.select_font_face("Sans", 0, 1); p.set_font_size(28); p.move_to(560 + i * 650, 45); p.show_text(lab)
+    prev.write_to_png(os.path.join(OUT, "ep001_thumbs_M_preview.png"))
+
+
+if __name__ == "__main__":
+    main()
